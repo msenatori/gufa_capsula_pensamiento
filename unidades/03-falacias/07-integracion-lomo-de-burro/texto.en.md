@@ -1,9 +1,9 @@
 ---
-original: b6be4f1b8a40
+original: c4b36b584a57
 ---
 This piece brings together the unit's ideas. The dialogue is invented. Read it through, do the steps and only at the end move on to the questions.
 
-## The neighbourhood chat
+## The neighbourhood chat {dialogo}
 
 > **Claudia:** Cars go very fast past the school gate. I propose asking for a speed bump on that block.
 >
@@ -13,7 +13,7 @@ This piece brings together the unit's ideas. The dialogue is invented. Read it t
 >
 > **Martín:** You don't even have a car, what would you know.
 
-## The chat goes on
+## The chat goes on {dialogo}
 
 > **Sergio:** My brother-in-law is an accountant and says speed bumps don't work.
 >
@@ -21,4 +21,6 @@ This piece brings together the unit's ideas. The dialogue is invented. Read it t
 >
 > **Claudia:** Either we get the speed bump or we wait for a child to be run over.
 
-**The steps.** For each message from Martín, Sergio and Claudia's last one, write in one sentence why it doesn't support its conclusion. Notice the mistakes aren't on one side only. Then rewrite one as a reason that can be discussed.
+## The steps
+
+For each message from Martín, Sergio and Claudia's last one, write in one sentence why it doesn't support its conclusion. Notice the mistakes aren't on one side only. Then rewrite one as a reason that can be discussed.

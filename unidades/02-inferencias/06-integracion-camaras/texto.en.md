@@ -1,13 +1,13 @@
 ---
-original: be5390cb0d71
+original: 5b2bbff3271e
 ---
 This piece brings together the unit's ideas. The case is invented. Read it calmly and do the steps before moving on to the questions, without going back to the earlier capsules.
 
-## The message
+## The message {dialogo}
 
 In a building's residents' group chat, Rubén writes:
 
-> We have to put cameras at the entrance. Since the corner kiosk put in cameras, it hasn't been robbed again. The building across the street, which has none, got broken into. If we put in cameras, thieves will pick another building. So, if we don't put them in, we'll be robbed.
+**Rubén:** We have to put cameras at the entrance. Since the corner kiosk put in cameras, it hasn't been robbed again. The building across the street, which has none, got broken into. If we put in cameras, thieves will pick another building. So, if we don't put them in, we'll be robbed.
 
 ## The steps
 

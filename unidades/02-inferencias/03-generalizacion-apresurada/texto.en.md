@@ -1,11 +1,11 @@
 ---
-original: a53de2b73155
+original: 79ffc312b10b
 ---
 «I've been to that city twice and it rained both times. It always rains there.»
 
-Two visits, a conclusion about the whole year. It's a [hasty generalisation](https://en.wikipedia.org/wiki/Faulty_generalization): going from few cases, or unrepresentative ones, to a claim about all.
+Two visits, a conclusion about the whole year. It's a [hasty generalisation](https://en.wikipedia.org/wiki/Faulty_generalization): ==going from few cases, or unrepresentative ones, to a claim about all==.
 
-## An induction in a hurry
+## An induction in a hurry {ejemplo}
 
 It's an induction that fails one of the two questions from the previous capsule.
 
@@ -19,4 +19,6 @@ Generalising isn't the problem: without generalisations we wouldn't learn from e
 
 Faced with an «all», «always» or «never», also ask: **do I know a case that doesn't fit?** One counterexample doesn't topple a trend, but it's enough to knock down an «always».
 
-**Take this with you:** before saying «all», ask how many cases you saw and whether they resemble the rest.
+## Take this with you {llevarte}
+
+Before saying «all», ask how many cases you saw and whether they resemble the rest.

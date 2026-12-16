@@ -4,7 +4,7 @@ Hasta acá viste argumentos que pretenden *garantizar* su conclusión. Pero la m
 
 Un argumento [deductivo](https://es.wikipedia.org/wiki/Razonamiento_deductivo) pretende que, si las premisas son verdaderas, la conclusión no pueda ser falsa. Es el terreno de la validez.
 
-Uno [inductivo](https://es.wikipedia.org/wiki/Razonamiento_inductivo) pretende algo más modesto: que la conclusión sea **probable**.
+Uno [inductivo](https://es.wikipedia.org/wiki/Razonamiento_inductivo) pretende algo más modesto: ==que la conclusión sea **probable**==.
 
 «Las cinco veces que pedí a esta pizzería, el pedido llegó tarde. Probablemente hoy también.»
 
@@ -16,4 +16,6 @@ Por eso a un argumento inductivo no se le pregunta si es válido, sino si es **f
 
 No es un defecto. Casi todo lo que sabemos del mundo, desde que el agua hierve al calentarla hasta qué colectivo conviene tomar, se apoya en inducción.
 
-**Para llevarte:** ante un argumento, preguntate qué promete. Si promete certeza, revisá la validez. Si promete probabilidad, preguntate cuánto apoyo le dan sus razones.
+## Para llevarte {llevarte}
+
+Ante un argumento, preguntate qué promete. Si promete certeza, revisá la validez. Si promete probabilidad, preguntate cuánto apoyo le dan sus razones.

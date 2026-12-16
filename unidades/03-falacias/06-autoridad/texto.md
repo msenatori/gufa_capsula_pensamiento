@@ -12,6 +12,8 @@ Dos preguntas más, de sentido común, ayudan a pesar a cualquier autoridad.
 
 ## El espejo del ad hominem
 
-El ad hominem rechaza una idea por quién la dice; la autoridad fuera de lugar la acepta por quién la dice. En los dos casos, la persona reemplaza a las razones.
+El ad hominem rechaza una idea por quién la dice; la autoridad fuera de lugar la acepta por quién la dice. En los dos casos, ==la persona reemplaza a las razones==.
 
-**Para llevarte:** confiar en quien sabe es razonable si habla de lo suyo, no tiene un interés en juego y coincide con sus colegas.
+## Para llevarte {llevarte}
+
+Confiar en quien sabe es razonable si habla de lo suyo, no tiene un interés en juego y coincide con sus colegas.

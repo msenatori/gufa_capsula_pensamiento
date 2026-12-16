@@ -20,6 +20,8 @@
       "id": "argumentos",
       "numero": 1,
       "titulo": "Argumentos",
+      "color": "azul",
+      "icono": "balanza",
       "capsulas": [
         {
           "numero": 1,
@@ -63,6 +65,8 @@
       "id": "inferencias",
       "numero": 2,
       "titulo": "Deducción e inducción",
+      "color": "verde",
+      "icono": "flechas",
       "capsulas": [
         {
           "numero": 1,
@@ -101,6 +105,8 @@
       "id": "falacias",
       "numero": 3,
       "titulo": "Falacias",
+      "color": "coral",
+      "icono": "alerta",
       "capsulas": [
         {
           "numero": 1,

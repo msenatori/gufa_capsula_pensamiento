@@ -1,5 +1,5 @@
 ---
-original: 9c4c3413f830
+original: 8a101abdea33
 ---
 At a parents' meeting someone proposes limiting phones during class hours. Someone else replies: «Sure, let's ban technology and go back to chalk».
 
@@ -14,8 +14,10 @@ Nobody talked about banning technology. The reply invented a more extreme positi
 
 ## The paraphrase test
 
-To know whether you're arguing with someone or with a dummy, sum up their position and ask whether they'd accept it as their own. Better still, tell them: «If I understand, you propose limiting it in class, not at break. Is that right?».
+To know whether you're arguing with someone or with a dummy, ==sum up their position and ask whether they'd accept it as their own==. Better still, tell them: «If I understand, you propose limiting it in class, not at break. Is that right?».
 
 It's the principle of charity applied to a discussion.
 
-**Take this with you:** before criticising an idea, write it in a sentence its defender would sign.
+## Take this with you {llevarte}
+
+Before criticising an idea, write it in a sentence its defender would sign.

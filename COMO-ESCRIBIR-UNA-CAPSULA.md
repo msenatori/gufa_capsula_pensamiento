@@ -74,7 +74,27 @@ Cada cápsula vive en `unidades/<NN>-<unidad>/<NN>-<nombre>/`. El número es el 
 - **Cada sección es una tarjeta.** El sitio corta el texto en cada `##`: lo que va antes del primero es la primera tarjeta, y cada sección es otra. Cada tarjeta tiene que entrar entera en la pantalla de un teléfono, así que ninguna pasa de 120 palabras; lo cómodo es una primera parte de 50 a 90 palabras y una o dos secciones más. Si la idea no entra en tres tarjetas, probablemente son dos cápsulas.
 - Empezá por el ejemplo, no por la definición: una frase, un mensaje o una situación que quien lee reconozca.
 - Una idea. Si aparece una segunda, es otra cápsula.
-- Terminá la última sección con una línea en negrita, `**Para llevarte:** …`: una o dos frases que se puedan recordar y usar. No va en una sección aparte.
+- Terminá con una sección `## Para llevarte {llevarte}`: una o dos frases que se puedan recordar y usar. El sitio la muestra en su propia tarjeta, grande, y no cuenta para el tope de tres tarjetas.
+- Resaltá la frase clave, la de la definición, entre `==` y `==`: `es ==un conjunto de afirmaciones donde…==`. Una por cápsula alcanza.
+- Si una sección es un ejemplo o una escena, marcala: `## Dos ejemplos {ejemplo}`. Si es un diálogo o un chat, `## El chat del barrio {dialogo}`, con un párrafo `**Nombre:** lo que dice` por mensaje: el sitio los muestra como globos.
+- Para mostrar un argumento en forma estándar, o un «si… entonces», usá un diagrama en lugar de una lista. Las premisas (o el «si») van antes de `---`; la conclusión (o el «entonces»), después:
+
+  ````md
+  ```argumento
+  Muchos estudiantes trabajan de lunes a sábado.
+  ---
+  La biblioteca debería abrir los domingos.
+  ```
+
+  ```condicional
+  el lavarropas está desenchufado
+  ---
+  no arranca
+  ```
+  ````
+
+  El sitio pone «Por lo tanto», «Si» y «entonces» en el idioma de la página. Las palabras del diagrama cuentan para el tope de la tarjeta.
+- La traducción lleva las mismas marcas en las mismas secciones.
 - Uno o dos enlaces a Wikipedia en el idioma del archivo, para el concepto central. El sitio muestra su resumen al pasar por encima.
 - Las cápsulas en castellano usan voseo, como el resto de GUFA.
 
@@ -108,6 +128,7 @@ Cada cinco a siete cápsulas va una pieza de integración (`"tipo": "integracion
 - que las unidades y las cápsulas estén numeradas en orden, y que cada carpeta esté nombrada en el plan;
 - que el `id` de cada cápsula coincida con su lugar, y su título con el del plan;
 - que `texto.md` no pase de 450 palabras (900 en una integración), que ninguna tarjeta pase de 120, y avisa si hay más de tres tarjetas de texto;
+- que las marcas de tarjeta existan (`{ejemplo}`, `{dialogo}`, `{llevarte}`), que «para llevarte» sea la última, que cada `==` tenga su par y que los diagramas estén bien armados;
 - que haya una o dos preguntas (hasta cuatro en una integración), con ids distintos también entre `preguntas` y `repaso`, y que `correcta` exista;
 - y avisa si en una pregunta la opción correcta es mucho más larga que las otras, o si en una unidad la correcta cae demasiadas veces en la misma posición;
 - que cada fuente nombre un recurso que existe;

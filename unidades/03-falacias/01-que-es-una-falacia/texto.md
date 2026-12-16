@@ -1,4 +1,4 @@
-Una [falacia](https://es.wikipedia.org/wiki/Falacia) es un argumento que parece apoyar su conclusión pero no la apoya. Lo de «parece» es la clave: si el error fuera evidente, nadie caería. Las falacias funcionan porque se parecen a razonamientos buenos.
+Una [falacia](https://es.wikipedia.org/wiki/Falacia) es ==un argumento que parece apoyar su conclusión pero no la apoya==. Lo de «parece» es la clave: si el error fuera evidente, nadie caería. Las falacias funcionan porque se parecen a razonamientos buenos.
 
 ## Dos familias
 
@@ -12,4 +12,6 @@ Todas las falacias de esta unidad son informales.
 
 Responder «¡eso es una falacia!» no alcanza: lo que convence es mostrar por qué, en este caso, las razones no apoyan la conclusión. Y que un argumento sea falaz no prueba que su conclusión sea falsa.
 
-**Para llevarte:** cuando algo te parezca falaz, completá «esto no apoya la conclusión porque…». Si no podés terminar la frase, quizás no lo era.
+## Para llevarte {llevarte}
+
+Cuando algo te parezca falaz, completá «esto no apoya la conclusión porque…». Si no podés terminar la frase, quizás no lo era.

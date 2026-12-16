@@ -1,9 +1,9 @@
 ---
-original: 856bd6024761
+original: 18d53206b4f6
 ---
 «Either you're with us, or you're against us.» «Either we put everything into the school, or we let it fall apart.»
 
-Both sentences present **two options as if they were the only ones**, and since one is unacceptable, they push you towards the other. When there are more options, it's a [false dilemma](https://en.wikipedia.org/wiki/False_dilemma).
+Both sentences present ==two options as if they were the only ones==, and since one is unacceptable, they push you towards the other. When there are more options, it's a [false dilemma](https://en.wikipedia.org/wiki/False_dilemma).
 
 ## Four questions
 
@@ -18,4 +18,6 @@ Not every «either… or» is a fallacy. «We take the 8 o'clock train or we mis
 
 That's why the criticism isn't saying «that's a false dilemma», but showing the missing option.
 
-**Take this with you:** when you're put between two paths, look for the third. If it exists, name it.
+## Take this with you {llevarte}
+
+When you're put between two paths, look for the third. If it exists, name it.

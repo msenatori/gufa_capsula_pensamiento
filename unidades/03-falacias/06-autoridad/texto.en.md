@@ -1,5 +1,5 @@
 ---
-original: d888f9816916
+original: 47f32ba400bf
 ---
 You can't check everything you believe: you trust those who know. That's reasonable. But that trust has conditions, and when they break you get the misused [argument from authority](https://en.wikipedia.org/wiki/Argument_from_authority): «so-and-so says it, so it's true».
 
@@ -15,6 +15,8 @@ Two more common-sense questions help you weigh any authority.
 
 ## The mirror of ad hominem
 
-Ad hominem rejects an idea because of who says it; authority out of place accepts it because of who says it. In both, the person replaces the reasons.
+Ad hominem rejects an idea because of who says it; authority out of place accepts it because of who says it. In both, ==the person replaces the reasons==.
 
-**Take this with you:** trusting those who know is reasonable if they speak about their field, have no stake and agree with their colleagues.
+## Take this with you {llevarte}
+
+Trusting those who know is reasonable if they speak about their field, have no stake and agree with their colleagues.
