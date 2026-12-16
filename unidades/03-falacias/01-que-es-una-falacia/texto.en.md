@@ -1,7 +1,7 @@
 ---
-original: 9c0c90c5bad9
+original: 2dc4626de8e6
 ---
-A [fallacy](https://en.wikipedia.org/wiki/Fallacy) is an argument that seems to support its conclusion but doesn't. The «seems» is the key: if the mistake were obvious, nobody would fall for it. Fallacies work because they look like good reasoning.
+A [fallacy](https://en.wikipedia.org/wiki/Fallacy) is ==an argument that seems to support its conclusion but doesn't==. The «seems» is the key: if the mistake were obvious, nobody would fall for it. Fallacies work because they look like good reasoning.
 
 ## Two families
 
@@ -15,4 +15,6 @@ All the fallacies in this unit are informal.
 
 Answering «that's a fallacy!» isn't enough: what convinces is showing why, in this case, the reasons don't support the conclusion. And an argument being fallacious doesn't prove its conclusion is false.
 
-**Take this with you:** when something seems fallacious, complete «this doesn't support the conclusion because…». If you can't finish the sentence, maybe it wasn't.
+## Take this with you {llevarte}
+
+When something seems fallacious, complete «this doesn't support the conclusion because…». If you can't finish the sentence, maybe it wasn't.

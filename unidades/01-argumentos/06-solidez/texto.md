@@ -1,4 +1,4 @@
-Si un argumento es válido y además todas sus premisas son verdaderas, es **sólido**. Y entonces su conclusión es verdadera, sin remedio: no puede haber premisas verdaderas con conclusión falsa, y las premisas lo son.
+==Si un argumento es válido y además todas sus premisas son verdaderas, es **sólido**==. Y entonces su conclusión es verdadera, sin remedio: no puede haber premisas verdaderas con conclusión falsa, y las premisas lo son.
 
 ## Dos puertas para objetar
 
@@ -15,4 +15,6 @@ Si no estás de acuerdo con una conclusión, hay dos maneras honestas de decirlo
 
 Además te cuida de dos errores: creer que un argumento es inválido porque su conclusión te parece falsa, y creer que era bueno porque su conclusión resultó cierta.
 
-**Para llevarte:** antes de responder, decidí si negás una premisa o la conexión.
+## Para llevarte {llevarte}
+
+Antes de responder, decidí si negás una premisa o la conexión.

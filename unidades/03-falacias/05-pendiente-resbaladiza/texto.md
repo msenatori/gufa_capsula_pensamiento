@@ -6,12 +6,14 @@ Empieza con algo chico y termina en una catástrofe, con una cadena de pasos que
 
 La forma es: si A, entonces B; si B, entonces C; si C, entonces algo terrible. Por lo tanto, no hagas A.
 
-Si cada condicional fuera cierto, la conclusión tendría sentido. El problema es que **nadie muestra que cada paso lleve al siguiente**. Cada eslabón necesita su propio apoyo.
+Si cada condicional fuera cierto, la conclusión tendría sentido. El problema es que ==nadie muestra que cada paso lleve al siguiente==. Cada eslabón necesita su propio apoyo.
 
 Además, aunque cada paso fuera probable, que pasen todos, uno detrás de otro, es menos probable que cualquiera de ellos solo.
 
-## Cuándo no es falacia
+## Cuándo no es falacia {ejemplo}
 
 Hay pendientes reales: una empresa que vende por debajo de lo que le cuesta producir pierde plata cada mes y puede terminar cerrando. La pregunta es **si hay razones para cada eslabón**.
 
-**Para llevarte:** ante una cadena de consecuencias, contá los eslabones y pedí una razón para cada uno.
+## Para llevarte {llevarte}
+
+Ante una cadena de consecuencias, contá los eslabones y pedí una razón para cada uno.

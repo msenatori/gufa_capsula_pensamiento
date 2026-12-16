@@ -1,6 +1,6 @@
 «O estás con nosotros, o estás en contra.» «O invertimos todo en la escuela, o la dejamos caer.»
 
-Las dos frases presentan **dos opciones como si fueran las únicas**, y como una es inaceptable, empujan hacia la otra. Cuando hay más opciones, es un [falso dilema](https://es.wikipedia.org/wiki/Falso_dilema).
+Las dos frases presentan ==dos opciones como si fueran las únicas==, y como una es inaceptable, empujan hacia la otra. Cuando hay más opciones, es un [falso dilema](https://es.wikipedia.org/wiki/Falso_dilema).
 
 ## Cuatro preguntas
 
@@ -15,4 +15,6 @@ No todo «o esto o aquello» es una falacia. «Tomamos el tren de las 8 o perdem
 
 Por eso la crítica no es decir «eso es un falso dilema», sino mostrar la opción que falta.
 
-**Para llevarte:** cuando te pongan entre dos caminos, buscá el tercero. Si existe, nombralo.
+## Para llevarte {llevarte}
+
+Cuando te pongan entre dos caminos, buscá el tercero. Si existe, nombralo.

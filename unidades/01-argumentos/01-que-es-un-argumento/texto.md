@@ -1,8 +1,15 @@
 Te llega un mensaje: «No vengas en bici mañana: va a llover toda la tarde y la bicisenda se inunda cuando llueve». Quien lo escribió no solo dice algo: te da razones para que hagas algo. Eso es un [argumento](https://es.wikipedia.org/wiki/Argumento).
 
-En lógica, un argumento no es una pelea. Es un conjunto de afirmaciones donde algunas, las **premisas**, se ofrecen como razones para aceptar otra, la **conclusión**. Acá, las premisas son la lluvia y la bicisenda inundada; la conclusión, no venir en bici.
+En lógica, un argumento no es una pelea. Es ==un conjunto de afirmaciones donde algunas, las **premisas**, se ofrecen como razones para aceptar otra, la **conclusión**==.
 
-## Tres cosas que se parecen
+```argumento
+Va a llover toda la tarde.
+La bicisenda se inunda cuando llueve.
+---
+No vengas en bici mañana.
+```
+
+## Tres cosas que se parecen {ejemplo}
 
 **Una afirmación suelta.** «Este barrio es peligroso.» Dice algo, pero no da razones.
 
@@ -16,4 +23,6 @@ En lógica, un argumento no es una pelea. Es un conjunto de afirmaciones donde a
 
 Todo el curso se apoya en esto: para evaluar razones, primero hay que ver que hay un argumento y separar sus partes.
 
-**Para llevarte:** antes de discutir algo, buscá qué te quieren hacer creer y con qué razones.
+## Para llevarte {llevarte}
+
+Antes de discutir algo, buscá qué te quieren hacer creer y con qué razones.

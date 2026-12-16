@@ -1,11 +1,18 @@
 ---
-original: bb70c12cfc17
+original: 39a1f46fc31c
 ---
 You get a message: «Don't cycle in tomorrow: it's going to rain all afternoon and the bike lane floods when it rains.» Whoever wrote it isn't just saying something: they're giving you reasons to do something. That's an [argument](https://en.wikipedia.org/wiki/Argument).
 
-In logic, an argument isn't a fight. It's a set of statements in which some, the **premises**, are offered as reasons to accept another, the **conclusion**. Here the premises are the rain and the flooded bike lane; the conclusion, not coming by bike.
+In logic, an argument isn't a fight. It's ==a set of statements in which some, the **premises**, are offered as reasons to accept another, the **conclusion**==.
 
-## Three things that look alike
+```argumento
+It's going to rain all afternoon.
+The bike lane floods when it rains.
+---
+Don't cycle in tomorrow.
+```
+
+## Three things that look alike {ejemplo}
 
 **A bare claim.** «This neighbourhood is dangerous.» It says something, but gives no reasons.
 
@@ -19,4 +26,6 @@ In logic, an argument isn't a fight. It's a set of statements in which some, the
 
 The whole course rests on this: to weigh reasons, you first have to see there's an argument and pull its parts apart.
 
-**Take this with you:** before arguing about something, look for what they want you to believe and with what reasons.
+## Take this with you {llevarte}
+
+Before arguing about something, look for what they want you to believe and with what reasons.

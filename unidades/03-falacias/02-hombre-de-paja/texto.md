@@ -11,8 +11,10 @@ Nadie habló de prohibir la tecnología. La respuesta inventó una posición má
 
 ## La prueba de la paráfrasis
 
-Para saber si discutís con alguien o con un muñeco, resumí su posición y preguntate si la aceptaría como propia. Mejor todavía, decíselo: «Si entiendo bien, proponés limitarlo en clase, no en los recreos. ¿Es así?».
+Para saber si discutís con alguien o con un muñeco, ==resumí su posición y preguntate si la aceptaría como propia==. Mejor todavía, decíselo: «Si entiendo bien, proponés limitarlo en clase, no en los recreos. ¿Es así?».
 
 Es el principio de caridad aplicado a una discusión.
 
-**Para llevarte:** antes de criticar una idea, escribila en una frase que su defensor firmaría.
+## Para llevarte {llevarte}
+
+Antes de criticar una idea, escribila en una frase que su defensor firmaría.

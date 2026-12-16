@@ -1,7 +1,7 @@
 ---
-original: 400e92aa8617
+original: 725835969727
 ---
-If an argument is valid and all its premises are also true, it's **sound**. And then its conclusion is true, no way around it: there can't be true premises with a false conclusion, and the premises are true.
+==If an argument is valid and all its premises are also true, it's **sound**==. And then its conclusion is true, no way around it: there can't be true premises with a false conclusion, and the premises are true.
 
 ## Two doors to object
 
@@ -18,4 +18,6 @@ If you disagree with a conclusion, there are two honest ways to say so:
 
 It also guards you against two mistakes: believing an argument is invalid because its conclusion seems false to you, and believing it was good because its conclusion turned out true.
 
-**Take this with you:** before answering, decide whether you deny a premise or the connection.
+## Take this with you {llevarte}
+
+Before answering, decide whether you deny a premise or the connection.

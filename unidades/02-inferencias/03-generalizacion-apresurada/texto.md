@@ -1,8 +1,8 @@
 «Fui dos veces a esa ciudad y las dos veces llovió. Allá llueve siempre.»
 
-Dos visitas, una conclusión sobre todo el año. Es una [generalización apresurada](https://es.wikipedia.org/wiki/Generalizaci%C3%B3n_apresurada): pasar de pocos casos, o de casos poco representativos, a una afirmación sobre todos.
+Dos visitas, una conclusión sobre todo el año. Es una [generalización apresurada](https://es.wikipedia.org/wiki/Generalizaci%C3%B3n_apresurada): ==pasar de pocos casos, o de casos poco representativos, a una afirmación sobre todos==.
 
-## Una inducción que se apura
+## Una inducción que se apura {ejemplo}
 
 Es una inducción que falla en alguna de las dos preguntas de la cápsula anterior.
 
@@ -16,4 +16,6 @@ Generalizar no es el problema: sin generalizaciones no aprenderíamos de la expe
 
 Ante un «todos», «siempre» o «nunca», preguntá también: **¿conozco algún caso que no encaje?** Un contraejemplo no derrumba una tendencia, pero alcanza para derribar un «siempre».
 
-**Para llevarte:** antes de decir «todos», preguntá cuántos casos viste y si se parecen al resto.
+## Para llevarte {llevarte}
+
+Antes de decir «todos», preguntá cuántos casos viste y si se parecen al resto.

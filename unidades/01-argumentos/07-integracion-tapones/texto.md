@@ -2,11 +2,11 @@ Esta pieza junta las ideas de la unidad. El caso es inventado. Leelo con calma, 
 
 Un aviso antes de empezar: mostrar que un argumento es malo no prueba que su conclusión sea falsa. Muestra que hacen falta mejores razones.
 
-## El mensaje
+## El mensaje {dialogo}
 
 En el grupo de un club de barrio, Lucía escribe:
 
-> Hay que prohibir los botines con tapones de aluminio en la cancha de pasto. Los tapones de aluminio rompen el pasto, y no se debería permitir nada que rompa el pasto. Les recuerdo que la cancha se resembró el mes pasado porque estaba destruida.
+**Lucía:** Hay que prohibir los botines con tapones de aluminio en la cancha de pasto. Los tapones de aluminio rompen el pasto, y no se debería permitir nada que rompa el pasto. Les recuerdo que la cancha se resembró el mes pasado porque estaba destruida.
 
 ## Los pasos
 
