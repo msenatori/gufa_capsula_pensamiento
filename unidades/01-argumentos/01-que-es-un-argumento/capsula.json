@@ -1,0 +1,52 @@
+{
+  "id": "argumentos/01",
+  "titulo": "Qué es un argumento",
+  "version": "0.2.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "filosofia",
+      "para_que": "§5.3 define argumento, premisa y conclusión."
+    },
+    {
+      "ref": "forallx",
+      "para_que": "La parte I empieza por la misma pregunta: qué cuenta como argumento."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "identificar",
+      "tipo": "opcion",
+      "enunciado": "«El pan se puso duro porque quedó toda la noche fuera de la bolsa.» ¿Qué es?",
+      "opciones": [
+        "Un argumento: da una razón para que creas que el pan está duro.",
+        "Una explicación: el pan duro ya se sabe, y cuenta por qué pasó.",
+        "Una afirmación suelta: dice algo sin dar ninguna razón."
+      ],
+      "correcta": 1,
+      "explicacion": "Nadie duda de que el pan está duro: la frase cuenta la causa. Que diga «porque» no la vuelve un argumento."
+    },
+    {
+      "id": "armar",
+      "tipo": "abierta",
+      "enunciado": "Convertí «el micro de la mañana viene lleno» en un argumento: agregale una conclusión que alguien quiera que aceptes.",
+      "respuesta_modelo": "Por ejemplo: «Tomá el micro anterior, porque el de la mañana viene lleno». La conclusión es lo que te propone; lo del micro lleno es la razón.",
+      "explicacion": "Un argumento necesita algo en duda (la conclusión) y algo que se ofrece para apoyarlo (la premisa)."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "distinguir",
+      "tipo": "opcion",
+      "enunciado": "«Mejor no compres en ese puesto: la semana pasada me vendieron fruta podrida.» ¿Qué es?",
+      "opciones": [
+        "Un argumento: da una razón para que hagas algo que está en duda.",
+        "Una explicación: cuenta por qué pasó algo que ya se sabe.",
+        "Una afirmación suelta: no da ninguna razón para lo que dice."
+      ],
+      "correcta": 0,
+      "explicacion": "Te propone algo (no comprar ahí) y da una razón (la fruta podrida). Eso es un argumento, aunque no diga «porque»."
+    }
+  ]
+}

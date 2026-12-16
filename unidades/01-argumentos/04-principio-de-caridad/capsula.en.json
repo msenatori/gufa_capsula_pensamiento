@@ -1,0 +1,39 @@
+{
+  "original": "470dd463c818",
+  "titulo": "The principle of charity",
+  "fuentes": {
+    "caridad-es": {
+      "para_que": "Defines the principle of charity: assuming the most reasonable reading of what someone else says."
+    },
+    "caridad-en": {
+      "para_que": "The same principle, applied to reconstructing arguments."
+    }
+  },
+  "preguntas": {
+    "elegir": {
+      "enunciado": "«Ana won't come to the barbecue: she's vegetarian.» Which premise should you assume?",
+      "explicacion": "It's the one Ana would accept and that makes the argument work. «No vegetarian ever goes» is easy to refute, and the excuse attributes a motive nobody stated.",
+      "opciones": [
+        "That no vegetarian ever goes to a barbecue, under any circumstances.",
+        "That Ana would rather skip meals where almost everything is meat.",
+        "That Ana is looking for excuses not to see her friends."
+      ]
+    },
+    "velocidad": {
+      "enunciado": "«The speed limit on the avenue should come down, because there are many crashes.» Write an uncharitable implicit premise and a charitable one.",
+      "explicacion": "The first is easy to refute. The second is what a sensible person would hold, and it's the one worth discussing.",
+      "respuesta_modelo": "Uncharitable: «lowering the speed ends all crashes». Charitable: «with lower speed, crashes would be fewer or less serious»."
+    }
+  },
+  "repaso": {
+    "restaurante": {
+      "enunciado": "«Not that restaurant, it's expensive.» What is the most charitable implicit premise?",
+      "explicacion": "It makes the argument work without exaggerating. The other two are generalisations the speaker surely doesn't hold.",
+      "opciones": [
+        "That we want to spend little today, and it doesn't fit.",
+        "That everything expensive is bad and never worth it.",
+        "That you should never go to an expensive restaurant."
+      ]
+    }
+  }
+}

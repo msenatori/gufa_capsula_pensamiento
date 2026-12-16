@@ -1,0 +1,52 @@
+{
+  "id": "falacias/05",
+  "titulo": "La pendiente resbaladiza",
+  "version": "0.2.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "pendiente-es",
+      "para_que": "Define la pendiente resbaladiza y explica cuándo es falaz."
+    },
+    {
+      "ref": "pendiente-en",
+      "para_que": "Distingue las versiones falaces de las razonables, con ejemplos."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "helado",
+      "tipo": "opcion",
+      "enunciado": "«Si le dejás comer un helado antes de cenar, después va a querer postre en cada comida y va a terminar sin comer nada sano.» ¿Qué conviene preguntar primero?",
+      "opciones": [
+        "Por qué un helado hoy llevaría a querer postre en cada comida.",
+        "Si el helado tiene mucho azúcar comparado con otros postres.",
+        "Quién dijo que comer sano sea tan importante para un chico."
+      ],
+      "correcta": 0,
+      "explicacion": "El primer salto es el que hay que justificar. Si no hay razón para ese paso, el resto de la cadena no se sostiene."
+    },
+    {
+      "id": "razonable",
+      "tipo": "abierta",
+      "enunciado": "Escribí una advertencia con varios pasos que sí sea razonable, y decí qué la diferencia de una pendiente resbaladiza.",
+      "respuesta_modelo": "Por ejemplo: «Si no arreglás la gotera, el agua va a seguir mojando la pared y le va a salir humedad». Cada paso tiene una razón conocida: el agua que entra moja lo que toca.",
+      "explicacion": "La diferencia no es la cantidad de pasos, sino que cada eslabón tenga apoyo."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "cadena",
+      "tipo": "opcion",
+      "enunciado": "Una cadena de cuatro pasos, cada uno bastante probable. ¿Qué se puede decir de que pasen los cuatro?",
+      "opciones": [
+        "Que es tan probable como el paso más probable de la cadena.",
+        "Que es menos probable que cualquiera de los pasos por separado.",
+        "Que es seguro, porque cada paso por separado es probable."
+      ],
+      "correcta": 1,
+      "explicacion": "Para que pase la cadena entera tienen que pasar todos los pasos, y eso es menos probable que cualquiera de ellos solo."
+    }
+  ]
+}

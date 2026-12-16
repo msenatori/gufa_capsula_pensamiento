@@ -1,0 +1,48 @@
+{
+  "id": "inferencias/01",
+  "titulo": "Deducción e inducción",
+  "version": "0.2.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "filosofia",
+      "para_que": "§5.4 compara deducción e inducción y explica por qué a la inducción se la llama fuerte o débil."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "tipo",
+      "tipo": "opcion",
+      "enunciado": "«Los últimos diez inviernos el lago se congeló, así que este invierno se va a congelar.» ¿Qué tipo de argumento es?",
+      "opciones": [
+        "Inductivo: los casos anteriores hacen probable la conclusión.",
+        "Deductivo: si se congeló diez veces, tiene que congelarse.",
+        "Ninguno: habla de algo que todavía no pasó."
+      ],
+      "correcta": 0,
+      "explicacion": "Diez inviernos dan apoyo, pero no garantía: el lago podría no congelarse sin que la premisa sea falsa."
+    },
+    {
+      "id": "fallar",
+      "tipo": "abierta",
+      "enunciado": "Un argumento inductivo fuerte llegó a una conclusión falsa. ¿Eso prueba que alguna de sus premisas era falsa? Explicá en una frase.",
+      "respuesta_modelo": "No: un argumento inductivo solo hace probable su conclusión, así que puede fallar con todas las premisas verdaderas.",
+      "explicacion": "Esa es la diferencia con la deducción: en un argumento válido, una conclusión falsa sí obliga a que alguna premisa sea falsa."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "que-se-pregunta",
+      "tipo": "opcion",
+      "enunciado": "«Todos los empleados tienen tarjeta; Paula es empleada; así que tiene tarjeta.» ¿Qué conviene preguntar de este argumento?",
+      "opciones": [
+        "Si es fuerte: cuántos empleados se revisaron para saberlo.",
+        "Si es probable: la conclusión podría fallar aunque todo sea cierto.",
+        "Si es válido: promete que, con esas premisas, no puede fallar."
+      ],
+      "correcta": 2,
+      "explicacion": "Es deductivo: si las dos premisas son ciertas, la conclusión no puede ser falsa. A un argumento así se le pregunta por la validez."
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "original": "058d5c6d974e",
+  "titulo": "Premises and conclusion",
+  "fuentes": {
+    "filosofia": {
+      "para_que": "§5.3 shows how to separate premises and conclusion and write them in order."
+    }
+  },
+  "preguntas": {
+    "conclusion": {
+      "enunciado": "«Since the museum is closed on Mondays, and today is Monday, we'd better go tomorrow.» What is the conclusion?",
+      "explicacion": "«Since» marks the reasons. What those reasons support, going tomorrow, is the conclusion, wherever it sits in the sentence.",
+      "opciones": [
+        "«Today is Monday», because it's the last thing stated as a fact.",
+        "«The museum is closed on Mondays», because it's said first.",
+        "«We'd better go tomorrow», because it's what the other two support."
+      ]
+    },
+    "forma": {
+      "enunciado": "Put in standard form: «Take a coat; it gets cold at night and you'll be back late.»",
+      "explicacion": "The conclusion came first and no word announced it: you find it by asking what the message proposes.",
+      "respuesta_modelo": "1. It gets cold at night. 2. You'll be back late. Therefore: take a coat."
+    }
+  },
+  "repaso": {
+    "asi-que": {
+      "enunciado": "«They closed the road because of the snow, so the trip is postponed.» What does «so» announce?",
+      "explicacion": "«So» announces the conclusion: the trip is postponed *because of* the closed road.",
+      "opciones": [
+        "A premise: what follows is the reason for the trip.",
+        "A conclusion: what follows rests on what came before.",
+        "Nothing: it just joins two separate facts."
+      ]
+    }
+  }
+}

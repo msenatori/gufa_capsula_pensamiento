@@ -1,0 +1,48 @@
+{
+  "id": "falacias/03",
+  "titulo": "Contra la persona",
+  "version": "0.2.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "filosofia",
+      "para_que": "§5.5 describe el ad hominem y el «vos también»."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "medico",
+      "tipo": "opcion",
+      "enunciado": "Un médico que fuma recomienda a su paciente dejar de fumar. El paciente piensa: «Si él fuma, no puede ser tan malo». ¿Qué falla?",
+      "opciones": [
+        "Nada: si el médico fuma, sabe algo que no le dijo al paciente.",
+        "Que el médico debería dar el ejemplo antes de recomendar algo.",
+        "Que la conducta del médico no cambia las razones para dejar."
+      ],
+      "correcta": 2,
+      "explicacion": "Es el «vos también»: el médico puede ser incoherente, pero las razones para dejar de fumar siguen siendo las mismas."
+    },
+    {
+      "id": "responder",
+      "tipo": "abierta",
+      "enunciado": "En una reunión, alguien propone cambiar el horario del club y otro contesta: «Vos llegaste hace un mes, no opines». Escribí una respuesta que discuta la propuesta y no a la persona.",
+      "respuesta_modelo": "Por ejemplo: «¿Por qué conviene el cambio? Si el horario nuevo deja afuera a los que trabajan hasta tarde, eso sería un problema».",
+      "explicacion": "Cuánto hace que alguien llegó no dice nada de si su propuesta es buena: la respuesta útil va a las razones."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "interes",
+      "tipo": "opcion",
+      "enunciado": "Una empresa de colectivos presenta un estudio que dice que hacen falta más carriles exclusivos. ¿Qué es razonable hacer?",
+      "opciones": [
+        "Revisar el estudio con más cuidado, porque la empresa tiene un interés.",
+        "Descartarlo: si lo presenta la empresa, seguro que está mal hecho.",
+        "Aceptarlo sin más: los datos son datos, venga de donde venga."
+      ],
+      "correcta": 0,
+      "explicacion": "Un interés en juego es razón para mirar con más cuidado, no para descartar. Si los datos son buenos, siguen siéndolo."
+    }
+  ]
+}

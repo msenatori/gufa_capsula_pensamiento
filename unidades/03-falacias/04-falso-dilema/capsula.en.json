@@ -1,0 +1,36 @@
+{
+  "original": "385cf2f07e8a",
+  "titulo": "The false dilemma",
+  "fuentes": {
+    "filosofia": {
+      "para_que": "§5.5 describes the false dilemma."
+    }
+  },
+  "preguntas": {
+    "perro": {
+      "enunciado": "«Either we buy the dog the most expensive food, or we don't care about its health.» What best answers this argument?",
+      "explicacion": "Showing the missing option dismantles the dilemma: you can care for the dog's health without buying the most expensive. Saying health matters more than money accepts the two options and pushes towards the expensive one.",
+      "opciones": [
+        "That the dog's health matters more than the money spent on it.",
+        "That there are cheaper foods that are also good for it.",
+        "That the person saying it benefits from spending more money."
+      ]
+    },
+    "tercera": {
+      "enunciado": "«Either we ban phones in class, or the kids won't learn anything.» Write a third option.",
+      "explicacion": "One reasonable option that's neither of the two is enough to make the dilemma false.",
+      "respuesta_modelo": "For example: allowing them only for certain activities, or putting them away during class and using them at break."
+    }
+  },
+  "repaso": {
+    "verdadero": {
+      "enunciado": "Which of these is a real dilemma and not a fallacy?",
+      "explicacion": "A whole number is even or odd: those two options exhaust the possibilities. In the other cases there are middle options.",
+      "opciones": [
+        "«Either you like everything about this city, or you should move away.»",
+        "«Either you pass everything in December, or you lose the whole year.»",
+        "«Either the raffle number is even, or it's odd: there's no other option.»"
+      ]
+    }
+  }
+}

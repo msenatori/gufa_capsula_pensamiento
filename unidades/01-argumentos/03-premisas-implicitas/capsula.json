@@ -1,0 +1,43 @@
+{
+  "id": "argumentos/03",
+  "titulo": "Lo que el argumento no dice",
+  "version": "0.2.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "filosofia",
+      "para_que": "§5.3, sobre cómo reconstruir un argumento antes de evaluarlo."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "oculta",
+      "tipo": "opcion",
+      "enunciado": "«Es abogada, así que seguro sabe arreglar el contrato del alquiler.» ¿Qué premisa queda sin decir?",
+      "opciones": [
+        "Que los contratos de alquiler son todos iguales entre sí.",
+        "Que ella firmó alguna vez un contrato de alquiler.",
+        "Que una abogada sabe arreglar un contrato de alquiler."
+      ],
+      "correcta": 2,
+      "explicacion": "Es la que une «es abogada» con «sabe arreglarlo». Dicha en voz alta se puede discutir: una abogada penalista quizás no sepa."
+    },
+    {
+      "id": "aplicar",
+      "tipo": "abierta",
+      "enunciado": "«No compres ese celular: es de una marca china.» ¿Qué premisa implícita necesita para llegar a la conclusión?",
+      "respuesta_modelo": "Algo como «los celulares de marcas chinas no conviene comprarlos» (o «son malos»).",
+      "explicacion": "Dicha en voz alta, se puede discutir: hay marcas chinas de todo tipo. Sin decirla, pasa sin revisión."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "paraguas",
+      "tipo": "abierta",
+      "enunciado": "«Llevá el paraguas, que está nublado.» ¿Qué premisa queda sin decir?",
+      "respuesta_modelo": "Que si está nublado es probable que llueva (o que conviene llevar paraguas los días nublados).",
+      "explicacion": "Es la que une la razón con la conclusión. Dicha, se puede revisar: no todo día nublado llueve."
+    }
+  ]
+}

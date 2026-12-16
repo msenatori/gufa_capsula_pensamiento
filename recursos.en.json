@@ -1,0 +1,49 @@
+{
+  "original": "bc5a36ab8ae2",
+  "recursos": {
+    "filosofia": {
+      "titulo": "Introduction to Philosophy (2022), chapter 5: Logic and Reasoning",
+      "por_que": "A free, open textbook with a non-commercial licence: the course only links to it and cites it, it doesn't copy its text. §5.3 defines argument, premises and conclusion; §5.4 compares deduction, induction and abduction; §5.5 sorts the informal fallacies."
+    },
+    "forallx": {
+      "titulo": "forall x: Calgary. An Introduction to Formal Logic",
+      "por_que": "An open logic textbook. Part I, «Key notions of logic», explains what an argument is and when it is valid or sound; part II introduces the conditional, and part IV the rules that use it: modus ponens in §17.4 and modus tollens in §19.2. With exercises."
+    },
+    "falacias-es": {
+      "titulo": "Falacia (Spanish Wikipedia)",
+      "por_que": "What a fallacy is, the difference between formal and informal ones, and a list with an article for each fallacy."
+    },
+    "falacias-en": {
+      "titulo": "List of fallacies (English Wikipedia)",
+      "por_que": "An ordered list of formal and informal fallacies, each with its own article and examples."
+    },
+    "induccion-en": {
+      "titulo": "Inductive reasoning (English Wikipedia)",
+      "por_que": "What induction is and what makes it stronger or weaker: sample size, representativeness, hasty generalisation and biased samples."
+    },
+    "pendiente-es": {
+      "titulo": "Pendiente resbaladiza (Spanish Wikipedia)",
+      "por_que": "What the slippery slope is and when it becomes a fallacy."
+    },
+    "pendiente-en": {
+      "titulo": "Slippery slope (English Wikipedia)",
+      "por_que": "The versions of the slippery slope, when it's fallacious and when it's acceptable reasoning."
+    },
+    "autoridad-es": {
+      "titulo": "Argumento ad verecundiam (Spanish Wikipedia)",
+      "por_que": "Defines the argument from authority: taking something as true only because someone with authority on the subject says it."
+    },
+    "autoridad-en": {
+      "titulo": "Argument from authority (English Wikipedia)",
+      "por_que": "When appealing to an authority is reasonable and when it's a fallacy, for example when it speaks outside its field."
+    },
+    "caridad-es": {
+      "titulo": "Principio de caridad (Spanish Wikipedia)",
+      "por_que": "What the principle of charity is: interpreting what someone else says in the most reasonable way."
+    },
+    "caridad-en": {
+      "titulo": "Principle of charity (English Wikipedia)",
+      "por_que": "The principle of charity in philosophy and argumentation: interpreting others' statements in their most reasonable version."
+    }
+  }
+}

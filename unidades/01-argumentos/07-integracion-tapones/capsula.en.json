@@ -1,0 +1,42 @@
+{
+  "original": "0232b7071711",
+  "titulo": "Integration: the pitch and the studs",
+  "fuentes": {
+    "filosofia": {
+      "para_que": "§5.3: recognising an argument, reconstructing it and assessing it."
+    },
+    "forallx": {
+      "para_que": "Validity, soundness and counterexamples, in part I."
+    }
+  },
+  "preguntas": {
+    "explicacion": {
+      "enunciado": "Which sentence in Lucía's message is an explanation and not part of the argument?",
+      "explicacion": "That the pitch was reseeded is already known; the sentence gives the cause. The other two are the conclusion and a premise.",
+      "opciones": [
+        "«The pitch was reseeded because it was ruined»: it says why something happened.",
+        "«Aluminium studs damage the grass»: it states a fact without concluding anything.",
+        "«We should ban the boots»: it claims something without giving reasons."
+      ]
+    },
+    "valido": {
+      "enunciado": "With her two premises, is Lucía's argument valid?",
+      "explicacion": "There's no counterexample: with both premises true, the conclusion can't be false. How much they damage is a question about whether the premises are true.",
+      "opciones": [
+        "No: we'd need to know whether the studs damage the grass a lot or a little.",
+        "No: the pitch having been reseeded proves nothing.",
+        "Yes: if both premises were true, they would have to be banned."
+      ]
+    },
+    "premisa": {
+      "enunciado": "Which premise is false taken literally, and why?",
+      "explicacion": "It's an objection against a premise: the argument is valid, but not sound.",
+      "respuesta_modelo": "«Nothing that damages the grass should be allowed»: any match, in any footwear, damages some grass, and nobody proposes banning matches."
+    },
+    "caridad": {
+      "enunciado": "Rewrite that premise in its most charitable version. What question is left to discuss?",
+      "explicacion": "The charitable version rescues the argument and moves the discussion to something that can be checked.",
+      "respuesta_modelo": "Something like «nothing that damages the grass much more than a normal match should be allowed». What's left is to find out whether aluminium studs damage it much more."
+    }
+  }
+}

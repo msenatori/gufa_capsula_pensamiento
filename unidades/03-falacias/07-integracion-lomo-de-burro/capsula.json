@@ -1,0 +1,57 @@
+{
+  "id": "falacias/07",
+  "titulo": "Integración: el lomo de burro",
+  "version": "0.2.0",
+  "estado": "borrador",
+  "minutos": 6,
+  "fuentes": [
+    {
+      "ref": "filosofia",
+      "para_que": "§5.5: las falacias informales de la unidad."
+    },
+    {
+      "ref": "falacias-es",
+      "para_que": "Para buscar cada error por su nombre."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "llenar",
+      "tipo": "opcion",
+      "enunciado": "Martín contesta: «O sea que querés llenar el barrio de lomos de burro». ¿Qué falla en su respuesta?",
+      "opciones": [
+        "Que da por hecho que un lomo de burro lleva a muchos más.",
+        "Que discute contra un pedido más grande que el que hizo Claudia.",
+        "Que rechaza la idea por algo de Claudia y no por sus razones."
+      ],
+      "correcta": 1,
+      "explicacion": "Claudia pidió uno, en una cuadra. Martín responde a «llenar el barrio», que es más fácil de rechazar y no es lo que ella dijo."
+    },
+    {
+      "id": "claudia",
+      "tipo": "opcion",
+      "enunciado": "Claudia cierra: «O ponemos el lomo de burro o esperamos que atropellen a un chico». ¿Qué falla?",
+      "opciones": [
+        "Deja afuera otras medidas, como un semáforo o una senda peatonal.",
+        "Responde a algo de Martín en vez de responder a sus razones.",
+        "Encadena consecuencias sin mostrar por qué una lleva a otra."
+      ],
+      "correcta": 0,
+      "explicacion": "Tener razón en el fondo no la salva de un mal argumento: hay más opciones que «lomo de burro o tragedia»."
+    },
+    {
+      "id": "sergio",
+      "tipo": "abierta",
+      "enunciado": "¿Por qué el mensaje de Sergio no apoya su conclusión?",
+      "respuesta_modelo": "Porque su cuñado es contador, no especialista en tránsito: su opinión sobre los lomos de burro no tiene más peso que la de cualquiera.",
+      "explicacion": "Lo que pesaría es la evidencia o lo que dicen quienes estudian seguridad vial."
+    },
+    {
+      "id": "reescribir",
+      "tipo": "abierta",
+      "enunciado": "Reescribí el mensaje de Martín sobre cortar la calle para que sea una objeción razonable.",
+      "respuesta_modelo": "Por ejemplo: «Me preocupa que el lomo de burro demore a la ambulancia que va al hospital. ¿Podemos preguntar al municipio si eso pasa?»",
+      "explicacion": "Una objeción razonable señala una consecuencia concreta, con una razón para pensar que puede pasar, y propone cómo averiguarlo."
+    }
+  ]
+}

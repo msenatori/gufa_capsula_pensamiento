@@ -1,0 +1,36 @@
+{
+  "original": "408355b9325f",
+  "titulo": "Against the person",
+  "fuentes": {
+    "filosofia": {
+      "para_que": "§5.5 describes ad hominem and «you too»."
+    }
+  },
+  "preguntas": {
+    "medico": {
+      "enunciado": "A doctor who smokes advises a patient to quit. The patient thinks: «If he smokes, it can't be that bad». What fails?",
+      "explicacion": "It's «you too»: the doctor may be inconsistent, but the reasons to quit smoking stay the same.",
+      "opciones": [
+        "Nothing: if the doctor smokes, he knows something he didn't say.",
+        "That the doctor should set an example before advising anything.",
+        "That the doctor's conduct doesn't change the reasons to quit."
+      ]
+    },
+    "responder": {
+      "enunciado": "At a meeting, someone proposes changing the club's hours and another replies: «You only joined a month ago, keep out of it». Write a reply that discusses the proposal and not the person.",
+      "respuesta_modelo": "For example: «Why is the change better? If the new hours leave out those who work late, that would be a problem».",
+      "explicacion": "How long someone has been around says nothing about whether their proposal is good: the useful reply goes to the reasons."
+    }
+  },
+  "repaso": {
+    "interes": {
+      "enunciado": "A bus company presents a study saying more bus lanes are needed. What's reasonable to do?",
+      "explicacion": "An interest at stake is a reason to look more carefully, not to discard. If the data is good, it stays good.",
+      "opciones": [
+        "Check the study more carefully, because the company has an interest.",
+        "Discard it: if the company presents it, it must be badly done.",
+        "Accept it outright: data is data, wherever it comes from."
+      ]
+    }
+  }
+}

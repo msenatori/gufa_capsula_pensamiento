@@ -1,0 +1,39 @@
+{
+  "original": "460dac661368",
+  "titulo": "Authority out of place",
+  "fuentes": {
+    "autoridad-es": {
+      "para_que": "Defines the argument from authority: taking something as true only because someone with authority says it."
+    },
+    "autoridad-en": {
+      "para_que": "Distinguishes expert authority within its field from authority outside it."
+    }
+  },
+  "preguntas": {
+    "chef": {
+      "enunciado": "A famous chef says in an interview that electric cars pollute more than petrol ones. How should you take it?",
+      "explicacion": "Being an expert in cooking gives no authority on pollution. That doesn't make it false: you have to look at what those who study it say.",
+      "opciones": [
+        "As reliable data, because he's a well-known and respected person.",
+        "As false, because chefs tend to talk about things they don't know.",
+        "As an opinion outside his field, to be checked against others."
+      ]
+    },
+    "tres": {
+      "enunciado": "A nutritionist recommends on social media a supplement from a brand that pays her. Which of the capsule's questions fails, and which doesn't?",
+      "explicacion": "An authority can pass one test and fail another; that's why it pays to ask all three.",
+      "respuesta_modelo": "She speaks about her field, so that question doesn't fail. The stake question fails: the brand pays her. It remains to see what her colleagues say about it."
+    }
+  },
+  "repaso": {
+    "consenso": {
+      "enunciado": "A single researcher holds something that contradicts almost all her colleagues. What's reasonable to conclude?",
+      "explicacion": "Being alone doesn't make her a genius or a crank. Broad agreement weighs more, but what decides is her reasons and evidence.",
+      "opciones": [
+        "That you need to look at her reasons before crediting or dismissing her.",
+        "That she's right, because she dares to go against the current.",
+        "That she's wrong, because the majority is never mistaken."
+      ]
+    }
+  }
+}

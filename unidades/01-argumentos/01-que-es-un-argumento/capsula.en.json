@@ -1,0 +1,39 @@
+{
+  "original": "7f80ae36b447",
+  "titulo": "What an argument is",
+  "fuentes": {
+    "filosofia": {
+      "para_que": "§5.3 defines argument, premise and conclusion."
+    },
+    "forallx": {
+      "para_que": "Part I starts with the same question: what counts as an argument."
+    }
+  },
+  "preguntas": {
+    "identificar": {
+      "enunciado": "«The bread went hard because it was left out of the bag all night.» What is it?",
+      "explicacion": "Nobody doubts the bread is hard: the sentence gives the cause. Saying «because» doesn't make it an argument.",
+      "opciones": [
+        "An argument: it gives a reason for you to believe the bread is hard.",
+        "An explanation: the hard bread is known, and it says why it happened.",
+        "A bare claim: it says something without giving any reason."
+      ]
+    },
+    "armar": {
+      "enunciado": "Turn «the morning bus comes full» into an argument: add a conclusion someone wants you to accept.",
+      "explicacion": "An argument needs something in doubt (the conclusion) and something offered to support it (the premise).",
+      "respuesta_modelo": "For example: «Take the earlier bus, because the morning one comes full.» The conclusion is what it proposes; the full bus is the reason."
+    }
+  },
+  "repaso": {
+    "distinguir": {
+      "enunciado": "«Better not buy from that stall: last week they sold me rotten fruit.» What is it?",
+      "explicacion": "It proposes something (not buying there) and gives a reason (the rotten fruit). That's an argument, even without «because».",
+      "opciones": [
+        "An argument: it gives a reason for you to do something in doubt.",
+        "An explanation: it says why something already known happened.",
+        "A bare claim: it gives no reason for what it says."
+      ]
+    }
+  }
+}

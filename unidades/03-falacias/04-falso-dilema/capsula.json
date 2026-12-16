@@ -1,0 +1,48 @@
+{
+  "id": "falacias/04",
+  "titulo": "El falso dilema",
+  "version": "0.2.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "filosofia",
+      "para_que": "§5.5 describe el falso dilema."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "perro",
+      "tipo": "opcion",
+      "enunciado": "«O le compramos al perro el alimento más caro, o no nos importa su salud.» ¿Qué responde mejor a este argumento?",
+      "opciones": [
+        "Que la salud del perro importa más que la plata que se gaste en él.",
+        "Que hay alimentos más baratos que también son buenos para él.",
+        "Que a quien lo dice le conviene que se gaste más plata."
+      ],
+      "correcta": 1,
+      "explicacion": "Mostrar la opción que falta desarma el dilema: se puede cuidar la salud del perro sin comprar lo más caro. Decir que la salud importa más que la plata acepta las dos opciones y empuja a la cara."
+    },
+    {
+      "id": "tercera",
+      "tipo": "abierta",
+      "enunciado": "«O prohibimos los celulares en el aula, o los chicos no van a aprender nada.» Escribí una tercera opción.",
+      "respuesta_modelo": "Por ejemplo: permitirlos solo en ciertas actividades, o guardarlos durante la clase y usarlos en el recreo.",
+      "explicacion": "Basta con una opción razonable que no sea ninguna de las dos para que el dilema sea falso."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "verdadero",
+      "tipo": "opcion",
+      "enunciado": "¿Cuál de estas frases es un dilema verdadero y no una falacia?",
+      "opciones": [
+        "«O te gusta todo de esta ciudad, o te tenés que ir a vivir a otra.»",
+        "«O aprobás todo en diciembre, o perdés el año entero de estudio.»",
+        "«O el número de la rifa es par, o es impar: no hay otra opción.»"
+      ],
+      "correcta": 2,
+      "explicacion": "Un número entero es par o impar: esas dos opciones agotan las posibilidades. En los otros casos hay opciones intermedias."
+    }
+  ]
+}

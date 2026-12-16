@@ -1,0 +1,48 @@
+{
+  "id": "inferencias/05",
+  "titulo": "Dos trampas del «si… entonces»",
+  "version": "0.2.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "forallx",
+      "para_que": "Las partes II y III presentan el condicional y cómo comprobar con tablas de verdad si una forma es válida."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "fiebre",
+      "tipo": "opcion",
+      "enunciado": "«Si tenés gripe, tenés fiebre. Tenés fiebre. Así que tenés gripe.» ¿Qué pasa con este argumento?",
+      "opciones": [
+        "Es válido: afirma el antecedente del condicional.",
+        "No es válido: la fiebre puede tener otras causas.",
+        "Es válido siempre que el condicional sea verdadero."
+      ],
+      "correcta": 1,
+      "explicacion": "Afirma el consecuente. Una infección de garganta da fiebre sin gripe: premisas verdaderas, conclusión falsa."
+    },
+    {
+      "id": "contraejemplo",
+      "tipo": "abierta",
+      "enunciado": "«Si estudiás, aprobás. No estudiaste. Así que no vas a aprobar.» Dá un contraejemplo.",
+      "respuesta_modelo": "Alguien que no estudió para este examen pero ya sabía el tema (o el examen era muy fácil) y aprobó. Las premisas son verdaderas y la conclusión, falsa.",
+      "explicacion": "Es negar el antecedente: el condicional dice qué pasa si estudiás, no que estudiar sea la única forma de aprobar."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "ruido",
+      "tipo": "opcion",
+      "enunciado": "«Si el auto se queda sin nafta, se para. El auto se paró. Así que se quedó sin nafta.» ¿Cómo lo evaluás?",
+      "opciones": [
+        "No es válido: el auto pudo pararse por otra falla.",
+        "Es válido: niega el consecuente del condicional.",
+        "Es válido, porque quedarse sin nafta es lo más común."
+      ],
+      "correcta": 0,
+      "explicacion": "Afirma el consecuente. Que la falta de nafta sea una causa común lo hace una buena sospecha, no una conclusión que se siga."
+    }
+  ]
+}

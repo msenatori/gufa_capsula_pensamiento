@@ -1,0 +1,52 @@
+{
+  "id": "inferencias/03",
+  "titulo": "La generalización apresurada",
+  "version": "0.2.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "filosofia",
+      "para_que": "§5.5 describe la generalización apresurada y la muestra sesgada."
+    },
+    {
+      "ref": "induccion-en",
+      "para_que": "Muestra la generalización apresurada como una inducción con una muestra chica o no representativa."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "taxi",
+      "tipo": "opcion",
+      "enunciado": "«El taxista que me llevó ayer me cobró de más. Los taxistas de esta ciudad son todos unos estafadores.» ¿Qué falla?",
+      "opciones": [
+        "Que la premisa es falsa: el taxista no le cobró de más.",
+        "Que es una deducción inválida: falta una premisa general.",
+        "Que un solo caso no alcanza para hablar de todos los taxistas."
+      ],
+      "correcta": 2,
+      "explicacion": "Es una inducción con un solo caso: la experiencia puede ser real y aun así no decir nada de la mayoría."
+    },
+    {
+      "id": "responder",
+      "tipo": "abierta",
+      "enunciado": "Una amiga dice: «Los chicos de hoy no leen nada; mis sobrinos no tocan un libro». ¿Qué le preguntarías para que revise la conclusión?",
+      "respuesta_modelo": "Cuántos chicos conoce además de sus sobrinos, si sus sobrinos se parecen al resto (edad, escuela, barrio) y si conoce a algún chico que sí lea.",
+      "explicacion": "Las preguntas apuntan a los casos: cuántos son, si representan al conjunto y si hay alguno que no encaje."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "contraejemplo",
+      "tipo": "opcion",
+      "enunciado": "Alguien dice: «Los gatos nunca vienen cuando los llamás». ¿Qué alcanza para derribar esa afirmación?",
+      "opciones": [
+        "Una encuesta grande que muestre que la mayoría sí viene.",
+        "Un solo gato que venga cuando lo llaman por su nombre.",
+        "Nada: es una opinión, y las opiniones no se derriban."
+      ],
+      "correcta": 1,
+      "explicacion": "Un «nunca» cae con un solo contraejemplo. Una tendencia, en cambio, necesita muchos casos para revisarse."
+    }
+  ]
+}

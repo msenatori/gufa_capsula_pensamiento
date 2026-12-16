@@ -1,0 +1,50 @@
+{
+  "id": "inferencias/06",
+  "titulo": "Integración: las cámaras del edificio",
+  "version": "0.2.0",
+  "estado": "borrador",
+  "minutos": 6,
+  "fuentes": [
+    {
+      "ref": "filosofia",
+      "para_que": "§5.4 y §5.5: deducción, inducción y sus fallas."
+    },
+    {
+      "ref": "forallx",
+      "para_que": "El condicional, en la parte II; el modus ponens, en la parte IV, §17.4, y el modus tollens, en §19.2."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "casos",
+      "tipo": "opcion",
+      "enunciado": "¿Qué tienen de débil las razones del kiosco y del edificio de enfrente?",
+      "opciones": [
+        "Que son deductivas, y una de sus premisas es falsa.",
+        "Que son ciertas, pero no tienen nada que ver con robos.",
+        "Que son inducciones con un caso cada una, poco parecido."
+      ],
+      "correcta": 2,
+      "explicacion": "Cada una apoya la conclusión con un solo caso, y un kiosco a la calle no es la entrada de un edificio. Además, quizás en la esquina cambió otra cosa."
+    },
+    {
+      "id": "condicional",
+      "tipo": "opcion",
+      "enunciado": "«Si ponemos cámaras, los ladrones van a elegir otro edificio. Así que, si no las ponemos, nos van a robar.» ¿Qué hace este paso?",
+      "opciones": [
+        "Afirma el antecedente: si el condicional es cierto, es válido.",
+        "Niega el antecedente: del condicional no se sigue nada sin cámaras.",
+        "Niega el consecuente: lo que no pasa descarta la primera parte."
+      ],
+      "correcta": 1,
+      "explicacion": "El condicional dice qué pasaría con cámaras, no qué pasa sin ellas. Muchos edificios sin cámaras no sufren robos."
+    },
+    {
+      "id": "datos",
+      "tipo": "abierta",
+      "enunciado": "¿Qué información le pedirías a Rubén para que su argumento fuera más fuerte?",
+      "respuesta_modelo": "Datos de robos en muchos edificios parecidos del barrio, con y sin cámaras, antes y después de ponerlas.",
+      "explicacion": "Mostrar que las razones son flojas no prueba que las cámaras sean mala idea: dice qué faltaría saber."
+    }
+  ]
+}

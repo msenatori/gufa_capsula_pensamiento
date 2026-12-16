@@ -1,0 +1,48 @@
+{
+  "id": "argumentos/02",
+  "titulo": "Premisas y conclusión",
+  "version": "0.2.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "filosofia",
+      "para_que": "§5.3 muestra cómo separar premisas y conclusión y escribirlas en orden."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "conclusion",
+      "tipo": "opcion",
+      "enunciado": "«Como el museo cierra los lunes, y hoy es lunes, mejor vamos mañana.» ¿Cuál es la conclusión?",
+      "opciones": [
+        "«Hoy es lunes», porque es lo último que se afirma como un hecho.",
+        "«El museo cierra los lunes», porque es lo primero que se dice.",
+        "«Mejor vamos mañana», porque es lo que las otras dos apoyan."
+      ],
+      "correcta": 2,
+      "explicacion": "«Como» marca las razones. Lo que esas razones apoyan, ir mañana, es la conclusión, esté donde esté en la frase."
+    },
+    {
+      "id": "forma",
+      "tipo": "abierta",
+      "enunciado": "Poné en forma estándar: «Llevá abrigo; a la noche refresca y vas a volver tarde».",
+      "respuesta_modelo": "1. A la noche refresca. 2. Vas a volver tarde. Por lo tanto: llevá abrigo.",
+      "explicacion": "La conclusión estaba primero y no había ninguna palabra que avisara: la encontrás preguntando qué te propone el mensaje."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "asi-que",
+      "tipo": "opcion",
+      "enunciado": "«Cerraron la ruta por la nieve, así que el viaje se posterga.» ¿Qué anuncia «así que»?",
+      "opciones": [
+        "Una premisa: lo que viene después es la razón del viaje.",
+        "Una conclusión: lo que viene después se apoya en lo de antes.",
+        "Nada: es solo una forma de unir dos hechos sueltos."
+      ],
+      "correcta": 1,
+      "explicacion": "«Así que» anuncia la conclusión: el viaje se posterga *por* la ruta cerrada."
+    }
+  ]
+}

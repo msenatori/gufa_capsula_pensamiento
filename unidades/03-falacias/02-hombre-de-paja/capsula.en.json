@@ -1,0 +1,36 @@
+{
+  "original": "65b25c9c0917",
+  "titulo": "The straw man",
+  "fuentes": {
+    "filosofia": {
+      "para_que": "§5.5 describes the straw man."
+    }
+  },
+  "preguntas": {
+    "bicis": {
+      "enunciado": "A resident proposes putting bike racks in the square. The reply: «And where will the kids play, if you want to fill the square with bikes?». What does the reply do?",
+      "explicacion": "She asked for bike racks, not to fill the square. If little room were left to play, that would need showing; the reply doesn't show it, it invents it.",
+      "opciones": [
+        "It exaggerates the request to argue against something nobody proposed.",
+        "It points out a real problem the proposal hadn't considered.",
+        "It attacks the resident instead of discussing her proposal."
+      ]
+    },
+    "parafrasis": {
+      "enunciado": "Your colleague says: «We should stop buying bottled water for the office». Write a paraphrase he'd accept and a straw version.",
+      "explicacion": "The paraphrase respects what he proposed; the straw version exaggerates it into absurdity.",
+      "respuesta_modelo": "Paraphrase: «You propose replacing bottled water with another option, like a filter». Straw: «You want us to die of thirst»."
+    }
+  },
+  "repaso": {
+    "prueba": {
+      "enunciado": "What helps you tell whether you're arguing against a straw man?",
+      "explicacion": "It's the paraphrase test: if the other person doesn't recognise your summary, you're arguing with a dummy.",
+      "opciones": [
+        "Finding the weakest point of the position and attacking that first.",
+        "Summing up the other's position and seeing if they'd accept it.",
+        "Checking whether whoever defends it has some personal interest."
+      ]
+    }
+  }
+}

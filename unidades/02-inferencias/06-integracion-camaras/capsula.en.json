@@ -1,0 +1,37 @@
+{
+  "original": "18b8bdd85bfe",
+  "titulo": "Integration: the building's cameras",
+  "fuentes": {
+    "filosofia": {
+      "para_que": "§5.4 and §5.5: deduction, induction and their failures."
+    },
+    "forallx": {
+      "para_que": "The conditional, in part II; modus ponens, in part IV, §17.4, and modus tollens, in §19.2."
+    }
+  },
+  "preguntas": {
+    "casos": {
+      "enunciado": "What's weak about the kiosk reason and the building-across reason?",
+      "explicacion": "Each supports the conclusion with a single case, and a street kiosk isn't a building's entrance. Besides, maybe something else changed on the corner.",
+      "opciones": [
+        "That they're deductive, and one of their premises is false.",
+        "That they're true, but have nothing to do with robberies.",
+        "That they're inductions from one case each, not very alike."
+      ]
+    },
+    "condicional": {
+      "enunciado": "«If we put in cameras, thieves will pick another building. So, if we don't, we'll be robbed.» What does this step do?",
+      "explicacion": "The conditional says what would happen with cameras, not what happens without them. Many buildings without cameras aren't robbed.",
+      "opciones": [
+        "It affirms the antecedent: if the conditional is true, it's valid.",
+        "It denies the antecedent: nothing follows about having no cameras.",
+        "It denies the consequent: what doesn't happen rules out the first part."
+      ]
+    },
+    "datos": {
+      "enunciado": "What information would you ask Rubén for to make his argument stronger?",
+      "explicacion": "Showing the reasons are weak doesn't prove cameras are a bad idea: it says what we'd need to know.",
+      "respuesta_modelo": "Robbery data for many similar buildings in the area, with and without cameras, before and after installing them."
+    }
+  }
+}

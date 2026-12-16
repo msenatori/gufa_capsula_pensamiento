@@ -1,0 +1,32 @@
+{
+  "original": "eebc2ab52604",
+  "titulo": "What the argument leaves unsaid",
+  "fuentes": {
+    "filosofia": {
+      "para_que": "§5.3, on how to reconstruct an argument before assessing it."
+    }
+  },
+  "preguntas": {
+    "oculta": {
+      "enunciado": "«She's a lawyer, so she'll surely know how to fix the rental contract.» Which premise goes unsaid?",
+      "explicacion": "It's the one linking «she's a lawyer» with «she knows how to fix it». Said out loud it can be questioned: a criminal lawyer might not know.",
+      "opciones": [
+        "That all rental contracts are the same as each other.",
+        "That she has signed a rental contract at some point.",
+        "That a lawyer knows how to fix a rental contract."
+      ]
+    },
+    "aplicar": {
+      "enunciado": "«Don't buy that phone: it's from a Chinese brand.» What implicit premise does it need to reach the conclusion?",
+      "explicacion": "Said out loud, it can be questioned: there are Chinese brands of every kind. Unsaid, it goes unchecked.",
+      "respuesta_modelo": "Something like «phones from Chinese brands aren't worth buying» (or «are bad»)."
+    }
+  },
+  "repaso": {
+    "paraguas": {
+      "enunciado": "«Take the umbrella, it's cloudy.» Which premise goes unsaid?",
+      "explicacion": "It's the one linking the reason to the conclusion. Said, it can be checked: not every cloudy day brings rain.",
+      "respuesta_modelo": "That if it's cloudy it will probably rain (or that it's worth taking an umbrella on cloudy days)."
+    }
+  }
+}

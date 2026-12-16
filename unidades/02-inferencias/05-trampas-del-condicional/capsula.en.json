@@ -1,0 +1,36 @@
+{
+  "original": "2b100998baeb",
+  "titulo": "Two traps in «if… then»",
+  "fuentes": {
+    "forallx": {
+      "para_que": "Parts II and III introduce the conditional and how to check with truth tables whether a form is valid."
+    }
+  },
+  "preguntas": {
+    "fiebre": {
+      "enunciado": "«If you have the flu, you have a fever. You have a fever. So you have the flu.» What about this argument?",
+      "explicacion": "It affirms the consequent. A throat infection gives a fever without flu: true premises, false conclusion.",
+      "opciones": [
+        "It's valid: it affirms the conditional's antecedent.",
+        "It isn't valid: a fever can have other causes.",
+        "It's valid as long as the conditional is true."
+      ]
+    },
+    "contraejemplo": {
+      "enunciado": "«If you study, you pass. You didn't study. So you won't pass.» Give a counterexample.",
+      "explicacion": "It's denying the antecedent: the conditional says what happens if you study, not that studying is the only way to pass.",
+      "respuesta_modelo": "Someone who didn't study for this exam but already knew the topic (or the exam was very easy) and passed. The premises are true and the conclusion false."
+    }
+  },
+  "repaso": {
+    "ruido": {
+      "enunciado": "«If the car runs out of petrol, it stops. The car stopped. So it ran out of petrol.» How do you assess it?",
+      "explicacion": "It affirms the consequent. Running out of petrol being a common cause makes it a good hunch, not a conclusion that follows.",
+      "opciones": [
+        "It isn't valid: the car could have stopped from another fault.",
+        "It's valid: it denies the conditional's consequent.",
+        "It's valid, because running out of petrol is most common."
+      ]
+    }
+  }
+}

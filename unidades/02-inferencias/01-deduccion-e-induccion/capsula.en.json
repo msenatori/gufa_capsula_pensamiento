@@ -1,0 +1,36 @@
+{
+  "original": "ec892514e35e",
+  "titulo": "Deduction and induction",
+  "fuentes": {
+    "filosofia": {
+      "para_que": "§5.4 compares deduction and induction and explains why induction is called strong or weak."
+    }
+  },
+  "preguntas": {
+    "tipo": {
+      "enunciado": "«The last ten winters the lake froze, so this winter it will freeze.» What kind of argument is it?",
+      "explicacion": "Ten winters give support, but no guarantee: the lake might not freeze without the premise being false.",
+      "opciones": [
+        "Inductive: the past cases make the conclusion likely.",
+        "Deductive: if it froze ten times, it has to freeze.",
+        "Neither: it talks about something that hasn't happened."
+      ]
+    },
+    "fallar": {
+      "enunciado": "A strong inductive argument reached a false conclusion. Does that prove one of its premises was false? Explain in one sentence.",
+      "explicacion": "That's the difference with deduction: in a valid argument, a false conclusion does force some premise to be false.",
+      "respuesta_modelo": "No: an inductive argument only makes its conclusion likely, so it can fail with all its premises true."
+    }
+  },
+  "repaso": {
+    "que-se-pregunta": {
+      "enunciado": "«All employees have a card; Paula is an employee; so she has a card.» What should you ask about this argument?",
+      "explicacion": "It's deductive: if both premises are true, the conclusion can't be false. With an argument like that, you ask about validity.",
+      "opciones": [
+        "Whether it's strong: how many employees were checked to know it.",
+        "Whether it's likely: the conclusion could fail even if all is true.",
+        "Whether it's valid: it promises that, with those premises, it can't fail."
+      ]
+    }
+  }
+}
