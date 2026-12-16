@@ -6,9 +6,7 @@ Un [sesgo cognitivo](https://es.wikipedia.org/wiki/Sesgo_cognitivo) es ==un erro
 
 Con un experimento de dos grupos. Los dos reciben la misma pregunta, con una sola diferencia: una cifra que aparece antes, o las mismas opciones dichas con otras palabras. Las personas se reparten al azar, así que los grupos se parecen en todo lo demás. Si las respuestas cambian de un grupo a otro, lo que las cambió es esa diferencia.
 
-## Y que vuelva a dar
-
-Un experimento solo puede salir así por casualidad. Por eso importa repetirlo con otra gente. El proyecto Many Labs, publicado en 2014, repitió trece efectos clásicos con el mismo procedimiento en 36 muestras de varios países: 6.344 personas. Diez se confirmaron con claridad. Y pesó mucho más qué efecto se estudiaba que dónde o con quién.
+Y como un experimento solo puede salir así por casualidad, importa que otros lo repitan. Los efectos de las tres cápsulas que siguen se repitieron en 36 muestras de varios países, en el proyecto Many Labs, y volvieron a dar.
 
 ## Para llevarte {llevarte}
 

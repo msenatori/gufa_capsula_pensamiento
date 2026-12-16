@@ -24,16 +24,16 @@
   ],
   "preguntas": [
     {
-      "id": "cafe",
+      "id": "expectativa",
       "tipo": "opcion",
-      "enunciado": "Un estudio chico encuentra que oler café antes de un examen mejora las notas. Otros equipos lo repiten con más gente y el mismo método, y no hay diferencia. ¿Qué conviene pensar?",
+      "enunciado": "Un equipo repite un estudio famoso y no encuentra el efecto. Lo encuentra solo cuando quienes conducen el experimento saben qué resultado se espera. ¿Qué sugiere eso?",
       "opciones": [
-        "Que el efecto existe, porque ya se publicó y eso es una prueba.",
-        "Que las repeticiones fallaron porque la gente que participó era otra.",
-        "Que no hay buena evidencia del efecto, por llamativo que pareciera."
+        "Que el efecto es real pero pequeño, y hay que saber buscarlo.",
+        "Que lo que esperaba quien conducía pudo producir el efecto.",
+        "Que el primer intento falló porque no conocían bien el método."
       ],
-      "correcta": 2,
-      "explicacion": "Publicarlo una vez no alcanza. Que la gente sea otra puede importar, pero habría que mostrar qué cambia."
+      "correcta": 1,
+      "explicacion": "Si el efecto aparece solo cuando quien conduce sabe qué esperar, la expectativa es una explicación más simple que el efecto mismo."
     },
     {
       "id": "musica-clasica",
@@ -45,16 +45,16 @@
   ],
   "repaso": [
     {
-      "id": "expectativa",
+      "id": "cafe",
       "tipo": "opcion",
-      "enunciado": "Un equipo repite un estudio famoso y no encuentra el efecto. Lo encuentra solo cuando quienes conducen el experimento saben qué resultado se espera. ¿Qué sugiere eso?",
+      "enunciado": "Un estudio chico encuentra que oler café antes de un examen mejora las notas. Otros equipos lo repiten con más gente y el mismo método, y no hay diferencia. ¿Qué conviene pensar?",
       "opciones": [
-        "Que el efecto es real pero pequeño, y hay que saber buscarlo.",
-        "Que lo que esperaba quien conducía pudo producir el efecto.",
-        "Que el primer intento falló porque no conocían bien el método."
+        "Que el efecto existe, porque ya se publicó y eso es una prueba.",
+        "Que las repeticiones fallaron porque la gente que participó era otra.",
+        "Que no se puede dar por sabido, por llamativo que pareciera."
       ],
-      "correcta": 1,
-      "explicacion": "Si el efecto aparece solo cuando quien conduce sabe qué esperar, la expectativa es una explicación más simple que el efecto mismo."
+      "correcta": 2,
+      "explicacion": "Lo que no vuelve a aparecer cuando se lo repite bien no se da por sabido. Que la gente sea otra puede importar, pero habría que mostrar qué cambia."
     }
   ]
 }

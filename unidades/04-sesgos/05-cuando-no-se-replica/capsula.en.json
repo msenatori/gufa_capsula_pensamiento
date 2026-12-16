@@ -1,5 +1,5 @@
 {
-  "original": "47b008eadd70",
+  "original": "a68c322e30a3",
   "titulo": "When an effect doesn't replicate",
   "fuentes": {
     "many-labs": {
@@ -16,13 +16,13 @@
     }
   },
   "preguntas": {
-    "cafe": {
-      "enunciado": "A small study finds that smelling coffee before an exam improves marks. Other teams repeat it with more people and the same method, and there's no difference. What should you think?",
-      "explicacion": "Being published once isn't enough. Different people may matter, but someone would have to show what changes.",
+    "expectativa": {
+      "enunciado": "A team repeats a famous study and doesn't find the effect. It finds it only when those running the experiment know what result is expected. What does that suggest?",
+      "explicacion": "If the effect only shows up when whoever runs it knows what to expect, the expectation is a simpler explanation than the effect itself.",
       "opciones": [
-        "That the effect exists, because it was published and that's proof.",
-        "That the repeats failed because the people taking part were different.",
-        "That there's no good evidence for the effect, however striking it seemed."
+        "That the effect is real but small, and you have to know how to look.",
+        "That what the experimenters expected may have produced the effect.",
+        "That the first attempt failed because they didn't know the method well."
       ]
     },
     "musica-clasica": {
@@ -32,13 +32,13 @@
     }
   },
   "repaso": {
-    "expectativa": {
-      "enunciado": "A team repeats a famous study and doesn't find the effect. It finds it only when those running the experiment know what result is expected. What does that suggest?",
-      "explicacion": "If the effect only shows up when whoever runs it knows what to expect, the expectation is a simpler explanation than the effect itself.",
+    "cafe": {
+      "enunciado": "A small study finds that smelling coffee before an exam improves marks. Other teams repeat it with more people and the same method, and there's no difference. What should you think?",
+      "explicacion": "What doesn't show up again when repeated properly isn't taken as known. Different people may matter, but someone would have to show what changes.",
       "opciones": [
-        "That the effect is real but small, and you have to know how to look.",
-        "That what the experimenters expected may have produced the effect.",
-        "That the first attempt failed because they didn't know the method well."
+        "That the effect exists, because it was published and that's proof.",
+        "That the repeats failed because the people taking part were different.",
+        "That it can't be taken as known, however striking it seemed."
       ]
     }
   }

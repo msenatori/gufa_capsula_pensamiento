@@ -10,7 +10,7 @@ En las cuatro, quienes vieron la cifra alta estimaron más. Pasó en todas las m
 
 ## Más fuerte de lo que se creía
 
-Fue uno de los efectos más grandes del proyecto, y los autores concluyen que el estudio original lo había subestimado. Variaba de un país a otro, quizás porque no en todos lados se sabe lo mismo de Chicago o del Everest; pero el arrastre hacia la cifra apareció siempre.
+Fue uno de los efectos más grandes del proyecto, y los autores concluyen que el estudio original lo había subestimado. Variaba de una muestra a otra, quizás porque no todos saben lo mismo de Chicago o del Everest; pero el arrastre hacia la cifra apareció siempre.
 
 ## Para llevarte {llevarte}
 

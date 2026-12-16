@@ -1,5 +1,5 @@
 ---
-original: 74d404f65a9c
+original: f91e773e9eac
 ---
 If you ask one person to guess something and they get it wrong, it may be bad luck. If you ask hundreds and nearly all of them get it wrong **in the same direction**, it's no longer chance.
 
@@ -9,9 +9,7 @@ A [cognitive bias](https://en.wikipedia.org/wiki/Cognitive_bias) is ==an error o
 
 With a two-group experiment. Both groups get the same question with a single difference: a number shown beforehand, or the same options put in other words. People are assigned at random, so the groups are alike in everything else. If the answers change from one group to the other, that difference is what changed them.
 
-## And it has to hold up again
-
-One experiment can come out that way by chance. That's why repeating it with other people matters. The Many Labs project, published in 2014, repeated thirteen classic effects with the same procedure in 36 samples from several countries: 6,344 people. Ten were clearly confirmed. And which effect was being studied mattered far more than where or with whom.
+And since one experiment can come out that way by chance, it matters that others repeat it. The effects in the next three capsules were repeated in 36 samples from several countries, in the Many Labs project, and came out again.
 
 ## Take this with you {llevarte}
 

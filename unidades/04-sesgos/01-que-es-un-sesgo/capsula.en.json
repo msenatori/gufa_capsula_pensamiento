@@ -1,5 +1,5 @@
 {
-  "original": "576d20bdb417",
+  "original": "4a0c6c5f7e2b",
   "titulo": "What a bias is, and how we know it exists",
   "fuentes": {
     "sesgo-es": {
@@ -9,17 +9,17 @@
       "para_que": "Defines bias as a systematic pattern of deviation in judgement."
     },
     "many-labs": {
-      "para_que": "Thirteen effects repeated in 36 samples with 6,344 people: ten were confirmed, and the effect mattered more than the sample or setting (abstract and discussion)."
+      "para_que": "The anchoring, framing and sunk cost effects were repeated with the same procedure in 36 samples from several countries (abstract, method and table 2)."
     }
   },
   "preguntas": {
-    "clima": {
-      "enunciado": "One weather app gets it right half the days and misses in either direction. Another misses almost always, and always forecasts warmer weather than it turns out. Which looks like a bias?",
-      "explicacion": "What defines a bias isn't how often it misses but in which direction: the second is always wrong the same way. The first one's errors look more like chance.",
+    "falacia": {
+      "enunciado": "Which of these cases is a bias and not a fallacy?",
+      "explicacion": "The other two are arguments whose reasons don't support the conclusion: fallacies. The first isn't an argument: it's an estimation error that always goes the same way.",
       "opciones": [
-        "Both equally, because both of them get it wrong very often.",
-        "The second, because its errors always go in the same direction.",
-        "The first, because it misses on more days and its errors are unpredictable."
+        "Always reckoning that trips will take less time than they actually do.",
+        "Rejecting a proposal because the person making it doesn't own a car.",
+        "Concluding that all dogs bite because one of them once bit you."
       ]
     },
     "musica": {
@@ -29,22 +29,22 @@
     }
   },
   "repaso": {
-    "repetir": {
-      "enunciado": "An experiment with a small group of students shows a surprising effect. What would give you more confidence that the effect exists?",
-      "explicacion": "A well-known journal or a striking effect doesn't rule out chance. Showing up again with other people does.",
+    "clima": {
+      "enunciado": "One weather app gets it right half the days and misses in either direction. Another misses almost always, and always forecasts warmer weather than it turns out. Which looks like a bias?",
+      "explicacion": "What defines a bias isn't how often it misses but in which direction: the second is always wrong the same way. The first one's errors look more like chance.",
       "opciones": [
-        "That other teams repeat it with other people and it shows up again.",
-        "That the paper comes out in a well-known journal and is widely cited.",
-        "That the effect is large and surprises everyone who reads about it."
+        "Both equally, because both of them get it wrong very often.",
+        "The second, because its errors always go in the same direction.",
+        "The first, because it misses on more days and its errors are unpredictable."
       ]
     },
-    "donde": {
-      "enunciado": "A project repeated thirteen psychology effects with the same procedure in 36 samples from several countries. What did it find about what made the results vary?",
-      "explicacion": "In Many Labs, neither the country nor running it online or in a lab changed the results much: what mattered most was the effect itself.",
+    "grupos": {
+      "enunciado": "A school wants to know whether doing homework on paper or on the computer changes marks. Which design tests it best?",
+      "explicacion": "The classes already using computers may differ in other ways, and what each student believes measures nothing. Drawing lots leaves the groups alike in everything but the homework format.",
       "opciones": [
-        "That the result depended mostly on the country where it was run.",
-        "That online the effects came out much smaller than in person.",
-        "That which effect it was mattered far more than where it was studied."
+        "Asking the students which of the two they think works better for them.",
+        "Comparing the classes that already use computers with those using paper.",
+        "Drawing lots for which students do it on paper and which on the computer."
       ]
     }
   }

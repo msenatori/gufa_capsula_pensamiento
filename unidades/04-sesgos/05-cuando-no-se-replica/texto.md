@@ -10,7 +10,7 @@ Un efecto que ==no vuelve a aparecer cuando se lo repite bien, con más gente y 
 
 Un clásico de 1996: leer palabras asociadas a la vejez haría caminar más lento al salir del laboratorio. En 2012, un equipo de Bruselas lo repitió con 120 personas y sensores infrarrojos: no hubo diferencia.
 
-Después les hicieron creer a quienes conducían el experimento que los participantes caminarían más lento. Ahí el efecto apareció, pero solo ahí.
+En un segundo experimento, con 50 personas nuevas, a la mitad de quienes lo conducían les dijeron que los participantes caminarían más lento, y a la otra mitad, más rápido. El efecto apareció solo con los primeros.
 
 ## Para llevarte {llevarte}
 

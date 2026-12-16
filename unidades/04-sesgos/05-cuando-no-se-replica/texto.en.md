@@ -1,5 +1,5 @@
 ---
-original: f0d07e6734bd
+original: 5d10c6e1a8ff
 ---
 In 2011 a study reported that seeing the US flag in a few photos made the viewer's political opinions more conservative. In 2013, another reported that a faint image of banknotes in the background of a questionnaire made people defend the social system as it is. Two striking results, published in psychology journals.
 
@@ -13,7 +13,7 @@ An effect that ==doesn't show up again when it's repeated properly, with more pe
 
 A classic from 1996: reading words linked to old age would make people walk more slowly as they left the lab. In 2012 a team in Brussels repeated it with 120 people and infrared sensors: there was no difference.
 
-Then they led the people running the experiment to believe that participants would walk more slowly. The effect appeared then, but only then.
+In a second experiment, with 50 new people, half of those running it were told that participants would walk more slowly, and the other half, faster. The effect appeared only with the first half.
 
 ## Take this with you {llevarte}
 
