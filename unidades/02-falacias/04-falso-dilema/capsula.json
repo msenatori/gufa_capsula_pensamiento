@@ -1,0 +1,32 @@
+{
+  "id": "falacias/04",
+  "titulo": "El falso dilema",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    { "ref": "filosofia", "para_que": "§5.5, entre las falacias informales." },
+    { "ref": "falacias-es", "para_que": "Lleva a la entrada del falso dilema." }
+  ],
+  "preguntas": [
+    {
+      "id": "detectar",
+      "tipo": "opcion",
+      "enunciado": "«O aprobás todas las materias este año, o la carrera no es para vos.» ¿Qué tiene de falaz?",
+      "opciones": [
+        "Nada: son las dos únicas posibilidades.",
+        "Deja afuera otras opciones, como aprobar algunas y seguir a otro ritmo.",
+        "Ataca a la persona en vez de a sus razones."
+      ],
+      "correcta": 1,
+      "explicacion": "Entre «todas» y «no es para vos» hay muchas posibilidades: ir más despacio, cambiar de estrategia, tener un año difícil. Presentar dos como si fueran las únicas fuerza una elección que no hace falta."
+    },
+    {
+      "id": "preguntas",
+      "tipo": "abierta",
+      "enunciado": "Nombrá dos preguntas que sirven para desarmar un falso dilema.",
+      "respuesta_modelo": "¿Hay una tercera opción? ¿Pueden ser las dos a la vez? ¿Hay un punto intermedio o grados entre los extremos?",
+      "explicacion": "Un dilema es legítimo cuando las opciones de verdad son las únicas. Esas preguntas revisan justamente eso."
+    }
+  ]
+}

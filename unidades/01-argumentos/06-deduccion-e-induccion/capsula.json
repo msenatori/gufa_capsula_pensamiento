@@ -1,0 +1,31 @@
+{
+  "id": "argumentos/06",
+  "titulo": "Deducción e inducción",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    { "ref": "filosofia", "para_que": "§5.4 compara las inferencias deductivas, inductivas y abductivas." }
+  ],
+  "preguntas": [
+    {
+      "id": "pizzeria",
+      "tipo": "opcion",
+      "enunciado": "«Las cinco veces que pedí a esta pizzería llegó tarde. Hoy también va a llegar tarde.» ¿Qué tipo de argumento es?",
+      "opciones": [
+        "Deductivo y válido.",
+        "Inductivo: hace probable la conclusión, sin garantizarla.",
+        "No es un argumento."
+      ],
+      "correcta": 1,
+      "explicacion": "Parte de casos observados y proyecta al próximo. Puede ser bastante fuerte, pero hoy la pizza podría llegar a tiempo sin que ninguna premisa sea falsa."
+    },
+    {
+      "id": "debilitar",
+      "tipo": "abierta",
+      "enunciado": "Sumale una premisa al argumento de la pizzería que lo haga más débil.",
+      "respuesta_modelo": "Por ejemplo: «La semana pasada la pizzería contrató más repartidores». Con ese dato, los casos de antes dicen menos sobre hoy.",
+      "explicacion": "A un argumento deductivo válido, sumarle premisas no lo rompe. A uno inductivo, un dato nuevo puede debilitarlo o fortalecerlo: por eso la inducción siempre queda abierta a revisión."
+    }
+  ]
+}

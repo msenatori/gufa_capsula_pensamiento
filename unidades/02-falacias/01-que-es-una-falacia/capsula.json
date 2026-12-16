@@ -1,0 +1,32 @@
+{
+  "id": "falacias/01",
+  "titulo": "Qué es una falacia",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    { "ref": "filosofia", "para_que": "§5.5 define falacia y separa las formales de las informales." },
+    { "ref": "falacias-es", "para_que": "La definición y la lista de falacias formales e informales." }
+  ],
+  "preguntas": [
+    {
+      "id": "tipo",
+      "tipo": "opcion",
+      "enunciado": "«Si llueve, el piso se moja. El piso está mojado. Así que llovió.» ¿Qué tipo de falacia es?",
+      "opciones": [
+        "Formal: el error está en la forma, se ve sin saber nada de lluvia ni de pisos.",
+        "Informal: el error depende del contenido.",
+        "No es una falacia."
+      ],
+      "correcta": 0,
+      "explicacion": "Es afirmar el consecuente, de la unidad anterior. Cambiá «llueve» y «piso mojado» por cualquier cosa y la forma sigue fallando: por eso es formal."
+    },
+    {
+      "id": "nombrar",
+      "tipo": "abierta",
+      "enunciado": "¿Por qué no alcanza con decir el nombre de una falacia para refutar un argumento?",
+      "respuesta_modelo": "Porque el nombre no explica nada: hay que mostrar por qué, en ese caso, las razones no apoyan la conclusión. Además, lo que parece una falacia a veces es un argumento razonable.",
+      "explicacion": "Los nombres sirven para reconocer patrones rápido. La crítica es la explicación de por qué el apoyo falla."
+    }
+  ]
+}

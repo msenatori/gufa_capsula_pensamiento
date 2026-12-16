@@ -1,0 +1,32 @@
+{
+  "id": "falacias/02",
+  "titulo": "El hombre de paja",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    { "ref": "filosofia", "para_que": "§5.5, entre las falacias informales." },
+    { "ref": "falacias-es", "para_que": "Lleva a la entrada de la falacia del hombre de paja." }
+  ],
+  "preguntas": [
+    {
+      "id": "detectar",
+      "tipo": "opcion",
+      "enunciado": "A: «Propongo que el club cobre una cuota un poco más alta para arreglar los vestuarios». B: «O sea que querés que solo puedan venir los que tienen plata». ¿Qué hace B?",
+      "opciones": [
+        "Objeta una premisa de A.",
+        "Responde a una versión exagerada de lo que propuso A: un hombre de paja.",
+        "Muestra que la propuesta de A no es válida."
+      ],
+      "correcta": 1,
+      "explicacion": "A habló de un aumento chico con un fin concreto; B le atribuye querer excluir a quien no tiene plata. Una objeción legítima sería preguntar si el aumento deja afuera a alguien y cuánto."
+    },
+    {
+      "id": "prueba",
+      "tipo": "abierta",
+      "enunciado": "¿Qué prueba simple te dice si estás respondiendo a un hombre de paja?",
+      "respuesta_modelo": "Resumir la posición del otro y preguntarse si la aceptaría como propia. Si diría «no, eso no es lo que dije», estoy discutiendo con un hombre de paja.",
+      "explicacion": "Lo opuesto es responder a la versión más fuerte de la posición contraria. Es más difícil, y es la única crítica que cuenta."
+    }
+  ]
+}

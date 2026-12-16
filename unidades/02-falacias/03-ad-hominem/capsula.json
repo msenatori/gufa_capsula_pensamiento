@@ -1,0 +1,32 @@
+{
+  "id": "falacias/03",
+  "titulo": "Contra la persona",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    { "ref": "filosofia", "para_que": "§5.5, entre las falacias informales." },
+    { "ref": "falacias-es", "para_que": "Lleva a la entrada del argumento ad hominem y sus variantes." }
+  ],
+  "preguntas": [
+    {
+      "id": "tu-quoque",
+      "tipo": "opcion",
+      "enunciado": "«¿Vos me decís que coma menos azúcar? Si te vi comprar alfajores ayer.» ¿Qué hace esta respuesta?",
+      "opciones": [
+        "Muestra que comer azúcar no hace daño.",
+        "Ataca a quien da el consejo en vez de al consejo: es un «vos también».",
+        "Objeta una premisa del consejo."
+      ],
+      "correcta": 1,
+      "explicacion": "Que quien aconseja no siga su propio consejo puede ser incoherente, pero no dice nada sobre si el consejo es bueno. Las razones para comer menos azúcar siguen ahí."
+    },
+    {
+      "id": "cuando-importa",
+      "tipo": "abierta",
+      "enunciado": "¿En qué caso sí es razonable fijarse en quién habla?",
+      "respuesta_modelo": "Cuando lo que se pide es creerle a su testimonio o su experiencia, y no evaluar un argumento: si no podemos comprobar lo que dice, importa si sabe del tema, si tiene motivos para mentir o si mintió antes.",
+      "explicacion": "Un argumento se evalúa por sus premisas y su conexión, lo diga quien lo diga. Un testimonio que no podemos comprobar depende, en parte, de quién lo da."
+    }
+  ]
+}

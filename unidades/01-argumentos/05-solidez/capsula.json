@@ -1,0 +1,32 @@
+{
+  "id": "argumentos/05",
+  "titulo": "Solidez: dos maneras de objetar",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    { "ref": "forallx", "para_que": "La parte I define argumento sólido: válido y con todas las premisas verdaderas." },
+    { "ref": "filosofia", "para_que": "§5.3, sobre evaluar un argumento en dos niveles: la verdad de las premisas y la lógica." }
+  ],
+  "preguntas": [
+    {
+      "id": "te-natural",
+      "tipo": "opcion",
+      "enunciado": "«Lo natural no hace daño. Este té es natural. Por lo tanto, no hace daño.» ¿Dónde está el problema?",
+      "opciones": [
+        "No es válido: la conclusión no se sigue de las premisas.",
+        "Es válido, pero la primera premisa es falsa: no es sólido.",
+        "Es sólido: válido y con premisas verdaderas."
+      ],
+      "correcta": 1,
+      "explicacion": "Si todo lo natural fuera inofensivo y el té fuera natural, el té sería inofensivo: la forma es válida. Pero hay muchas cosas naturales que hacen daño, como los hongos venenosos. La objeción va contra una premisa."
+    },
+    {
+      "id": "dos-objeciones",
+      "tipo": "abierta",
+      "enunciado": "¿Cuáles son las dos maneras de objetar un argumento?",
+      "respuesta_modelo": "Mostrar que alguna premisa es falsa, o mostrar que aunque las premisas fueran verdaderas la conclusión no se sigue.",
+      "explicacion": "Un argumento sólido resiste las dos: es válido y sus premisas son verdaderas. Decir cuál de las dos objeciones hacés ordena cualquier discusión."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "id": "falacias/08",
+  "titulo": "Integración: el lomo de burro",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 6,
+  "fuentes": [
+    { "ref": "filosofia", "para_que": "§5.5: las falacias informales de la unidad." },
+    { "ref": "falacias-es", "para_que": "Para buscar cada falacia por su nombre." }
+  ],
+  "preguntas": [
+    {
+      "id": "paja",
+      "tipo": "opcion",
+      "enunciado": "Claudia pide un lomo de burro en la cuadra de la escuela. Martín contesta: «O sea que querés llenar el barrio de lomos de burro». ¿Qué hace Martín?",
+      "opciones": [
+        "Un hombre de paja: cambia un pedido puntual por una versión exagerada.",
+        "Una generalización apresurada.",
+        "Un argumento válido."
+      ],
+      "correcta": 0,
+      "explicacion": "Claudia pidió uno, en una cuadra. Martín discute contra «llenar el barrio», que es más fácil de rechazar y no es lo que ella dijo."
+    },
+    {
+      "id": "persona",
+      "tipo": "abierta",
+      "enunciado": "Martín dice: «Vos ni tenés auto, qué vas a opinar». Nombrá la falacia y explicá por qué no responde al pedido.",
+      "respuesta_modelo": "Es un ad hominem: ataca algo de Claudia, que no tiene auto, en vez de sus razones. Que no maneje no dice nada sobre si los chicos cruzan en peligro.",
+      "explicacion": "Las razones de Claudia (los autos van rápido en la puerta de la escuela) son buenas o malas sin importar quién las diga."
+    },
+    {
+      "id": "dilema",
+      "tipo": "opcion",
+      "enunciado": "Claudia responde: «O ponemos el lomo de burro o estamos esperando que atropellen a un chico». ¿Qué falacia comete ella?",
+      "opciones": [
+        "Pendiente resbaladiza.",
+        "Falso dilema: deja afuera otras medidas, como un semáforo, una senda peatonal o alguien que ayude a cruzar.",
+        "Autoridad fuera de lugar."
+      ],
+      "correcta": 1,
+      "explicacion": "Tener razón en el fondo no la salva de un mal argumento. Hay más opciones que «lomo de burro o tragedia»."
+    },
+    {
+      "id": "reescribir",
+      "tipo": "abierta",
+      "enunciado": "Reescribí en una o dos frases el mensaje de la pendiente resbaladiza de Martín para que sea una objeción razonable.",
+      "respuesta_modelo": "Por ejemplo: «Me preocupa que el lomo de burro haga más lento el paso de la ambulancia que va al hospital. ¿Podemos preguntarle al municipio si eso pasa y qué alternativas hay?»",
+      "explicacion": "Una objeción razonable señala una consecuencia concreta, da una razón para pensar que puede pasar y propone cómo averiguarlo, en vez de encadenar catástrofes."
+    }
+  ]
+}

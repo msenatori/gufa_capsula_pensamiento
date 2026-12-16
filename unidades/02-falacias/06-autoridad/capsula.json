@@ -1,0 +1,32 @@
+{
+  "id": "falacias/06",
+  "titulo": "La autoridad fuera de lugar",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    { "ref": "filosofia", "para_que": "§5.5, entre las falacias informales." },
+    { "ref": "falacias-es", "para_que": "Lleva a la entrada del argumento de autoridad." }
+  ],
+  "preguntas": [
+    {
+      "id": "campo",
+      "tipo": "opcion",
+      "enunciado": "Un futbolista famoso recomienda un suplemento para «reforzar las defensas». ¿Qué es lo primero que conviene preguntar?",
+      "opciones": [
+        "Si juega bien al fútbol.",
+        "Si saber de fútbol lo hace experto en salud y si gana algo con la recomendación.",
+        "Cuántos seguidores tiene."
+      ],
+      "correcta": 1,
+      "explicacion": "Su autoridad es en el deporte, no en inmunología, y además puede cobrar por el aviso. Ninguna de las dos cosas prueba que el suplemento no sirva, pero su palabra no alcanza como razón."
+    },
+    {
+      "id": "legitima",
+      "tipo": "abierta",
+      "enunciado": "¿Cuándo es razonable apoyarse en lo que dice una persona experta?",
+      "respuesta_modelo": "Cuando habla de su propio campo, no tiene un interés que la condicione y lo que dice coincide con lo que acepta la mayoría de quienes saben del tema.",
+      "explicacion": "No podemos verificar todo por nuestra cuenta: confiar en quien sabe es normal. Lo falaz es tomar su palabra como prueba cuando falla alguna de esas condiciones."
+    }
+  ]
+}

@@ -17,10 +17,10 @@
         { "numero": 2, "titulo": "Premisas y conclusión", "carpeta": "02-premisas-y-conclusion" },
         { "numero": 3, "titulo": "Lo que el argumento no dice", "carpeta": "03-premisas-implicitas" },
         { "numero": 4, "titulo": "Validez: cuando la conclusión se sigue", "carpeta": "04-validez" },
-        { "numero": 5, "titulo": "Solidez: dos maneras de objetar" },
-        { "numero": 6, "titulo": "Deducción e inducción" },
-        { "numero": 7, "titulo": "Dos trampas del «si… entonces»" },
-        { "numero": 8, "tipo": "integracion", "titulo": "Integración: las cámaras del edificio" }
+        { "numero": 5, "titulo": "Solidez: dos maneras de objetar", "carpeta": "05-solidez" },
+        { "numero": 6, "titulo": "Deducción e inducción", "carpeta": "06-deduccion-e-induccion" },
+        { "numero": 7, "titulo": "Dos trampas del «si… entonces»", "carpeta": "07-trampas-del-condicional" },
+        { "numero": 8, "tipo": "integracion", "titulo": "Integración: las cámaras del edificio", "carpeta": "08-integracion-camaras" }
       ]
     },
     {
@@ -28,14 +28,14 @@
       "numero": 2,
       "titulo": "Falacias",
       "capsulas": [
-        { "numero": 1, "titulo": "Qué es una falacia" },
-        { "numero": 2, "titulo": "El hombre de paja" },
-        { "numero": 3, "titulo": "Contra la persona" },
-        { "numero": 4, "titulo": "El falso dilema" },
-        { "numero": 5, "titulo": "La pendiente resbaladiza" },
-        { "numero": 6, "titulo": "Apelar a una autoridad" },
-        { "numero": 7, "titulo": "La generalización apresurada" },
-        { "numero": 8, "tipo": "integracion", "titulo": "Integración: la discusión del lomo de burro" }
+        { "numero": 1, "titulo": "Qué es una falacia", "carpeta": "01-que-es-una-falacia" },
+        { "numero": 2, "titulo": "El hombre de paja", "carpeta": "02-hombre-de-paja" },
+        { "numero": 3, "titulo": "Contra la persona", "carpeta": "03-ad-hominem" },
+        { "numero": 4, "titulo": "El falso dilema", "carpeta": "04-falso-dilema" },
+        { "numero": 5, "titulo": "La pendiente resbaladiza", "carpeta": "05-pendiente-resbaladiza" },
+        { "numero": 6, "titulo": "La autoridad fuera de lugar", "carpeta": "06-autoridad" },
+        { "numero": 7, "titulo": "La generalización apresurada", "carpeta": "07-generalizacion-apresurada" },
+        { "numero": 8, "tipo": "integracion", "titulo": "Integración: el lomo de burro", "carpeta": "08-integracion-lomo-de-burro" }
       ]
     },
     {
