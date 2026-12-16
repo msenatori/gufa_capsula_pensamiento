@@ -1,0 +1,68 @@
+{
+  "id": "sesgos/01",
+  "titulo": "Qué es un sesgo, y cómo se sabe que existe",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "sesgo-es",
+      "para_que": "Define el sesgo cognitivo como una desviación en el juicio."
+    },
+    {
+      "ref": "sesgo-en",
+      "para_que": "Define el sesgo como un patrón sistemático de desvío en el juicio."
+    },
+    {
+      "ref": "many-labs",
+      "para_que": "Los efectos de anclaje, marco y costo hundido se repitieron con el mismo procedimiento en 36 muestras de varios países (resumen, método y tabla 2)."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "falacia",
+      "tipo": "opcion",
+      "enunciado": "¿Cuál de estos casos es un sesgo y no una falacia?",
+      "opciones": [
+        "Calcular siempre que los viajes van a durar menos de lo que duran.",
+        "Rechazar una propuesta porque quien la hace no tiene auto propio.",
+        "Concluir que todos los perros muerden porque a vos te mordió uno."
+      ],
+      "correcta": 0,
+      "explicacion": "Los otros dos son argumentos cuyas razones no apoyan la conclusión: falacias. El primero no es un argumento: es un error al estimar que va siempre para el mismo lado."
+    },
+    {
+      "id": "musica",
+      "tipo": "abierta",
+      "enunciado": "Querés saber si la música de fondo cambia cuánto tiempo se queda la gente en una librería. ¿Cómo lo probarías con dos grupos?",
+      "respuesta_modelo": "Sortear qué días hay música y qué días no, dejar todo lo demás igual y comparar cuánto tiempo se queda la gente en cada caso.",
+      "explicacion": "Al azar y con una sola diferencia: así, si el tiempo cambia, la causa es la música y no el día, el clima o el tipo de cliente."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "clima",
+      "tipo": "opcion",
+      "enunciado": "Una app del clima acierta la mitad de los días y falla para cualquier lado. Otra falla casi siempre, y siempre anuncia más calor del que hace. ¿Cuál se parece a un sesgo?",
+      "opciones": [
+        "Las dos por igual, porque las dos se equivocan muy seguido.",
+        "La segunda, porque sus errores van siempre hacia el mismo lado.",
+        "La primera, porque falla más días y sus errores son imprevisibles."
+      ],
+      "correcta": 1,
+      "explicacion": "Lo que define un sesgo no es cuánto se falla sino hacia dónde: la segunda se equivoca siempre para el mismo lado. Los errores de la primera se parecen más al azar."
+    },
+    {
+      "id": "grupos",
+      "tipo": "opcion",
+      "enunciado": "Una escuela quiere saber si hacer la tarea en papel o en la computadora cambia las notas. ¿Qué diseño lo prueba mejor?",
+      "opciones": [
+        "Preguntarles a los alumnos con cuál de las dos creen que les va mejor.",
+        "Comparar los cursos que ya usan computadora con los que usan papel.",
+        "Sortear qué alumnos la hacen en papel y cuáles en la computadora."
+      ],
+      "correcta": 2,
+      "explicacion": "Los cursos que ya usan computadora pueden ser distintos en otras cosas, y lo que cada uno cree no mide nada. El sorteo deja los grupos parecidos en todo menos en la forma de la tarea."
+    }
+  ]
+}

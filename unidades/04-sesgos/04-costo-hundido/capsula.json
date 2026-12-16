@@ -1,0 +1,56 @@
+{
+  "id": "sesgos/04",
+  "titulo": "El costo hundido",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "many-labs",
+      "para_que": "El experimento de la entrada (efecto 1, costo hundido): la definición, el resultado del original y el de la réplica, y en cuántas muestras salió significativo (tabla 2)."
+    },
+    {
+      "ref": "costo-hundido-es",
+      "para_que": "Define el costo hundido y dice que, para la economía tradicional, no debería influir en las decisiones."
+    },
+    {
+      "ref": "costo-hundido-en",
+      "para_que": "El costo hundido y el error de seguir con algo por lo que ya se invirtió."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "ceramica",
+      "tipo": "opcion",
+      "enunciado": "Pagaste por adelantado un curso de cerámica, sin devolución. A mitad de camino ves que no lo disfrutás y te quita horas que necesitás. ¿Qué razonamiento cae en el costo hundido?",
+      "opciones": [
+        "«Quizás me cuesta porque recién empiezo: le doy unas clases más y veo.»",
+        "«Ya lo pagué, y si dejo ahora tiro la plata: sigo hasta el final.»",
+        "«Esa plata no vuelve haga lo que haga: decido según mis horas.»"
+      ],
+      "correcta": 1,
+      "explicacion": "La plata del curso está gastada sigas o no, así que no es una razón para seguir. Probar unas clases más mira lo que viene, no lo gastado."
+    },
+    {
+      "id": "sistema",
+      "tipo": "abierta",
+      "enunciado": "Una empresa invirtió mucho en un sistema que anda mal, y alguien dice: «Con todo lo que pusimos, no podemos abandonarlo». Escribí la pregunta que conviene hacerse en su lugar.",
+      "respuesta_modelo": "«Si hoy eligiéramos desde cero, sin haber gastado nada, ¿elegiríamos seguir con este sistema o cambiar?»",
+      "explicacion": "Lo invertido no vuelve con ninguna de las dos opciones. Lo que cuenta es qué cuesta y qué da cada camino desde hoy."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "serie",
+      "tipo": "opcion",
+      "enunciado": "Estás por decidir si seguís viendo una serie que no te gusta. ¿Cuál de estas cosas es un costo hundido?",
+      "opciones": [
+        "Las horas que ya pasaste mirando las primeras temporadas.",
+        "Las horas que te faltarían para llegar al final de la serie.",
+        "Lo que vas a pagar por mes si seguís con la plataforma."
+      ],
+      "correcta": 0,
+      "explicacion": "Las horas ya vistas no vuelven, mires o no el resto. Las que faltan y lo que pagarías todavía dependen de lo que decidas."
+    }
+  ]
+}

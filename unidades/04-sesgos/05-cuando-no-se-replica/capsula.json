@@ -1,0 +1,60 @@
+{
+  "id": "sesgos/05",
+  "titulo": "Cuando un efecto no se replica",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "many-labs",
+      "para_que": "La bandera (efecto 9) y los billetes (efecto 10): qué decían los originales, que se usaron sus materiales y que no se replicaron (resultados y tabla 2)."
+    },
+    {
+      "ref": "doyen-2012",
+      "para_que": "La réplica de la caminata: sensores infrarrojos, 120 participantes, ningún efecto, y el efecto solo cuando quienes conducían esperaban verlo (resumen y experimentos 1 y 2)."
+    },
+    {
+      "ref": "replicacion-es",
+      "para_que": "Qué es la crisis de replicación y por qué se discute sobre todo en psicología y medicina."
+    },
+    {
+      "ref": "replicacion-en",
+      "para_que": "La crisis de replicación: resultados publicados que no se pueden reproducir."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "expectativa",
+      "tipo": "opcion",
+      "enunciado": "Un equipo repite un estudio famoso y no encuentra el efecto. Lo encuentra solo cuando quienes conducen el experimento saben qué resultado se espera. ¿Qué sugiere eso?",
+      "opciones": [
+        "Que el efecto es real pero pequeño, y hay que saber buscarlo.",
+        "Que lo que esperaba quien conducía pudo producir el efecto.",
+        "Que el primer intento falló porque no conocían bien el método."
+      ],
+      "correcta": 1,
+      "explicacion": "Si el efecto aparece solo cuando quien conduce sabe qué esperar, la expectativa es una explicación más simple que el efecto mismo."
+    },
+    {
+      "id": "musica-clasica",
+      "tipo": "abierta",
+      "enunciado": "Leés: «Un estudio demostró que escuchar música clásica te vuelve más generoso». Escribí dos preguntas que harías antes de creerlo.",
+      "respuesta_modelo": "¿Alguien lo repitió con otra gente y volvió a dar? ¿Con cuántas personas se hizo?",
+      "explicacion": "Un estudio solo, y más si es chico, puede dar un efecto que después no vuelve."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "cafe",
+      "tipo": "opcion",
+      "enunciado": "Un estudio chico encuentra que oler café antes de un examen mejora las notas. Otros equipos lo repiten con más gente y el mismo método, y no hay diferencia. ¿Qué conviene pensar?",
+      "opciones": [
+        "Que el efecto existe, porque ya se publicó y eso es una prueba.",
+        "Que las repeticiones fallaron porque la gente que participó era otra.",
+        "Que no se puede dar por sabido, por llamativo que pareciera."
+      ],
+      "correcta": 2,
+      "explicacion": "Lo que no vuelve a aparecer cuando se lo repite bien no se da por sabido. Que la gente sea otra puede importar, pero habría que mostrar qué cambia."
+    }
+  ]
+}

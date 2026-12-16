@@ -1,0 +1,56 @@
+{
+  "id": "sesgos/02",
+  "titulo": "El anclaje en la primera cifra",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "many-labs",
+      "para_que": "El experimento de anclaje (efecto 3): las cuatro preguntas, el resultado en todas las muestras, la variación entre muestras y que el original lo subestimaba (tablas 2 y 3, discusión)."
+    },
+    {
+      "ref": "anclaje-es",
+      "para_que": "Define el efecto de anclaje: confiar demasiado en la primera información, el ancla."
+    },
+    {
+      "ref": "anclaje-en",
+      "para_que": "El anclaje como punto de referencia que influye en el juicio aunque no tenga relación con lo que se estima."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "subasta",
+      "tipo": "opcion",
+      "enunciado": "En un remate a beneficio, antes de abrir las ofertas por un cuadro, el presentador menciona una cifra altísima. ¿Qué es lo esperable?",
+      "opciones": [
+        "Que nadie se la tome en serio y las ofertas no cambien en nada.",
+        "Que la gente desconfíe del remate y ofrezca menos que sin la cifra.",
+        "Que las ofertas queden más altas que si no hubiera dicho ninguna."
+      ],
+      "correcta": 2,
+      "explicacion": "Que la cifra sea exagerada no la desactiva: en el experimento, las cifras eran claramente demasiado altas o bajas y arrastraron las estimaciones igual."
+    },
+    {
+      "id": "presupuesto",
+      "tipo": "abierta",
+      "enunciado": "Necesitás arreglar el techo y el primer techista que viene te dice un precio muy alto. ¿Qué harías para tener una idea de lo razonable que no salga de esa cifra?",
+      "respuesta_modelo": "Pedir otros presupuestos sin contar el primero, o averiguar cuánto se pagó por trabajos parecidos, antes de comparar.",
+      "explicacion": "Una referencia que conseguís por tu cuenta te da con qué comparar que no viene del ancla."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "arbol",
+      "tipo": "opcion",
+      "enunciado": "A dos grupos les piden estimar la edad de un árbol. Antes, a un grupo le muestran una cifra muy baja y al otro, una muy alta. ¿Qué se espera?",
+      "opciones": [
+        "Que estimen parecido, porque las dos cifras eran absurdas.",
+        "Que el de la cifra baja estime menos que el de la cifra alta.",
+        "Que el de la cifra alta estime menos, para compensar el exceso."
+      ],
+      "correcta": 1,
+      "explicacion": "Cada grupo se acerca a la cifra que vio, aunque sea absurda. Saber que es exagerada no alcanza para compensar en contra."
+    }
+  ]
+}

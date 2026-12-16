@@ -1,0 +1,58 @@
+{
+  "id": "sesgos/06",
+  "titulo": "Integración: una decisión revisada",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 6,
+  "fuentes": [
+    {
+      "ref": "many-labs",
+      "para_que": "El anclaje, el marco y el costo hundido, tres efectos que se replicaron, y por qué importa que un resultado se repita."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "norma",
+      "tipo": "opcion",
+      "enunciado": "Norma dice: «Si la vendemos ahora, todo lo que gastamos en el taller este año fue tirado a la basura». ¿Qué falla en su razón?",
+      "opciones": [
+        "Que se apoya en arreglos ya pagados, que no vuelven la vendan o no.",
+        "Que no tiene en cuenta que alquilar también puede salir caro.",
+        "Que se deja llevar por la primera cifra que escuchó sobre la combi."
+      ],
+      "correcta": 0,
+      "explicacion": "Lo gastado en el taller está perdido con cualquiera de las dos opciones, así que no sirve para elegir. Lo que cueste alquilar es algo a pesar, pero no es lo que falla en lo que dijo."
+    },
+    {
+      "id": "gustavo",
+      "tipo": "opcion",
+      "enunciado": "Gustavo dice que el arreglo, al lado de lo que sale una combi nueva, es casi regalado. ¿Qué falla en su comparación?",
+      "opciones": [
+        "Que la combi ya se rompió muchas veces y no hay que gastar más en ella.",
+        "Que el arreglo es más caro de lo que él calcula de cabeza.",
+        "Que compara con algo que nadie piensa comprar, y no con alquilar."
+      ],
+      "correcta": 2,
+      "explicacion": "Nadie propuso comprar una combi nueva: esa cifra solo hace parecer barato el arreglo. La comparación que sirve es con lo que costaría alquilar."
+    },
+    {
+      "id": "paula-raul",
+      "tipo": "opcion",
+      "enunciado": "Con la versión de Paula, vender la combi parece mala idea; con la de Raúl, Norma lo ve mejor. ¿Qué pasó?",
+      "opciones": [
+        "Que la versión de Raúl traía información que la de Paula ocultaba.",
+        "Que contaron lo mismo, una por lo que se pierde y otra por lo que queda.",
+        "Que Norma no entendió bien y creyó que eran dos planes diferentes."
+      ],
+      "correcta": 1,
+      "explicacion": "Las dos frases dicen lo mismo: se pierde el torneo de marzo y se llega a los demás. Lo único que cambió es si se contó lo que se pierde o lo que se salva."
+    },
+    {
+      "id": "azul",
+      "tipo": "abierta",
+      "enunciado": "¿Qué le preguntarías a Raúl sobre el estudio del azul antes de pintar la combi?",
+      "respuesta_modelo": "Si alguien lo repitió con otra gente y volvió a dar, con cuántas personas se hizo y quién lo hizo.",
+      "explicacion": "Un solo estudio, y contado de segunda mano, no alcanza: los efectos llamativos a veces no vuelven a aparecer cuando se los repite bien."
+    }
+  ]
+}

@@ -29,14 +29,14 @@ Nueve unidades. Cada una termina con una pieza de integración: un caso chico, i
 | 1 | Argumentos | 6 + integración | escrita (es, en) | OpenStax, *Introduction to Philosophy*, §5.3; *forall x: Calgary*, parte I |
 | 2 | Deducción e inducción | 5 + integración | escrita (es, en) | OpenStax, *Introduction to Philosophy*, §5.4 y §5.5; *forall x: Calgary*, partes II y III; Wikipedia, *Inductive reasoning* |
 | 3 | Falacias | 6 + integración | escrita (es, en) | OpenStax, *Introduction to Philosophy*, §5.5; Wikipedia, *Falacia*, *Pendiente resbaladiza*, *Argumento ad verecundiam* y sus versiones en inglés |
-| 4 | Sesgos cognitivos | 5 + integración | planeada | Solo efectos que se replicaron, como el anclaje, el marco y el costo hundido: Klein y otros, «Investigating Variation in Replicability: A "Many Labs" Replication Project» (*Social Psychology*, 2014) |
+| 4 | Sesgos cognitivos | 5 + integración | escrita (es, en) | Solo efectos que se replicaron (el anclaje, el marco y el costo hundido): Klein y otros, «Investigating Variation in Replicability: A "Many Labs" Replication Project» (*Social Psychology*, 2014); para lo que no replicó, el mismo Many Labs y Doyen y otros, «Behavioral Priming: It's All in the Mind, but Whose Mind?» (*PLoS ONE*, 2012); Wikipedia, *Sesgo cognitivo*, *Efecto de anclaje*, *Efecto marco*, *Costo hundido*, *Crisis de replicación* y sus versiones en inglés |
 | 5 | Evidencia y fuentes | 7 + integración | planeada | Caulfield, *Web Literacy for Student Fact-Checkers* (2017, abierto) |
 | 6 | Probabilidad básica y tasas base | 7 + integración | planeada | Gigerenzer, *Calculated Risks* (2002); OpenStax, *Introductory Statistics* |
 | 7 | Correlación y causa | 6 + integración | planeada | Spiegelhalter, *The Art of Statistics* (2019); OpenStax, *Introductory Statistics* |
 | 8 | Cómo leer una noticia | 6 + integración | planeada | Caulfield, *Web Literacy for Student Fact-Checkers* |
 | 9 | Cómo leer un estudio | 6 + integración | planeada | Evans, Thornton, Chalmers y Glasziou, *Testing Treatments* (2.ª ed., 2011, libre en línea) |
 
-Los títulos de cada cápsula están en `capsulas.json`. La bibliografía de las unidades 4 a 9 es la prevista: entra a `recursos.json`, con su enlace y licencia, cuando se escriba la unidad, y solo si alguien la consulta y confirma que dice lo que la cápsula le atribuye.
+Los títulos de cada cápsula están en `capsulas.json`. La bibliografía de las unidades 5 a 9 es la prevista: entra a `recursos.json`, con su enlace y licencia, cuando se escriba la unidad, y solo si alguien la consulta y confirma que dice lo que la cápsula le atribuye.
 
 El orden va de lo más general a lo más aplicado: primero qué es un buen argumento y cómo falla, después por qué nos cuesta razonar bien, después cómo pesar evidencia y números, y al final cómo leer noticias y estudios con todo eso junto.
 

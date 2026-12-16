@@ -1,0 +1,51 @@
+{
+  "original": "4a0c6c5f7e2b",
+  "titulo": "What a bias is, and how we know it exists",
+  "fuentes": {
+    "sesgo-es": {
+      "para_que": "Defines cognitive bias as a deviation in judgement."
+    },
+    "sesgo-en": {
+      "para_que": "Defines bias as a systematic pattern of deviation in judgement."
+    },
+    "many-labs": {
+      "para_que": "The anchoring, framing and sunk cost effects were repeated with the same procedure in 36 samples from several countries (abstract, method and table 2)."
+    }
+  },
+  "preguntas": {
+    "falacia": {
+      "enunciado": "Which of these cases is a bias and not a fallacy?",
+      "explicacion": "The other two are arguments whose reasons don't support the conclusion: fallacies. The first isn't an argument: it's an estimation error that always goes the same way.",
+      "opciones": [
+        "Always reckoning that trips will take less time than they actually do.",
+        "Rejecting a proposal because the person making it doesn't own a car.",
+        "Concluding that all dogs bite because one of them once bit you."
+      ]
+    },
+    "musica": {
+      "enunciado": "You want to know whether background music changes how long people stay in a bookshop. How would you test it with two groups?",
+      "explicacion": "At random and with a single difference: that way, if the time changes, the cause is the music and not the day, the weather or the kind of customer.",
+      "respuesta_modelo": "Draw lots for which days have music and which don't, keep everything else the same, and compare how long people stay in each case."
+    }
+  },
+  "repaso": {
+    "clima": {
+      "enunciado": "One weather app gets it right half the days and misses in either direction. Another misses almost always, and always forecasts warmer weather than it turns out. Which looks like a bias?",
+      "explicacion": "What defines a bias isn't how often it misses but in which direction: the second is always wrong the same way. The first one's errors look more like chance.",
+      "opciones": [
+        "Both equally, because both of them get it wrong very often.",
+        "The second, because its errors always go in the same direction.",
+        "The first, because it misses on more days and its errors are unpredictable."
+      ]
+    },
+    "grupos": {
+      "enunciado": "A school wants to know whether doing homework on paper or on the computer changes marks. Which design tests it best?",
+      "explicacion": "The classes already using computers may differ in other ways, and what each student believes measures nothing. Drawing lots leaves the groups alike in everything but the homework format.",
+      "opciones": [
+        "Asking the students which of the two they think works better for them.",
+        "Comparing the classes that already use computers with those using paper.",
+        "Drawing lots for which students do it on paper and which on the computer."
+      ]
+    }
+  }
+}

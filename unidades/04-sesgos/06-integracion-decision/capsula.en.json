@@ -1,0 +1,43 @@
+{
+  "original": "9702fd37f4a2",
+  "titulo": "Integration: a decision revisited",
+  "fuentes": {
+    "many-labs": {
+      "para_que": "Anchoring, framing and the sunk cost, three effects that replicated, and why it matters that a result is repeated."
+    }
+  },
+  "preguntas": {
+    "norma": {
+      "enunciado": "Norma says: «If we sell it now, everything we spent at the garage this year went down the drain». What's wrong with her reason?",
+      "explicacion": "What was spent at the garage is lost with either option, so it can't help choose. What hiring costs is something to weigh, but it isn't what's wrong with what she said.",
+      "opciones": [
+        "That she leans on repairs already paid, which won't come back either way.",
+        "That she doesn't consider that hiring transport can be expensive too.",
+        "That she's swayed by the first figure she heard about the minibus."
+      ]
+    },
+    "gustavo": {
+      "enunciado": "Gustavo says the repair, next to what a new minibus costs, is practically a gift. What's wrong with his comparison?",
+      "explicacion": "Nobody proposed buying a new minibus: that figure only makes the repair look cheap. The useful comparison is with what hiring would cost.",
+      "opciones": [
+        "That the minibus has broken down many times and shouldn't get more money.",
+        "That the repair is more expensive than he's working out in his head.",
+        "That he compares with something nobody plans to buy, not with hiring."
+      ]
+    },
+    "paula-raul": {
+      "enunciado": "With Paula's version, selling the minibus seems a bad idea; with Raúl's, Norma sees it more favourably. What happened?",
+      "explicacion": "Both sentences say the same thing: the March tournament is missed and the rest are reached. All that changed is whether they told what's lost or what's saved.",
+      "opciones": [
+        "That Raúl's version had information that Paula's was hiding.",
+        "That they told the same thing, once by what's lost and once by what's kept.",
+        "That Norma misunderstood and thought they were two different plans."
+      ]
+    },
+    "azul": {
+      "enunciado": "What would you ask Raúl about the blue study before painting the minibus?",
+      "explicacion": "A single study, told second-hand, isn't enough: striking effects sometimes don't show up again when they're repeated properly.",
+      "respuesta_modelo": "Whether anyone repeated it with other people and it came out again, how many people took part and who ran it."
+    }
+  }
+}

@@ -1,5 +1,5 @@
 {
-  "original": "bc5a36ab8ae2",
+  "original": "fb0f04f03ff8",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022), chapter 5: Logic and Reasoning",
@@ -44,6 +44,54 @@
     "caridad-en": {
       "titulo": "Principle of charity (English Wikipedia)",
       "por_que": "The principle of charity in philosophy and argumentation: interpreting others' statements in their most reasonable version."
+    },
+    "many-labs": {
+      "titulo": "Investigating variation in replicability: A «Many Labs» replication project (Social Psychology, 2014, 45(3), 142-152)",
+      "por_que": "The accepted version of the article, free to read in the LSE repository (© 2014 Hogrefe; DOI 10.1027/1864-9335/a000178): the course only links to it and cites it. It repeated thirteen effects with the same procedure in 36 samples and 6,344 people. It describes each experiment (sunk costs, gain versus loss framing, anchoring, the flag, the banknotes) and in table 2 compares the original effect with the replication's: ten replicated clearly, one had weak support and two did not."
+    },
+    "doyen-2012": {
+      "titulo": "Behavioral Priming: It's All in the Mind, but Whose Mind? (PLoS ONE, 2012, 7(1): e29081)",
+      "por_que": "An open article under a Creative Commons Attribution licence (no version stated). It tried to replicate the 1996 study claiming that reading words about old age makes people walk more slowly: with infrared sensors and 120 participants it found no effect, and found it only when those running the experiment expected people to walk more slowly."
+    },
+    "sesgo-es": {
+      "titulo": "Sesgo cognitivo (Spanish Wikipedia)",
+      "por_que": "What a cognitive bias is: a deviation in mental processing that leads to inaccurate judgements."
+    },
+    "sesgo-en": {
+      "titulo": "Cognitive bias (English Wikipedia)",
+      "por_que": "Defines cognitive bias as a systematic pattern of deviation from the norm or from rationality in judgement."
+    },
+    "anclaje-es": {
+      "titulo": "Efecto de anclaje (Spanish Wikipedia)",
+      "por_que": "Anchoring: the tendency to rely too much on the first piece of information received when deciding."
+    },
+    "anclaje-en": {
+      "titulo": "Anchoring effect (English Wikipedia)",
+      "por_que": "Anchoring as a reference point that sways judgement even when it has nothing to do with what is being judged."
+    },
+    "marco-es": {
+      "titulo": "Efecto marco (Spanish Wikipedia)",
+      "por_que": "The framing effect: preferences in a decision depend on how the problem is presented."
+    },
+    "marco-en": {
+      "titulo": "Framing effect (psychology) (English Wikipedia)",
+      "por_que": "The framing effect with logically identical options: told as gains, the sure thing is preferred; told as losses, the uncertain one."
+    },
+    "costo-hundido-es": {
+      "titulo": "Costo hundido (Spanish Wikipedia)",
+      "por_que": "What a sunk cost is and why, according to traditional economics, it shouldn't influence decisions."
+    },
+    "costo-hundido-en": {
+      "titulo": "Sunk cost (English Wikipedia)",
+      "por_que": "What a sunk cost is, why it shouldn't weigh on decisions about the future and how it weighs anyway in everyday life."
+    },
+    "replicacion-es": {
+      "titulo": "Crisis de replicación (Spanish Wikipedia)",
+      "por_que": "What the replication crisis is and why it is discussed mostly in psychology and medicine."
+    },
+    "replicacion-en": {
+      "titulo": "Replication crisis (English Wikipedia)",
+      "por_que": "The replication crisis: published scientific results that can't be reproduced, and the difference between reproducing an analysis and replicating a study."
     }
   }
 }
