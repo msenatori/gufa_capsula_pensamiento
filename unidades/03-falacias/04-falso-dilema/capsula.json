@@ -16,12 +16,12 @@
       "tipo": "opcion",
       "enunciado": "«O le compramos al perro el alimento más caro, o no nos importa su salud.» ¿Qué responde mejor a este argumento?",
       "opciones": [
-        "Que el alimento caro puede no ser el más sano para ese perro.",
+        "Que la salud del perro importa más que la plata que se gaste en él.",
         "Que hay alimentos más baratos que también son buenos para él.",
         "Que a quien lo dice le conviene que se gaste más plata."
       ],
       "correcta": 1,
-      "explicacion": "Mostrar la opción que falta desarma el dilema: se puede cuidar la salud del perro sin comprar lo más caro."
+      "explicacion": "Mostrar la opción que falta desarma el dilema: se puede cuidar la salud del perro sin comprar lo más caro. Decir que la salud importa más que la plata acepta las dos opciones y empuja a la cara."
     },
     {
       "id": "tercera",

@@ -6,8 +6,12 @@
   "minutos": 3,
   "fuentes": [
     {
-      "ref": "filosofia",
-      "para_que": "§5.3, sobre reconstruir un argumento en su mejor versión antes de evaluarlo."
+      "ref": "caridad-es",
+      "para_que": "Define el principio de caridad: suponer la lectura más razonable de lo que dice otra persona."
+    },
+    {
+      "ref": "caridad-en",
+      "para_que": "El mismo principio, aplicado a reconstruir argumentos."
     }
   ],
   "preguntas": [

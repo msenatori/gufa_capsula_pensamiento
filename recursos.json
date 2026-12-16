@@ -20,7 +20,7 @@
       "idioma": "en",
       "tipo": "documento",
       "revisado": null,
-      "por_que": "Manual abierto de lógica. La parte I, «Key notions of logic», explica qué es un argumento y cuándo es válido o sólido; la parte II presenta el condicional y las formas que lo usan. Con ejercicios."
+      "por_que": "Manual abierto de lógica. La parte I, «Key notions of logic», explica qué es un argumento y cuándo es válido o sólido; la parte II presenta el condicional, y la parte IV, las reglas que lo usan: el modus ponens en §17.4 y el modus tollens en §19.2. Con ejercicios."
     },
     {
       "id": "falacias-es",
@@ -98,6 +98,28 @@
       "tipo": "articulo",
       "revisado": null,
       "por_que": "Cuándo apelar a una autoridad es razonable y cuándo es una falacia, por ejemplo cuando habla fuera de su campo."
+    },
+    {
+      "id": "caridad-es",
+      "titulo": "Principio de caridad (Wikipedia en español)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Principio_de_caridad",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "Qué es el principio de caridad: interpretar lo que dice otra persona de la manera más razonable."
+    },
+    {
+      "id": "caridad-en",
+      "titulo": "Principle of charity (Wikipedia en inglés)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Principle_of_charity",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "El principio de caridad en filosofía y en la argumentación: interpretar las afirmaciones de otros en su versión más razonable."
     }
   ]
 }

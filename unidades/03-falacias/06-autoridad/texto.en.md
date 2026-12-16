@@ -1,11 +1,13 @@
 ---
-original: 21c1024b786d
+original: d888f9816916
 ---
 You can't check everything you believe: you trust those who know. That's reasonable. But that trust has conditions, and when they break you get the misused [argument from authority](https://en.wikipedia.org/wiki/Argument_from_authority): «so-and-so says it, so it's true».
 
-## Three questions
+## Is it their field?
 
-**Is it their field?** A famous singer says the clock change harms health. She knows about music, not about sleep or public health.
+A famous singer says the clock change harms health. She knows about music, not about sleep or public health: being an expert in one thing gives no authority in another.
+
+Two more common-sense questions help you weigh any authority.
 
 **Do they have a stake?** If someone is paid to recommend something, they have a reason to say it even if it isn't true.
 

@@ -1,12 +1,12 @@
 {
-  "original": "bc791f5bc455",
+  "original": "18b8bdd85bfe",
   "titulo": "Integration: the building's cameras",
   "fuentes": {
     "filosofia": {
       "para_que": "§5.4 and §5.5: deduction, induction and their failures."
     },
     "forallx": {
-      "para_que": "The conditional and its valid forms, in part II."
+      "para_que": "The conditional, in part II; modus ponens, in part IV, §17.4, and modus tollens, in §19.2."
     }
   },
   "preguntas": {

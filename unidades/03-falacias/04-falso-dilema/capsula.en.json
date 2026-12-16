@@ -1,5 +1,5 @@
 {
-  "original": "14537419fa32",
+  "original": "385cf2f07e8a",
   "titulo": "The false dilemma",
   "fuentes": {
     "filosofia": {
@@ -9,9 +9,9 @@
   "preguntas": {
     "perro": {
       "enunciado": "«Either we buy the dog the most expensive food, or we don't care about its health.» What best answers this argument?",
-      "explicacion": "Showing the missing option dismantles the dilemma: you can care for the dog's health without buying the most expensive.",
+      "explicacion": "Showing the missing option dismantles the dilemma: you can care for the dog's health without buying the most expensive. Saying health matters more than money accepts the two options and pushes towards the expensive one.",
       "opciones": [
-        "That the expensive food may not be the healthiest for that dog.",
+        "That the dog's health matters more than the money spent on it.",
         "That there are cheaper foods that are also good for it.",
         "That the person saying it benefits from spending more money."
       ]

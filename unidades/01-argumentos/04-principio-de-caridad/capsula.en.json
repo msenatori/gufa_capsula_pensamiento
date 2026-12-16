@@ -1,9 +1,12 @@
 {
-  "original": "4e038685c769",
+  "original": "470dd463c818",
   "titulo": "The principle of charity",
   "fuentes": {
-    "filosofia": {
-      "para_que": "§5.3, on reconstructing an argument in its best version before assessing it."
+    "caridad-es": {
+      "para_que": "Defines the principle of charity: assuming the most reasonable reading of what someone else says."
+    },
+    "caridad-en": {
+      "para_que": "The same principle, applied to reconstructing arguments."
     }
   },
   "preguntas": {

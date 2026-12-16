@@ -1,5 +1,5 @@
 {
-  "original": "b751c2750c5b",
+  "original": "408355b9325f",
   "titulo": "Against the person",
   "fuentes": {
     "filosofia": {
@@ -16,10 +16,10 @@
         "That the doctor's conduct doesn't change the reasons to quit."
       ]
     },
-    "testigo": {
-      "enunciado": "In a crash, the only witness is a friend of one of the drivers. Is it ad hominem to take that into account? Explain in one sentence.",
-      "explicacion": "With testimony, who speaks does matter. With an argument, what matters is the reasons.",
-      "respuesta_modelo": "No: it's testimony that can't be checked, and the witness having reasons to favour his friend is a reason to give it less weight."
+    "responder": {
+      "enunciado": "At a meeting, someone proposes changing the club's hours and another replies: «You only joined a month ago, keep out of it». Write a reply that discusses the proposal and not the person.",
+      "respuesta_modelo": "For example: «Why is the change better? If the new hours leave out those who work late, that would be a problem».",
+      "explicacion": "How long someone has been around says nothing about whether their proposal is good: the useful reply goes to the reasons."
     }
   },
   "repaso": {

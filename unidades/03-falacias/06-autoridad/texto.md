@@ -1,8 +1,10 @@
 No podés comprobar todo lo que creés: confiás en quienes saben. Eso es razonable. Pero esa confianza tiene condiciones, y cuando se rompen aparece el [argumento de autoridad](https://es.wikipedia.org/wiki/Argumento_ad_verecundiam) mal usado: «lo dice tal persona, así que es verdad».
 
-## Tres preguntas
+## ¿Habla de su campo?
 
-**¿Habla de su campo?** Una cantante famosa opina que el cambio de hora daña la salud. Sabe de música, no de sueño ni de salud pública.
+Una cantante famosa opina que el cambio de hora daña la salud. Sabe de música, no de sueño ni de salud pública: ser experta en algo no da autoridad en otra cosa.
+
+Dos preguntas más, de sentido común, ayudan a pesar a cualquier autoridad.
 
 **¿Tiene un interés en juego?** Si alguien cobra por recomendar algo, tiene un motivo para decirlo aunque no sea cierto.
 

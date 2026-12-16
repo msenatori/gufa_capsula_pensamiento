@@ -24,11 +24,11 @@
       "explicacion": "Es el «vos también»: el médico puede ser incoherente, pero las razones para dejar de fumar siguen siendo las mismas."
     },
     {
-      "id": "testigo",
+      "id": "responder",
       "tipo": "abierta",
-      "enunciado": "En un choque, el único testigo es amigo de uno de los conductores. ¿Es un ad hominem tenerlo en cuenta? Explicá en una frase.",
-      "respuesta_modelo": "No: es un testimonio que no se puede comprobar, y que el testigo tenga motivos para favorecer a su amigo es razón para darle menos peso.",
-      "explicacion": "Con un testimonio, quién habla sí importa. Con un argumento, lo que importa son las razones."
+      "enunciado": "En una reunión, alguien propone cambiar el horario del club y otro contesta: «Vos llegaste hace un mes, no opines». Escribí una respuesta que discuta la propuesta y no a la persona.",
+      "respuesta_modelo": "Por ejemplo: «¿Por qué conviene el cambio? Si el horario nuevo deja afuera a los que trabajan hasta tarde, eso sería un problema».",
+      "explicacion": "Cuánto hace que alguien llegó no dice nada de si su propuesta es buena: la respuesta útil va a las razones."
     }
   ],
   "repaso": [

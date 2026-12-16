@@ -1,5 +1,5 @@
 {
-  "original": "0497a28dfa99",
+  "original": "47754be4a534",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022), chapter 5: Logic and Reasoning",
@@ -7,7 +7,7 @@
     },
     "forallx": {
       "titulo": "forall x: Calgary. An Introduction to Formal Logic",
-      "por_que": "An open logic textbook. Part I, «Key notions of logic», explains what an argument is and when it is valid or sound; part II introduces the conditional and the forms that use it. With exercises."
+      "por_que": "An open logic textbook. Part I, «Key notions of logic», explains what an argument is and when it is valid or sound; part II introduces the conditional, and part IV the rules that use it: modus ponens in §17.4 and modus tollens in §19.2. With exercises."
     },
     "falacias-es": {
       "titulo": "Falacia (Spanish Wikipedia)",
@@ -36,6 +36,14 @@
     "autoridad-en": {
       "titulo": "Argument from authority (English Wikipedia)",
       "por_que": "When appealing to an authority is reasonable and when it's a fallacy, for example when it speaks outside its field."
+    },
+    "caridad-es": {
+      "titulo": "Principio de caridad (Spanish Wikipedia)",
+      "por_que": "What the principle of charity is: interpreting what someone else says in the most reasonable way."
+    },
+    "caridad-en": {
+      "titulo": "Principle of charity (English Wikipedia)",
+      "por_que": "The principle of charity in philosophy and argumentation: interpreting others' statements in their most reasonable version."
     }
   }
 }

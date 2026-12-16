@@ -1,9 +1,9 @@
 {
-  "original": "e267959faedd",
+  "original": "5bc89e77cd3f",
   "titulo": "What follows from an «if… then»",
   "fuentes": {
     "forallx": {
-      "para_que": "Part II introduces the conditional and the valid forms that use it."
+      "para_que": "Part II introduces the conditional; modus ponens is in part IV, §17.4, and modus tollens in §19.2."
     }
   },
   "preguntas": {
