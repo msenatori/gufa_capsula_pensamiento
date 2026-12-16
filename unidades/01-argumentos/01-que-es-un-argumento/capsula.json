@@ -1,0 +1,32 @@
+{
+  "id": "argumentos/01",
+  "titulo": "Qué es un argumento",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    { "ref": "filosofia", "para_que": "§5.3 define argumento, premisa y conclusión." },
+    { "ref": "forallx", "para_que": "La parte I empieza por la misma pregunta: qué cuenta como argumento." }
+  ],
+  "preguntas": [
+    {
+      "id": "cual-es",
+      "tipo": "opcion",
+      "enunciado": "¿Cuál de estos mensajes es un argumento?",
+      "opciones": [
+        "«Este verano hace un calor insoportable.»",
+        "«Se quemó la tostada porque me distraje con el teléfono.»",
+        "«Llevá paraguas: el pronóstico anuncia lluvia para la tarde.»"
+      ],
+      "correcta": 2,
+      "explicacion": "El tercero da una razón (el pronóstico) para que aceptes otra cosa (llevar paraguas). El primero es una afirmación suelta. El segundo es una explicación: nadie duda de que la tostada se quemó, solo cuenta por qué pasó."
+    },
+    {
+      "id": "explicacion",
+      "tipo": "abierta",
+      "enunciado": "Con tus palabras: ¿qué diferencia a un argumento de una explicación?",
+      "respuesta_modelo": "Un argumento da razones para creer algo que todavía está en duda. Una explicación parte de algo que ya se acepta y cuenta por qué pasó.",
+      "explicacion": "La pregunta que sirve es: ¿la frase quiere convencerme de algo, o me cuenta la causa de algo que ya sé? Las dos usan «porque», así que la palabra sola no alcanza."
+    }
+  ]
+}

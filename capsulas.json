@@ -1,0 +1,129 @@
+{
+  "id": "pensamiento-critico",
+  "titulo": "Pensamiento crítico en cápsulas",
+  "version": "0.1.0",
+  "repo": "msenatori/gufa_capsula_pensamiento",
+  "idiomas": ["es", "en"],
+  "licencia": "CC-BY-SA-4.0",
+  "descripcion": "Una idea por día, en 2 o 3 minutos de lectura, para aprender a pesar razones y evidencia: argumentos, falacias, sesgos, fuentes, probabilidad, causas y cómo leer una noticia o un estudio.",
+  "repaso": [1, 3, 7],
+  "unidades": [
+    {
+      "id": "argumentos",
+      "numero": 1,
+      "titulo": "Argumentos",
+      "capsulas": [
+        { "numero": 1, "titulo": "Qué es un argumento", "carpeta": "01-que-es-un-argumento" },
+        { "numero": 2, "titulo": "Premisas y conclusión", "carpeta": "02-premisas-y-conclusion" },
+        { "numero": 3, "titulo": "Lo que el argumento no dice", "carpeta": "03-premisas-implicitas" },
+        { "numero": 4, "titulo": "Validez: cuando la conclusión se sigue", "carpeta": "04-validez" },
+        { "numero": 5, "titulo": "Solidez: dos maneras de objetar" },
+        { "numero": 6, "titulo": "Deducción e inducción" },
+        { "numero": 7, "titulo": "Dos trampas del «si… entonces»" },
+        { "numero": 8, "tipo": "integracion", "titulo": "Integración: las cámaras del edificio" }
+      ]
+    },
+    {
+      "id": "falacias",
+      "numero": 2,
+      "titulo": "Falacias",
+      "capsulas": [
+        { "numero": 1, "titulo": "Qué es una falacia" },
+        { "numero": 2, "titulo": "El hombre de paja" },
+        { "numero": 3, "titulo": "Contra la persona" },
+        { "numero": 4, "titulo": "El falso dilema" },
+        { "numero": 5, "titulo": "La pendiente resbaladiza" },
+        { "numero": 6, "titulo": "Apelar a una autoridad" },
+        { "numero": 7, "titulo": "La generalización apresurada" },
+        { "numero": 8, "tipo": "integracion", "titulo": "Integración: la discusión del lomo de burro" }
+      ]
+    },
+    {
+      "id": "sesgos",
+      "numero": 3,
+      "titulo": "Sesgos cognitivos",
+      "capsulas": [
+        { "numero": 1, "titulo": "Qué es un sesgo cognitivo" },
+        { "numero": 2, "titulo": "El sesgo de confirmación" },
+        { "numero": 3, "titulo": "El anclaje en la primera cifra" },
+        { "numero": 4, "titulo": "Lo que viene a la mente: la disponibilidad" },
+        { "numero": 5, "titulo": "El marco: lo mismo dicho de otra manera" },
+        { "numero": 6, "titulo": "«Era obvio»: el sesgo retrospectivo" },
+        { "numero": 7, "titulo": "El punto ciego: los sesgos son de los demás" },
+        { "numero": 8, "tipo": "integracion", "titulo": "Integración: una decisión revisada" }
+      ]
+    },
+    {
+      "id": "evidencia",
+      "numero": 4,
+      "titulo": "Evidencia y fuentes",
+      "capsulas": [
+        { "numero": 1, "titulo": "Afirmación, evidencia y fuente" },
+        { "numero": 2, "titulo": "Fuentes primarias y secundarias" },
+        { "numero": 3, "titulo": "Una anécdota no es un dato" },
+        { "numero": 4, "titulo": "¿Cómo lo sabe quien lo dice?" },
+        { "numero": 5, "titulo": "Leer de costado: la lectura lateral" },
+        { "numero": 6, "titulo": "Seguir una afirmación hasta su origen" },
+        { "numero": 7, "titulo": "Afirmaciones extraordinarias" },
+        { "numero": 8, "tipo": "integracion", "titulo": "Integración: verificar un mensaje reenviado" }
+      ]
+    },
+    {
+      "id": "probabilidad",
+      "numero": 5,
+      "titulo": "Probabilidad básica y tasas base",
+      "capsulas": [
+        { "numero": 1, "titulo": "La probabilidad como frecuencia" },
+        { "numero": 2, "titulo": "Riesgo relativo y riesgo absoluto" },
+        { "numero": 3, "titulo": "La tasa base" },
+        { "numero": 4, "titulo": "Falsos positivos" },
+        { "numero": 5, "titulo": "Contar personas en vez de porcentajes" },
+        { "numero": 6, "titulo": "La falacia del jugador" },
+        { "numero": 7, "titulo": "La regresión a la media" },
+        { "numero": 8, "tipo": "integracion", "titulo": "Integración: el resultado de un análisis" }
+      ]
+    },
+    {
+      "id": "causas",
+      "numero": 6,
+      "titulo": "Correlación y causa",
+      "capsulas": [
+        { "numero": 1, "titulo": "Qué es una correlación" },
+        { "numero": 2, "titulo": "La tercera variable" },
+        { "numero": 3, "titulo": "¿Quién causa a quién?" },
+        { "numero": 4, "titulo": "Buscar hasta encontrar: las comparaciones múltiples" },
+        { "numero": 5, "titulo": "El experimento y el grupo de control" },
+        { "numero": 6, "titulo": "El sesgo de supervivencia" },
+        { "numero": 7, "tipo": "integracion", "titulo": "Integración: el titular que promete una causa" }
+      ]
+    },
+    {
+      "id": "noticias",
+      "numero": 7,
+      "titulo": "Cómo leer una noticia",
+      "capsulas": [
+        { "numero": 1, "titulo": "El titular no es la noticia" },
+        { "numero": 2, "titulo": "Hechos, interpretación y opinión" },
+        { "numero": 3, "titulo": "¿Quién habla en la nota?" },
+        { "numero": 4, "titulo": "Números sin contexto" },
+        { "numero": 5, "titulo": "Fotos y videos fuera de lugar" },
+        { "numero": 6, "titulo": "Lo que la nota no cuenta" },
+        { "numero": 7, "tipo": "integracion", "titulo": "Integración: dos medios, un mismo hecho" }
+      ]
+    },
+    {
+      "id": "estudios",
+      "numero": 8,
+      "titulo": "Cómo leer un estudio",
+      "capsulas": [
+        { "numero": 1, "titulo": "Qué tipo de estudio es" },
+        { "numero": 2, "titulo": "A quiénes estudiaron" },
+        { "numero": 3, "titulo": "Placebo y doble ciego" },
+        { "numero": 4, "titulo": "Cuánto cambió: el tamaño del efecto" },
+        { "numero": 5, "titulo": "Un estudio no es el consenso" },
+        { "numero": 6, "titulo": "Revisiones sistemáticas" },
+        { "numero": 7, "tipo": "integracion", "titulo": "Integración: de la nota al estudio" }
+      ]
+    }
+  ]
+}

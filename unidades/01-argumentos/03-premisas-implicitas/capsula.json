@@ -1,0 +1,31 @@
+{
+  "id": "argumentos/03",
+  "titulo": "Lo que el argumento no dice",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    { "ref": "filosofia", "para_que": "§5.3, sobre cómo reconstruir un argumento antes de evaluarlo." }
+  ],
+  "preguntas": [
+    {
+      "id": "oculta",
+      "tipo": "opcion",
+      "enunciado": "«Es abogada, así que seguro sabe arreglar el contrato del alquiler.» ¿Qué premisa queda sin decir?",
+      "opciones": [
+        "Todos los contratos de alquiler son iguales.",
+        "Quien es abogada sabe arreglar un contrato de alquiler.",
+        "Ella tiene un contrato de alquiler."
+      ],
+      "correcta": 1,
+      "explicacion": "Para pasar de «es abogada» a «sabe arreglar el contrato» hace falta suponer que las abogadas saben de contratos de alquiler. Dicho en voz alta se puede discutir: una abogada penalista quizás no."
+    },
+    {
+      "id": "caridad",
+      "tipo": "abierta",
+      "enunciado": "Si a un argumento le falta una premisa, ¿cuál conviene suponer, y por qué?",
+      "respuesta_modelo": "La más razonable que haga funcionar el argumento, la que quien habla aceptaría. Así evaluás el argumento en su mejor versión y no uno más débil inventado por vos.",
+      "explicacion": "Es el principio de caridad. Si el argumento falla aun con la premisa más razonable, la crítica es mucho más fuerte."
+    }
+  ]
+}

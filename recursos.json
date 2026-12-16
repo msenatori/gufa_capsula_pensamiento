@@ -1,0 +1,48 @@
+{
+  "recursos": [
+    {
+      "id": "filosofia",
+      "titulo": "Introduction to Philosophy (2022), capítulo 5: Logic and Reasoning",
+      "autor": "Nathan Smith y otros, OpenStax",
+      "url": "https://openstax.org/books/introduction-philosophy/pages/5-3-arguments",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Libro abierto y gratuito. §5.3 define argumento, premisas y conclusión; §5.4 compara deducción, inducción y abducción; §5.5 ordena las falacias informales."
+    },
+    {
+      "id": "forallx",
+      "titulo": "forall x: Calgary. An Introduction to Formal Logic",
+      "autor": "P. D. Magnus, Tim Button, Robert Trueman y Richard Zach",
+      "url": "https://forallx.openlogicproject.org/",
+      "licencia": "CC-BY-4.0",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Manual abierto de lógica. La parte I, «Key notions of logic», explica qué es un argumento y cuándo es válido o sólido, con ejemplos para practicar."
+    },
+    {
+      "id": "falacias-es",
+      "titulo": "Falacia (Wikipedia en español)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Falacia",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "Qué es una falacia, la diferencia entre formales e informales y una lista con un artículo por falacia."
+    },
+    {
+      "id": "falacias-en",
+      "titulo": "List of fallacies (Wikipedia en inglés)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/List_of_fallacies",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "Lista ordenada de falacias formales e informales, cada una con su artículo y ejemplos."
+    }
+  ]
+}

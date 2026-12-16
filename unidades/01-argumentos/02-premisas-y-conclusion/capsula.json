@@ -1,0 +1,27 @@
+{
+  "id": "argumentos/02",
+  "titulo": "Premisas y conclusión",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    { "ref": "filosofia", "para_que": "§5.3 muestra cómo separar premisas y conclusión y escribirlas en orden." }
+  ],
+  "preguntas": [
+    {
+      "id": "conclusion",
+      "tipo": "opcion",
+      "enunciado": "«Ya que el museo cierra los lunes y hoy es lunes, mejor vamos mañana.» ¿Cuál es la conclusión?",
+      "opciones": ["El museo cierra los lunes.", "Hoy es lunes.", "Mejor vamos mañana."],
+      "correcta": 2,
+      "explicacion": "«Ya que» marca las razones: el museo cierra los lunes y hoy es lunes. Lo que esas razones apoyan es ir mañana. La conclusión llegó al final, pero podría haber ido primero."
+    },
+    {
+      "id": "pregunta-clave",
+      "tipo": "abierta",
+      "enunciado": "¿Qué pregunta conviene hacerse primero para encontrar la conclusión de un argumento?",
+      "respuesta_modelo": "¿Qué me quiere hacer creer o hacer quien habla? Lo que responde eso es la conclusión; lo que se da como apoyo son las premisas.",
+      "explicacion": "Las palabras indicadoras ayudan, pero muchas veces no están. Buscar primero qué se quiere lograr funciona siempre."
+    }
+  ]
+}
