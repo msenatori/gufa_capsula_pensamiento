@@ -150,31 +150,39 @@
       "id": "sesgos",
       "numero": 4,
       "titulo": "Sesgos cognitivos",
+      "color": "violeta",
+      "icono": "bombilla",
       "capsulas": [
         {
           "numero": 1,
-          "titulo": "Qué es un sesgo, y cómo se sabe que existe"
+          "titulo": "Qué es un sesgo, y cómo se sabe que existe",
+          "carpeta": "01-que-es-un-sesgo"
         },
         {
           "numero": 2,
-          "titulo": "El anclaje en la primera cifra"
+          "titulo": "El anclaje en la primera cifra",
+          "carpeta": "02-anclaje"
         },
         {
           "numero": 3,
-          "titulo": "El marco: ganar o perder lo mismo"
+          "titulo": "El marco: ganar o perder lo mismo",
+          "carpeta": "03-efecto-marco"
         },
         {
           "numero": 4,
-          "titulo": "El costo hundido"
+          "titulo": "El costo hundido",
+          "carpeta": "04-costo-hundido"
         },
         {
           "numero": 5,
-          "titulo": "Cuando un efecto no se replica"
+          "titulo": "Cuando un efecto no se replica",
+          "carpeta": "05-cuando-no-se-replica"
         },
         {
           "numero": 6,
           "tipo": "integracion",
-          "titulo": "Integración: una decisión revisada"
+          "titulo": "Integración: una decisión revisada",
+          "carpeta": "06-integracion-decision"
         }
       ]
     },

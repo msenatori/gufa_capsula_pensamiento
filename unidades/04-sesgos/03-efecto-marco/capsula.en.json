@@ -1,0 +1,42 @@
+{
+  "original": "a0c10e204b8e",
+  "titulo": "The frame: gaining or losing the same thing",
+  "fuentes": {
+    "many-labs": {
+      "para_que": "The disease problem (effect 2, gain versus loss framing): the two versions, the result and its size compared with the original (table 2)."
+    },
+    "marco-es": {
+      "para_que": "Defines the framing effect: preferences depend on how the problem is presented."
+    },
+    "marco-en": {
+      "para_que": "The framing effect with options presented as gains or as losses."
+    }
+  },
+  "preguntas": {
+    "carteles": {
+      "enunciado": "A bank promotes a savings plan with two posters: «sign up and you gain the interest» and «don't sign up and you lose it». What changes between them?",
+      "explicacion": "The plan is the same. And the words matter: told as a loss, people choose differently.",
+      "opciones": [
+        "Only how it's told: as something gained or something lost.",
+        "What happens to your money: the second plan pays less.",
+        "Nothing that matters: people look at the plan, not the words."
+      ]
+    },
+    "gimnasio": {
+      "enunciado": "A gym advertises: «Almost all our members keep coming after the first month». Write the same information told as a loss.",
+      "explicacion": "It's the same fact. If one version convinces you more than the other, what weighed was the frame.",
+      "respuesta_modelo": "«Some of our members stop coming before the first month is over.»"
+    }
+  },
+  "repaso": {
+    "seguro": {
+      "enunciado": "Faced with the same risky decision, when are people more likely to prefer the safe option?",
+      "explicacion": "Told as a gain, we prefer to lock it in; told as a loss, we gamble so as not to lose. The numbers are the same in both cases.",
+      "opciones": [
+        "When the options are told in terms of what is lost.",
+        "When the options come with more numbers and detail.",
+        "When the options are told in terms of what is gained."
+      ]
+    }
+  }
+}

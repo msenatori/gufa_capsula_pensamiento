@@ -1,0 +1,42 @@
+{
+  "original": "e7f457c38e83",
+  "titulo": "The sunk cost",
+  "fuentes": {
+    "many-labs": {
+      "para_que": "The ticket experiment (effect 1, sunk costs): the definition, the result of the original and of the replication, and in how many samples it was significant (table 2)."
+    },
+    "costo-hundido-es": {
+      "para_que": "Defines the sunk cost and says that, for traditional economics, it shouldn't influence decisions."
+    },
+    "costo-hundido-en": {
+      "para_que": "The sunk cost and the mistake of carrying on with something because of what has already been invested."
+    }
+  },
+  "preguntas": {
+    "ceramica": {
+      "enunciado": "You paid in advance for a pottery course, non-refundable. Halfway through you realise you don't enjoy it and it eats hours you need. Which reasoning falls for the sunk cost?",
+      "explicacion": "The course money is spent whether you continue or not, so it's no reason to carry on. Trying a few more classes looks at what's ahead, not at what's spent.",
+      "opciones": [
+        "«Maybe it's hard because I'm just starting: I'll give it a few more classes.»",
+        "«I've paid for it, and if I quit now I waste the money: I'll see it out.»",
+        "«That money won't come back whatever I do: I'll decide by my hours.»"
+      ]
+    },
+    "sistema": {
+      "enunciado": "A company invested heavily in a system that works badly, and someone says: «After all we've put in, we can't abandon it». Write the question it's better to ask instead.",
+      "explicacion": "The investment won't come back with either option. What counts is what each path costs and gives from today on.",
+      "respuesta_modelo": "«If we were choosing from scratch today, having spent nothing, would we choose to keep this system or to change?»"
+    }
+  },
+  "repaso": {
+    "serie": {
+      "enunciado": "You're deciding whether to keep watching a series you don't like. Which of these is a sunk cost?",
+      "explicacion": "The hours already watched won't come back, whether you watch the rest or not. The hours left and what you'd pay still depend on what you decide.",
+      "opciones": [
+        "The hours you've already spent watching the first seasons.",
+        "The hours you'd still need to get to the end of the series.",
+        "What you'll pay each month if you keep the subscription."
+      ]
+    }
+  }
+}

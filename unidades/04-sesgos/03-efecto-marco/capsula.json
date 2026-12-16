@@ -1,0 +1,56 @@
+{
+  "id": "sesgos/03",
+  "titulo": "El marco: ganar o perder lo mismo",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "many-labs",
+      "para_que": "El problema de la enfermedad (efecto 2, ganancia contra pérdida): las dos versiones, el resultado y su tamaño comparado con el original (tabla 2)."
+    },
+    {
+      "ref": "marco-es",
+      "para_que": "Define el efecto marco: las preferencias dependen de cómo se presenta el problema."
+    },
+    {
+      "ref": "marco-en",
+      "para_que": "El efecto marco con opciones presentadas como ganancia o como pérdida."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "carteles",
+      "tipo": "opcion",
+      "enunciado": "Un banco promociona un plan de ahorro con dos carteles: «si te sumás, ganás los intereses» y «si no te sumás, los perdés». ¿Qué cambia entre los dos?",
+      "opciones": [
+        "Solo cómo se cuenta: como algo que se gana o que se pierde.",
+        "Lo que pasa con tu plata: el plan del segundo paga menos.",
+        "Nada que importe: la gente mira el plan, no las palabras."
+      ],
+      "correcta": 0,
+      "explicacion": "El plan es el mismo. Y las palabras importan: contado como pérdida, la gente elige distinto."
+    },
+    {
+      "id": "gimnasio",
+      "tipo": "abierta",
+      "enunciado": "Un gimnasio anuncia: «Casi todos nuestros socios siguen viniendo después del primer mes». Escribí la misma información contada como pérdida.",
+      "respuesta_modelo": "«Algunos de nuestros socios dejan de venir antes de que termine el primer mes.»",
+      "explicacion": "Es el mismo dato. Si una versión te convence más que la otra, lo que pesó fue el marco."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "seguro",
+      "tipo": "opcion",
+      "enunciado": "Ante una misma decisión con riesgo, ¿cuándo es más probable que la gente prefiera la opción segura?",
+      "opciones": [
+        "Cuando las opciones se cuentan por lo que se pierde.",
+        "Cuando las opciones traen más números y más detalle.",
+        "Cuando las opciones se cuentan por lo que se gana."
+      ],
+      "correcta": 2,
+      "explicacion": "Contado como ganancia, preferimos asegurar; contado como pérdida, arriesgamos para no perder. Los números son los mismos en los dos casos."
+    }
+  ]
+}

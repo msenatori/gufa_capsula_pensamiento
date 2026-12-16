@@ -1,0 +1,43 @@
+{
+  "original": "5296ede9e4a0",
+  "titulo": "Integration: a decision revisited",
+  "fuentes": {
+    "many-labs": {
+      "para_que": "Anchoring, framing and the sunk cost, three effects that replicated, and why it matters that a result is repeated."
+    }
+  },
+  "preguntas": {
+    "norma": {
+      "enunciado": "Norma says: «After everything we've already paid them, we can't change companies now». What's wrong with her reason?",
+      "explicacion": "The deposit is lost with either company, so it can't help choose between them. The new one running late is a risk to weigh, but it isn't what's wrong with what she said.",
+      "opciones": [
+        "That she leans on a deposit that won't come back, whether they stay or not.",
+        "That she doesn't consider that the new company could also fall behind.",
+        "That she's swayed by the first figure she heard about the roof."
+      ]
+    },
+    "gustavo": {
+      "enunciado": "Gustavo says what the company asks now, next to «a fortune», is practically a gift. What's wrong with his comparison?",
+      "explicacion": "«A fortune» isn't a reference price: it's a figure the same company said earlier. To know whether it's cheap you have to compare it with what others charge.",
+      "opciones": [
+        "That the company has shown it doesn't deliver and shouldn't get more money.",
+        "That the new price is higher than the one he's working out in his head.",
+        "That he compares against a figure said in passing, not against other prices."
+      ]
+    },
+    "paula-raul": {
+      "enunciado": "With Paula's version, changing companies seems a bad idea; with Raúl's, Norma sees it more favourably. What happened?",
+      "explicacion": "Both sentences say the same thing: the March classes are lost and the rest are kept. All that changed is whether they told what's lost or what's saved.",
+      "opciones": [
+        "That Raúl's version had information that Paula's was hiding.",
+        "That they told the same thing, once by what's lost and once by what's kept.",
+        "That Norma misunderstood and thought they were two different plans."
+      ]
+    },
+    "azul": {
+      "enunciado": "What would you ask Raúl about the blue study before painting the gym?",
+      "explicacion": "A single study, told second-hand, isn't enough: striking effects sometimes don't show up again when they're repeated properly.",
+      "respuesta_modelo": "Whether anyone repeated it with other people and it came out again, how many people took part and who ran it."
+    }
+  }
+}

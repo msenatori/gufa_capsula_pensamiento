@@ -120,6 +120,138 @@
       "tipo": "articulo",
       "revisado": null,
       "por_que": "El principio de caridad en filosofía y en la argumentación: interpretar las afirmaciones de otros en su versión más razonable."
+    },
+    {
+      "id": "many-labs",
+      "titulo": "Investigating variation in replicability: A «Many Labs» replication project (Social Psychology, 2014, 45(3), 142-152)",
+      "autor": "Richard A. Klein, Kate A. Ratliff, Michelangelo Vianello y otros, con Brian A. Nosek",
+      "url": "https://eprints.lse.ac.uk/65158/",
+      "licencia": "sin-licencia-abierta",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "La versión aceptada del artículo, de lectura libre en el repositorio de la LSE (© 2014 Hogrefe; DOI 10.1027/1864-9335/a000178): el curso solo la enlaza y la cita. Repitió trece efectos con el mismo procedimiento en 36 muestras y 6.344 personas. Describe cada experimento (el costo hundido, el marco de ganancia o pérdida, el anclaje, la bandera, los billetes) y en la tabla 2 compara el efecto original con el de la réplica: diez se replicaron con claridad, uno con apoyo débil y dos no."
+    },
+    {
+      "id": "doyen-2012",
+      "titulo": "Behavioral Priming: It's All in the Mind, but Whose Mind? (PLoS ONE, 2012, 7(1): e29081)",
+      "autor": "Stéphane Doyen, Olivier Klein, Cora-Lise Pichon y Axel Cleeremans",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0029081",
+      "licencia": "CC-BY",
+      "idioma": "en",
+      "tipo": "documento",
+      "revisado": null,
+      "por_que": "Artículo abierto, con licencia Creative Commons Attribution (sin versión indicada). Intentó replicar el estudio de 1996 según el cual leer palabras de vejez hace caminar más lento: con sensores infrarrojos y 120 participantes no encontró el efecto, y lo encontró solo cuando quienes conducían el experimento esperaban que la gente caminara más lento."
+    },
+    {
+      "id": "sesgo-es",
+      "titulo": "Sesgo cognitivo (Wikipedia en español)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Sesgo_cognitivo",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "Qué es un sesgo cognitivo: una desviación en el procesamiento mental que lleva a juicios inexactos."
+    },
+    {
+      "id": "sesgo-en",
+      "titulo": "Cognitive bias (Wikipedia en inglés)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Cognitive_bias",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "Define el sesgo cognitivo como un patrón sistemático de desvío de la norma o de la racionalidad en el juicio."
+    },
+    {
+      "id": "anclaje-es",
+      "titulo": "Efecto de anclaje (Wikipedia en español)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Efecto_de_anclaje",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "El anclaje: la tendencia a confiar demasiado en la primera información que se recibe al decidir."
+    },
+    {
+      "id": "anclaje-en",
+      "titulo": "Anchoring effect (Wikipedia en inglés)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Anchoring_effect",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "El anclaje como un punto de referencia que influye en el juicio aunque no tenga relación con lo que se juzga."
+    },
+    {
+      "id": "marco-es",
+      "titulo": "Efecto marco (Wikipedia en español)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Efecto_marco",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "El efecto marco: las preferencias ante una decisión dependen de cómo se presenta el problema."
+    },
+    {
+      "id": "marco-en",
+      "titulo": "Framing effect (psychology) (Wikipedia en inglés)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Framing_effect_(psychology)",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "El efecto marco con opciones lógicamente iguales: contadas como ganancia se prefiere lo seguro; como pérdida, lo incierto."
+    },
+    {
+      "id": "costo-hundido-es",
+      "titulo": "Costo hundido (Wikipedia en español)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Costo_hundido",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "Qué es un costo hundido y por qué, según la economía tradicional, no debería influir en las decisiones."
+    },
+    {
+      "id": "costo-hundido-en",
+      "titulo": "Sunk cost (Wikipedia en inglés)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Sunk_cost",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "Qué es un costo hundido, por qué no debería pesar en las decisiones sobre el futuro y cómo pesa igual en la vida diaria."
+    },
+    {
+      "id": "replicacion-es",
+      "titulo": "Crisis de replicación (Wikipedia en español)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Crisis_de_replicaci%C3%B3n",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "Qué es la crisis de replicación y por qué se discute sobre todo en psicología y en medicina."
+    },
+    {
+      "id": "replicacion-en",
+      "titulo": "Replication crisis (Wikipedia en inglés)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Replication_crisis",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "La crisis de replicación: resultados científicos publicados que no se pueden reproducir, y la diferencia entre reproducir un análisis y replicar un estudio."
     }
   ]
 }

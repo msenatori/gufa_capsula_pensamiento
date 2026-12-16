@@ -1,0 +1,45 @@
+{
+  "original": "47b008eadd70",
+  "titulo": "When an effect doesn't replicate",
+  "fuentes": {
+    "many-labs": {
+      "para_que": "The flag (effect 9) and the banknotes (effect 10): what the originals claimed, that their materials were used and that they didn't replicate (results and table 2)."
+    },
+    "doyen-2012": {
+      "para_que": "The walking replication: infrared sensors, 120 participants, no effect, and the effect only when those running it expected to see it (abstract and experiments 1 and 2)."
+    },
+    "replicacion-es": {
+      "para_que": "What the replication crisis is and why it is discussed mostly in psychology and medicine."
+    },
+    "replicacion-en": {
+      "para_que": "The replication crisis: published results that can't be reproduced."
+    }
+  },
+  "preguntas": {
+    "cafe": {
+      "enunciado": "A small study finds that smelling coffee before an exam improves marks. Other teams repeat it with more people and the same method, and there's no difference. What should you think?",
+      "explicacion": "Being published once isn't enough. Different people may matter, but someone would have to show what changes.",
+      "opciones": [
+        "That the effect exists, because it was published and that's proof.",
+        "That the repeats failed because the people taking part were different.",
+        "That there's no good evidence for the effect, however striking it seemed."
+      ]
+    },
+    "musica-clasica": {
+      "enunciado": "You read: «A study proved that listening to classical music makes you more generous». Write two questions you'd ask before believing it.",
+      "explicacion": "A single study, especially a small one, can produce an effect that doesn't come back.",
+      "respuesta_modelo": "Has anyone repeated it with other people and did it come out again? How many people took part?"
+    }
+  },
+  "repaso": {
+    "expectativa": {
+      "enunciado": "A team repeats a famous study and doesn't find the effect. It finds it only when those running the experiment know what result is expected. What does that suggest?",
+      "explicacion": "If the effect only shows up when whoever runs it knows what to expect, the expectation is a simpler explanation than the effect itself.",
+      "opciones": [
+        "That the effect is real but small, and you have to know how to look.",
+        "That what the experimenters expected may have produced the effect.",
+        "That the first attempt failed because they didn't know the method well."
+      ]
+    }
+  }
+}

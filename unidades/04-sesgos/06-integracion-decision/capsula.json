@@ -1,0 +1,58 @@
+{
+  "id": "sesgos/06",
+  "titulo": "Integración: una decisión revisada",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 6,
+  "fuentes": [
+    {
+      "ref": "many-labs",
+      "para_que": "El anclaje, el marco y el costo hundido, tres efectos que se replicaron, y por qué importa que un resultado se repita."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "norma",
+      "tipo": "opcion",
+      "enunciado": "Norma dice: «Con todo lo que ya le pagamos, no podemos cambiar de empresa ahora». ¿Qué falla en su razón?",
+      "opciones": [
+        "Que se apoya en un anticipo que no vuelve, se quede con la empresa o no.",
+        "Que no tiene en cuenta que la empresa nueva también podría atrasarse.",
+        "Que se deja llevar por la primera cifra que escuchó sobre el techo."
+      ],
+      "correcta": 0,
+      "explicacion": "El anticipo está perdido con cualquiera de las dos empresas, así que no sirve para elegir entre ellas. Que la nueva se atrase es un riesgo a pesar, pero no es lo que falla en lo que dijo."
+    },
+    {
+      "id": "gustavo",
+      "tipo": "opcion",
+      "enunciado": "Gustavo dice que lo que pide la empresa ahora, al lado de «una fortuna», es casi regalado. ¿Qué falla en su comparación?",
+      "opciones": [
+        "Que la empresa ya mostró que no cumple y no hay que darle más plata.",
+        "Que el precio nuevo es más caro de lo que él calcula de cabeza.",
+        "Que compara contra una cifra dicha al pasar y no contra otros precios."
+      ],
+      "correcta": 2,
+      "explicacion": "«Una fortuna» no es un precio de referencia: es una cifra que la misma empresa dijo antes. Para saber si es barato hay que compararlo con lo que cobran otras."
+    },
+    {
+      "id": "paula-raul",
+      "tipo": "opcion",
+      "enunciado": "Con la versión de Paula, cambiar de empresa parece mala idea; con la de Raúl, Norma lo ve mejor. ¿Qué pasó?",
+      "opciones": [
+        "Que la versión de Raúl traía información que la de Paula ocultaba.",
+        "Que contaron lo mismo, una por lo que se pierde y otra por lo que queda.",
+        "Que Norma no entendió bien y creyó que eran dos planes diferentes."
+      ],
+      "correcta": 1,
+      "explicacion": "Las dos frases dicen lo mismo: se pierden las clases de marzo y se conservan las demás. Lo único que cambió es si se contó lo que se pierde o lo que se salva."
+    },
+    {
+      "id": "azul",
+      "tipo": "abierta",
+      "enunciado": "¿Qué le preguntarías a Raúl sobre el estudio del azul antes de pintar el gimnasio?",
+      "respuesta_modelo": "Si alguien lo repitió con otra gente y volvió a dar, con cuántas personas se hizo y quién lo hizo.",
+      "explicacion": "Un solo estudio, y contado de segunda mano, no alcanza: los efectos llamativos a veces no vuelven a aparecer cuando se los repite bien."
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "id": "sesgos/01",
+  "titulo": "Qué es un sesgo, y cómo se sabe que existe",
+  "version": "0.1.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "sesgo-es",
+      "para_que": "Define el sesgo cognitivo como una desviación en el juicio."
+    },
+    {
+      "ref": "sesgo-en",
+      "para_que": "Define el sesgo como un patrón sistemático de desvío en el juicio."
+    },
+    {
+      "ref": "many-labs",
+      "para_que": "Trece efectos repetidos en 36 muestras con 6.344 personas: diez se confirmaron, y el efecto pesó más que la muestra o el lugar (resumen y discusión)."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "clima",
+      "tipo": "opcion",
+      "enunciado": "Una app del clima acierta la mitad de los días y falla para cualquier lado. Otra falla casi siempre, y siempre anuncia más calor del que hace. ¿Cuál se parece a un sesgo?",
+      "opciones": [
+        "Las dos por igual, porque las dos se equivocan muy seguido.",
+        "La segunda, porque sus errores van siempre hacia el mismo lado.",
+        "La primera, porque falla más días y sus errores son imprevisibles."
+      ],
+      "correcta": 1,
+      "explicacion": "Lo que define un sesgo no es cuánto se falla sino hacia dónde: la segunda se equivoca siempre para el mismo lado. Los errores de la primera se parecen más al azar."
+    },
+    {
+      "id": "musica",
+      "tipo": "abierta",
+      "enunciado": "Querés saber si la música de fondo cambia cuánto tiempo se queda la gente en una librería. ¿Cómo lo probarías con dos grupos?",
+      "respuesta_modelo": "Sortear qué días hay música y qué días no, dejar todo lo demás igual y comparar cuánto tiempo se queda la gente en cada caso.",
+      "explicacion": "Al azar y con una sola diferencia: así, si el tiempo cambia, la causa es la música y no el día, el clima o el tipo de cliente."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "repetir",
+      "tipo": "opcion",
+      "enunciado": "Un experimento con un grupo chico de estudiantes muestra un efecto sorprendente. ¿Qué daría más confianza en que el efecto existe?",
+      "opciones": [
+        "Que otros equipos lo repitan con otra gente y vuelva a aparecer.",
+        "Que el artículo salga en una revista conocida y sea muy citado.",
+        "Que el efecto sea grande y sorprenda a todos los que lo lean."
+      ],
+      "correcta": 0,
+      "explicacion": "Una revista conocida o un efecto llamativo no descartan la casualidad. Que vuelva a aparecer con otra gente, sí."
+    },
+    {
+      "id": "donde",
+      "tipo": "opcion",
+      "enunciado": "Un proyecto repitió trece efectos de la psicología con el mismo procedimiento en 36 muestras de varios países. ¿Qué encontró sobre lo que hacía variar los resultados?",
+      "opciones": [
+        "Que el resultado dependía sobre todo del país donde se hacía.",
+        "Que en línea los efectos salían mucho más chicos que en persona.",
+        "Que pesaba mucho más qué efecto era que dónde se lo estudiaba."
+      ],
+      "correcta": 2,
+      "explicacion": "En Many Labs, ni el país ni hacerlo en línea o en un laboratorio cambiaron mucho los resultados: lo que más pesaba era el efecto en sí."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "original": "394b1c50a962",
+  "titulo": "Anchoring on the first number",
+  "fuentes": {
+    "many-labs": {
+      "para_que": "The anchoring experiment (effect 3): the four questions, the result in every sample, the variation between samples and that the original underestimated it (tables 2 and 3, discussion)."
+    },
+    "anclaje-es": {
+      "para_que": "Defines the anchoring effect: relying too much on the first piece of information, the anchor."
+    },
+    "anclaje-en": {
+      "para_que": "Anchoring as a reference point that sways judgement even when it has nothing to do with what is being estimated."
+    }
+  },
+  "preguntas": {
+    "subasta": {
+      "enunciado": "At a charity auction, before bidding opens on a painting, the host mentions a sky-high figure. What should you expect?",
+      "explicacion": "Being exaggerated doesn't switch it off: in the experiment, the numbers were clearly too high or too low and pulled the estimates all the same.",
+      "opciones": [
+        "That nobody takes it seriously and the bids don't change at all.",
+        "That people distrust the auction and bid less than without the figure.",
+        "That the bids end up higher than if no figure had been mentioned."
+      ]
+    },
+    "presupuesto": {
+      "enunciado": "You need your roof fixed and the first roofer who comes quotes a very high price. What would you do to get an idea of what's reasonable that doesn't come from that figure?",
+      "explicacion": "A reference you find on your own gives you something to compare with that doesn't come from the anchor.",
+      "respuesta_modelo": "Ask for other quotes without mentioning the first one, or find out what was paid for similar jobs, before comparing."
+    }
+  },
+  "repaso": {
+    "arbol": {
+      "enunciado": "Two groups are asked to estimate the age of a tree. Beforehand, one group is shown a very low number and the other a very high one. What should you expect?",
+      "explicacion": "Each group moves towards the number it saw, even an absurd one. Knowing it's exaggerated isn't enough to correct the other way.",
+      "opciones": [
+        "That they estimate about the same, because both numbers were absurd.",
+        "That the low-number group estimates less than the high-number group.",
+        "That the high-number group estimates less, to make up for the excess."
+      ]
+    }
+  }
+}
