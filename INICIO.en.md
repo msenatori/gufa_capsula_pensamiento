@@ -1,10 +1,10 @@
 ---
-original: 9ad9e207d7dd
+original: 61746d5ba78b
 ---
 # Critical thinking in capsules
 
 <!--
-This is the course's home page on the GUFA site: it is shown above the programme, which the site builds by itself from
+This is the course's home page on the Paths To site: it is shown above the programme, which the site builds by itself from
 capsulas.json. The title above is not shown (the page already has one). Each "##" is a section.
 -->
 

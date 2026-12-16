@@ -1,7 +1,7 @@
 # Pensamiento crítico en cápsulas
 
 <!--
-Esta es la página de inicio del curso en el sitio de GUFA: se muestra arriba del programa, que el sitio arma solo desde
+Esta es la página de inicio del curso en el sitio de Paths To: se muestra arriba del programa, que el sitio arma solo desde
 capsulas.json. El título de arriba no se muestra (la página ya lo tiene). Cada "##" es una sección.
 -->
 

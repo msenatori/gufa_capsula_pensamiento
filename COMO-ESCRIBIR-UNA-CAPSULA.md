@@ -65,7 +65,7 @@ Cada cápsula vive en `unidades/<NN>-<unidad>/<NN>-<nombre>/`. El número es el 
 - `estado`: `borrador`, `revision` o `publicada`. Pasa a `publicada` cuando una persona la revisó.
 - `minutos`: lo que tarda en leerse y contestarse; 3 para una cápsula, hasta 6 para una integración.
 - `fuentes`: de dónde sale lo que dice, por el `id` de `recursos.json`, y para qué sirve cada una.
-- `preguntas`: las mismas que las autoevaluaciones de las clases de GUFA. Una de `opcion` lleva `opciones` y `correcta` (contando desde 0); una `abierta` lleva `respuesta_modelo`, y quien contesta se autoevalúa («la sabía» o «no del todo»). Las dos llevan `explicacion`. Cada pregunta se muestra en su propia tarjeta.
+- `preguntas`: las mismas que las autoevaluaciones de las clases de Paths To. Una de `opcion` lleva `opciones` y `correcta` (contando desde 0); una `abierta` lleva `respuesta_modelo`, y quien contesta se autoevalúa («la sabía» o «no del todo»). Las dos llevan `explicacion`. Cada pregunta se muestra en su propia tarjeta.
 - `repaso`: una o más preguntas, con la misma forma, que solo aparecen en los repasos, días después. Cuando hay varias, se van turnando. Las integraciones no llevan. Los `id` de `preguntas` y `repaso` no se repiten dentro de la cápsula.
 
 ### texto.md
@@ -96,7 +96,7 @@ Cada cápsula vive en `unidades/<NN>-<unidad>/<NN>-<nombre>/`. El número es el 
   El sitio pone «Por lo tanto», «Si» y «entonces» en el idioma de la página. Las palabras del diagrama cuentan para el tope de la tarjeta.
 - La traducción lleva las mismas marcas en las mismas secciones.
 - Uno o dos enlaces a Wikipedia en el idioma del archivo, para el concepto central. El sitio muestra su resumen al pasar por encima.
-- Las cápsulas en castellano usan voseo, como el resto de GUFA.
+- Las cápsulas en castellano usan voseo, como el resto de Paths To.
 
 ## Las preguntas
 
@@ -122,7 +122,7 @@ Cada cinco a siete cápsulas va una pieza de integración (`"tipo": "integracion
 
 ## Qué controla el validador
 
-`npm run validar -- ../gufa_capsula_pensamiento`, desde la app, revisa:
+`npm run validar -- ../capsulas-pensamiento`, desde la app, revisa:
 
 - que `capsulas.json`, cada `capsula.json` y `recursos.json` tengan la forma correcta;
 - que las unidades y las cápsulas estén numeradas en orden, y que cada carpeta esté nombrada en el plan;
@@ -140,4 +140,4 @@ Lo que no controla, y mira una persona: que haya una sola idea, que el ejemplo s
 
 ## Traducir
 
-La traducción va al lado del original (`capsula.en.json`, `texto.en.md`), la escribe una persona y anota de qué versión del original sale. `npm run traducir -- --plantilla <archivo>` da el punto de partida con la huella. Los detalles están en [docs/idiomas.md](https://github.com/msenatori/gufa/blob/main/docs/idiomas.md).
+La traducción va al lado del original (`capsula.en.json`, `texto.en.md`), la escribe una persona y anota de qué versión del original sale. `npm run traducir -- --plantilla <archivo>` da el punto de partida con la huella. Los detalles están en [docs/idiomas.md](https://github.com/pathsto/app/blob/main/docs/idiomas.md).
