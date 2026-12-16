@@ -1,0 +1,25 @@
+{
+  "original": "aabddab689d2",
+  "titulo": "Deduction and induction",
+  "fuentes": {
+    "filosofia": {
+      "para_que": "§5.4 compares deductive, inductive and abductive inferences."
+    }
+  },
+  "preguntas": {
+    "pizzeria": {
+      "enunciado": "«The five times I ordered from this pizza place it arrived late. Today it will arrive late too.» What kind of argument is it?",
+      "opciones": [
+        "Deductive and valid.",
+        "Inductive: it makes the conclusion probable without guaranteeing it.",
+        "It isn't an argument."
+      ],
+      "explicacion": "It starts from observed cases and projects to the next one. It can be fairly strong, but today the pizza could arrive on time without any premise being false."
+    },
+    "debilitar": {
+      "enunciado": "Add a premise to the pizza argument that makes it weaker.",
+      "respuesta_modelo": "For example: «Last week the pizza place hired more delivery riders.» With that fact, the earlier cases say less about today.",
+      "explicacion": "Adding premises to a valid deductive argument doesn't break it. With an inductive one, a new fact can weaken or strengthen it: that's why induction always stays open to revision."
+    }
+  }
+}

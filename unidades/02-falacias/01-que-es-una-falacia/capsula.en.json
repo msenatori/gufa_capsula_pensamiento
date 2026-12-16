@@ -1,0 +1,28 @@
+{
+  "original": "026efc903ae8",
+  "titulo": "What a fallacy is",
+  "fuentes": {
+    "filosofia": {
+      "para_que": "§5.5 defines fallacy and separates formal from informal ones."
+    },
+    "falacias-es": {
+      "para_que": "The definition and the list of formal and informal fallacies (in Spanish; the English list is in the course resources)."
+    }
+  },
+  "preguntas": {
+    "tipo": {
+      "enunciado": "«If it rains, the ground gets wet. The ground is wet. So it rained.» What kind of fallacy is it?",
+      "opciones": [
+        "Formal: the mistake is in the form, visible without knowing anything about rain or ground.",
+        "Informal: the mistake depends on the content.",
+        "It isn't a fallacy."
+      ],
+      "explicacion": "It's affirming the consequent, from the last unit. Swap «rains» and «wet ground» for anything and the form still fails: that's why it's formal."
+    },
+    "nombrar": {
+      "enunciado": "Why isn't saying a fallacy's name enough to refute an argument?",
+      "respuesta_modelo": "Because the name explains nothing: you have to show why, in that case, the reasons don't support the conclusion. Besides, what looks like a fallacy is sometimes a reasonable argument.",
+      "explicacion": "Names help you recognise patterns quickly. The criticism is the explanation of why the support fails."
+    }
+  }
+}

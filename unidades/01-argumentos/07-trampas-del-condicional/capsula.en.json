@@ -1,0 +1,32 @@
+{
+  "original": "18424a1467c8",
+  "titulo": "Two traps of «if… then»",
+  "fuentes": {
+    "forallx": {
+      "para_que": "Valid and invalid forms with conditionals, and the counterexample test, in part I."
+    },
+    "falacias-es": {
+      "para_que": "Affirming the consequent and denying the antecedent are among the formal fallacies."
+    }
+  },
+  "preguntas": {
+    "heladera": {
+      "enunciado": "«If the power goes out, the fridge stops working. The fridge isn't working. Therefore, the power went out.» Is it valid?",
+      "opciones": [
+        "Yes, it's a valid form.",
+        "No: it affirms the consequent. The fridge could be broken.",
+        "No: it denies the antecedent."
+      ],
+      "explicacion": "The conditional says what happens if the power goes out, not what other things can stop the fridge. The fridge not working doesn't prove a power cut: that's affirming the consequent."
+    },
+    "valida": {
+      "enunciado": "With the same «if the power goes out, the fridge stops working», which of these conclusions does follow?",
+      "opciones": [
+        "The power didn't go out, so the fridge is working.",
+        "The fridge is working, so the power didn't go out.",
+        "The fridge isn't working, so the power went out."
+      ],
+      "explicacion": "If the power had gone out, the fridge wouldn't be working; since it is working, there was no cut. That's modus tollens. The first denies the antecedent and the third affirms the consequent."
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "original": "f72b4487d8b5",
+  "titulo": "Premises and conclusion",
+  "fuentes": {
+    "filosofia": {
+      "para_que": "§5.3 shows how to separate premises and conclusion and write them in order."
+    }
+  },
+  "preguntas": {
+    "conclusion": {
+      "enunciado": "«Since the museum is closed on Mondays and today is Monday, we'd better go tomorrow.» What is the conclusion?",
+      "opciones": [
+        "The museum is closed on Mondays.",
+        "Today is Monday.",
+        "We'd better go tomorrow."
+      ],
+      "explicacion": "«Since» marks the reasons: the museum is closed on Mondays and today is Monday. What those reasons support is going tomorrow. The conclusion came last, but it could have come first."
+    },
+    "pregunta-clave": {
+      "enunciado": "What question should you ask first to find an argument's conclusion?",
+      "respuesta_modelo": "What does the speaker want me to believe or do? Whatever answers that is the conclusion; what is given as support are the premises.",
+      "explicacion": "Indicator words help, but they are often missing. Looking first for what the speaker wants to achieve always works."
+    }
+  }
+}

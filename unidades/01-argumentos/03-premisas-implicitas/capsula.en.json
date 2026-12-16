@@ -1,0 +1,25 @@
+{
+  "original": "6e46d409df39",
+  "titulo": "What the argument leaves unsaid",
+  "fuentes": {
+    "filosofia": {
+      "para_que": "§5.3, on how to reconstruct an argument before assessing it."
+    }
+  },
+  "preguntas": {
+    "oculta": {
+      "enunciado": "«She's a lawyer, so she'll surely know how to fix the rental contract.» Which premise goes unsaid?",
+      "opciones": [
+        "All rental contracts are the same.",
+        "Anyone who is a lawyer knows how to fix a rental contract.",
+        "She has a rental contract."
+      ],
+      "explicacion": "To go from «she's a lawyer» to «she knows how to fix the contract» you have to assume lawyers know about rental contracts. Said out loud, it can be questioned: a criminal lawyer might not."
+    },
+    "caridad": {
+      "enunciado": "If an argument is missing a premise, which one should you assume, and why?",
+      "respuesta_modelo": "The most reasonable one that makes the argument work, the one the speaker would accept. That way you assess the argument in its best version, not a weaker one you made up.",
+      "explicacion": "It's the principle of charity. If the argument fails even with the most reasonable premise, the criticism is much stronger."
+    }
+  }
+}

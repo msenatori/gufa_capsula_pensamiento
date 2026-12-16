@@ -1,0 +1,230 @@
+{
+  "original": "f38df0a7865c",
+  "titulo": "Critical thinking in capsules",
+  "descripcion": "One idea a day, in 2 or 3 minutes of reading, to learn to weigh reasons and evidence: arguments, fallacies, biases, sources, probability, causes, and how to read a news story or a study.",
+  "unidades": {
+    "argumentos": {
+      "titulo": "Arguments",
+      "capsulas": {
+        "1": {
+          "titulo": "What an argument is"
+        },
+        "2": {
+          "titulo": "Premises and conclusion"
+        },
+        "3": {
+          "titulo": "What the argument leaves unsaid"
+        },
+        "4": {
+          "titulo": "Validity: when the conclusion follows"
+        },
+        "5": {
+          "titulo": "Soundness: two ways to object"
+        },
+        "6": {
+          "titulo": "Deduction and induction"
+        },
+        "7": {
+          "titulo": "Two traps of «if… then»"
+        },
+        "8": {
+          "titulo": "Integration: the building cameras"
+        }
+      }
+    },
+    "falacias": {
+      "titulo": "Fallacies",
+      "capsulas": {
+        "1": {
+          "titulo": "What a fallacy is"
+        },
+        "2": {
+          "titulo": "The straw man"
+        },
+        "3": {
+          "titulo": "Against the person"
+        },
+        "4": {
+          "titulo": "The false dilemma"
+        },
+        "5": {
+          "titulo": "The slippery slope"
+        },
+        "6": {
+          "titulo": "Authority out of place"
+        },
+        "7": {
+          "titulo": "The hasty generalisation"
+        },
+        "8": {
+          "titulo": "Integration: the speed bump"
+        }
+      }
+    },
+    "sesgos": {
+      "titulo": "Cognitive biases",
+      "capsulas": {
+        "1": {
+          "titulo": "What a cognitive bias is"
+        },
+        "2": {
+          "titulo": "Confirmation bias"
+        },
+        "3": {
+          "titulo": "Anchoring on the first number"
+        },
+        "4": {
+          "titulo": "What comes to mind: availability"
+        },
+        "5": {
+          "titulo": "The frame: the same thing said another way"
+        },
+        "6": {
+          "titulo": "«It was obvious»: hindsight bias"
+        },
+        "7": {
+          "titulo": "The blind spot: biases belong to others"
+        },
+        "8": {
+          "titulo": "Integration: a decision revisited"
+        }
+      }
+    },
+    "evidencia": {
+      "titulo": "Evidence and sources",
+      "capsulas": {
+        "1": {
+          "titulo": "Claim, evidence and source"
+        },
+        "2": {
+          "titulo": "Primary and secondary sources"
+        },
+        "3": {
+          "titulo": "An anecdote is not data"
+        },
+        "4": {
+          "titulo": "How does the speaker know?"
+        },
+        "5": {
+          "titulo": "Reading sideways: lateral reading"
+        },
+        "6": {
+          "titulo": "Following a claim to its origin"
+        },
+        "7": {
+          "titulo": "Extraordinary claims"
+        },
+        "8": {
+          "titulo": "Integration: checking a forwarded message"
+        }
+      }
+    },
+    "probabilidad": {
+      "titulo": "Basic probability and base rates",
+      "capsulas": {
+        "1": {
+          "titulo": "Probability as frequency"
+        },
+        "2": {
+          "titulo": "Relative risk and absolute risk"
+        },
+        "3": {
+          "titulo": "The base rate"
+        },
+        "4": {
+          "titulo": "False positives"
+        },
+        "5": {
+          "titulo": "Counting people instead of percentages"
+        },
+        "6": {
+          "titulo": "The gambler’s fallacy"
+        },
+        "7": {
+          "titulo": "Regression to the mean"
+        },
+        "8": {
+          "titulo": "Integration: a test result"
+        }
+      }
+    },
+    "causas": {
+      "titulo": "Correlation and cause",
+      "capsulas": {
+        "1": {
+          "titulo": "What a correlation is"
+        },
+        "2": {
+          "titulo": "The third variable"
+        },
+        "3": {
+          "titulo": "Which causes which?"
+        },
+        "4": {
+          "titulo": "Searching until you find: multiple comparisons"
+        },
+        "5": {
+          "titulo": "The experiment and the control group"
+        },
+        "6": {
+          "titulo": "Survivorship bias"
+        },
+        "7": {
+          "titulo": "Integration: the headline that promises a cause"
+        }
+      }
+    },
+    "noticias": {
+      "titulo": "How to read a news story",
+      "capsulas": {
+        "1": {
+          "titulo": "The headline is not the story"
+        },
+        "2": {
+          "titulo": "Facts, interpretation and opinion"
+        },
+        "3": {
+          "titulo": "Who speaks in the story?"
+        },
+        "4": {
+          "titulo": "Numbers without context"
+        },
+        "5": {
+          "titulo": "Photos and videos out of place"
+        },
+        "6": {
+          "titulo": "What the story leaves out"
+        },
+        "7": {
+          "titulo": "Integration: two outlets, one event"
+        }
+      }
+    },
+    "estudios": {
+      "titulo": "How to read a study",
+      "capsulas": {
+        "1": {
+          "titulo": "What kind of study it is"
+        },
+        "2": {
+          "titulo": "Who was studied"
+        },
+        "3": {
+          "titulo": "Placebo and double blind"
+        },
+        "4": {
+          "titulo": "How much changed: effect size"
+        },
+        "5": {
+          "titulo": "One study is not the consensus"
+        },
+        "6": {
+          "titulo": "Systematic reviews"
+        },
+        "7": {
+          "titulo": "Integration: from the story to the study"
+        }
+      }
+    }
+  }
+}

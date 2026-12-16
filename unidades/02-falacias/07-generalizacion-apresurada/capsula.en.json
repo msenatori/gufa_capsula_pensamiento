@@ -1,0 +1,31 @@
+{
+  "original": "fd07b47c2f47",
+  "titulo": "The hasty generalisation",
+  "fuentes": {
+    "filosofia": {
+      "para_que": "§5.5, among the informal fallacies."
+    },
+    "forallx": {
+      "para_que": "Part I, to review the difference between deduction and induction."
+    },
+    "falacias-es": {
+      "para_que": "Leads to the entry on the hasty generalisation (in Spanish)."
+    }
+  },
+  "preguntas": {
+    "detectar": {
+      "enunciado": "«My cousin bought a car of that make and it broke down within a few months. That make is bad.» What fails?",
+      "opciones": [
+        "Nothing: direct experience always counts for more.",
+        "It draws a conclusion about all the make's cars from a single case.",
+        "It uses an authority outside their field."
+      ],
+      "explicacion": "One case may be bad luck. To speak about the make you need many cases, and cases like the whole, not just the one close to you."
+    },
+    "dos-preguntas": {
+      "enunciado": "Which two questions help you tell whether a generalisation is well supported?",
+      "respuesta_modelo": "How many cases are there? Are they like the whole group being talked about, or a special group?",
+      "explicacion": "They're the same questions as for induction: number and likeness. A hasty generalisation fails on one of the two, or both."
+    }
+  }
+}

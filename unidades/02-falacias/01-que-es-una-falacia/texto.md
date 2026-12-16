@@ -12,7 +12,7 @@ Por eso conviene conocerlas por nombre. No para coleccionarlas, sino porque un p
 
 **Informales.** El error depende del contenido o del contexto: de qué se dice, a quién y para qué. «Lo dijo un famoso, así que es cierto» no tiene una forma inválida que se pueda dibujar; el problema es que ser famoso no te hace experto en todo.
 
-Casi todas las falacias de esta unidad son informales. Vas a ver seis: el hombre de paja, el ataque a la persona, el falso dilema, la pendiente resbaladiza, la apelación a una autoridad y la generalización apresurada.
+Casi todas las falacias de esta unidad son informales. Vas a ver seis: el hombre de paja, el ataque a la persona, el falso dilema, la pendiente resbaladiza, la autoridad fuera de lugar y la generalización apresurada.
 
 ## Nombrar no es refutar
 

@@ -1,0 +1,21 @@
+{
+  "original": "695ef2bd8c8f",
+  "recursos": {
+    "filosofia": {
+      "titulo": "Introduction to Philosophy (2022), chapter 5: Logic and Reasoning",
+      "por_que": "A free, open textbook. §5.3 defines argument, premises and conclusion; §5.4 compares deduction, induction and abduction; §5.5 sorts the informal fallacies."
+    },
+    "forallx": {
+      "titulo": "forall x: Calgary. An Introduction to Formal Logic",
+      "por_que": "An open logic textbook. Part I, «Key notions of logic», explains what an argument is and when it is valid or sound, with exercises."
+    },
+    "falacias-es": {
+      "titulo": "Falacia (Spanish Wikipedia)",
+      "por_que": "What a fallacy is, the difference between formal and informal ones, and a list with an article for each fallacy."
+    },
+    "falacias-en": {
+      "titulo": "List of fallacies (English Wikipedia)",
+      "por_que": "An ordered list of formal and informal fallacies, each with its own article and examples."
+    }
+  }
+}

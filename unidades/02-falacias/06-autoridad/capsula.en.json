@@ -1,0 +1,28 @@
+{
+  "original": "3bb72242bd6e",
+  "titulo": "Authority out of place",
+  "fuentes": {
+    "filosofia": {
+      "para_que": "§5.5, among the informal fallacies."
+    },
+    "falacias-es": {
+      "para_que": "Leads to the entry on the argument from authority (in Spanish)."
+    }
+  },
+  "preguntas": {
+    "campo": {
+      "enunciado": "A famous footballer recommends a supplement to «boost your immune system». What's the first thing worth asking?",
+      "opciones": [
+        "Whether he plays football well.",
+        "Whether knowing about football makes him an expert on health, and whether he gains something from the recommendation.",
+        "How many followers he has."
+      ],
+      "explicacion": "His authority is in sport, not immunology, and he may be paid for the ad. Neither proves the supplement doesn't work, but his word isn't enough as a reason."
+    },
+    "legitima": {
+      "enunciado": "When is it reasonable to rely on what an expert says?",
+      "respuesta_modelo": "When they speak about their own field, have no interest that sways them, and what they say matches what most people who know the subject accept.",
+      "explicacion": "We can't check everything ourselves: trusting people who know is normal. What's fallacious is taking their word as proof when one of those conditions fails."
+    }
+  }
+}

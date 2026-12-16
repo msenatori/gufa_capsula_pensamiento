@@ -1,0 +1,28 @@
+{
+  "original": "0579028729e1",
+  "titulo": "What an argument is",
+  "fuentes": {
+    "filosofia": {
+      "para_que": "§5.3 defines argument, premise and conclusion."
+    },
+    "forallx": {
+      "para_que": "Part I starts with the same question: what counts as an argument."
+    }
+  },
+  "preguntas": {
+    "cual-es": {
+      "enunciado": "Which of these messages is an argument?",
+      "opciones": [
+        "«This summer is unbearably hot.»",
+        "«The toast burnt because I got distracted by my phone.»",
+        "«Take an umbrella: the forecast says rain this afternoon.»"
+      ],
+      "explicacion": "The third gives a reason (the forecast) for you to accept something else (taking an umbrella). The first is a bare claim. The second is an explanation: nobody doubts the toast burnt; it only says why it happened."
+    },
+    "explicacion": {
+      "enunciado": "In your own words: what makes an argument different from an explanation?",
+      "respuesta_modelo": "An argument gives reasons to believe something that is still in doubt. An explanation starts from something already accepted and tells why it happened.",
+      "explicacion": "The useful question is: does the sentence want to convince me of something, or tell me the cause of something I already know? Both use «because», so the word alone isn't enough."
+    }
+  }
+}
