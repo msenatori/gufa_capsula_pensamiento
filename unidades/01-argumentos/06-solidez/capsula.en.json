@@ -1,0 +1,39 @@
+{
+  "original": "7df00d3755d7",
+  "titulo": "Soundness: two ways to object",
+  "fuentes": {
+    "forallx": {
+      "para_que": "Part I defines a sound argument: valid and with all premises true."
+    },
+    "filosofia": {
+      "para_que": "§5.3, on assessing an argument on two levels: the truth of the premises and the logic."
+    }
+  },
+  "preguntas": {
+    "farmacia": {
+      "enunciado": "«Everything sold at the pharmacy is safe; this syrup is sold at the pharmacy; so it's safe.» Where should you object?",
+      "explicacion": "The form is valid, so the problem isn't the connection. It's the first premise: a medicine can be dangerous for someone, or in excess.",
+      "opciones": [
+        "At the connection: even if the premises were true, it doesn't follow.",
+        "At the first premise: not everything at the pharmacy is safe for everyone.",
+        "Nowhere: since it's valid, it's also sound."
+      ]
+    },
+    "barrio": {
+      "enunciado": "«This neighbourhood has many parks and is close to the centre; therefore, it's the best place to live.» Would you object to a premise or the connection? Explain in one sentence.",
+      "explicacion": "The premises may be true. What fails is that they aren't enough for such a strong conclusion.",
+      "respuesta_modelo": "The connection: even if it has parks and is near the centre, other things matter for living (cost, noise, transport), so it isn't enough to say «the best»."
+    }
+  },
+  "repaso": {
+    "conclusion-falsa": {
+      "enunciado": "A valid argument reaches a false conclusion. What can you be sure of?",
+      "explicacion": "If it were valid and all its premises true, the conclusion would have to be true. Since it isn't, some premise fails.",
+      "opciones": [
+        "That at least one of its premises has to be false.",
+        "That it wasn't valid, since it reached something false.",
+        "Nothing: validity has nothing to do with truth."
+      ]
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "original": "684752be7961",
+  "titulo": "Validity: when the conclusion follows",
+  "fuentes": {
+    "forallx": {
+      "para_que": "Part I defines validity and the counterexample test, with exercises."
+    },
+    "filosofia": {
+      "para_que": "§5.3 separates the truth of the premises from the logic of the argument."
+    }
+  },
+  "preguntas": {
+    "metales": {
+      "enunciado": "«All metals float on water; iron is a metal; therefore, iron floats.» Is it valid?",
+      "explicacion": "Validity doesn't look at whether the premises are true, but at whether the conclusion follows from them. Here it does: it's valid with a false premise.",
+      "opciones": [
+        "No, because the first premise is false, and that makes it invalid.",
+        "No, because the conclusion is false: iron sinks.",
+        "Yes, because if the premises were true, the conclusion would be too."
+      ]
+    },
+    "rosas": {
+      "enunciado": "«All roses are plants; this thing I have is a plant; therefore, it's a rose.» Show with a counterexample that it isn't valid.",
+      "explicacion": "A single possible case with true premises and a false conclusion is enough.",
+      "respuesta_modelo": "If what I have were a cactus, both premises would be true and the conclusion false. Since that case is possible, it isn't valid."
+    }
+  },
+  "repaso": {
+    "cola": {
+      "enunciado": "«All cats have tails; my pet has a tail; therefore, it's a cat.» What shows it isn't valid?",
+      "explicacion": "A dog with a tail makes the premises true and the conclusion false: a counterexample. Cats without tails concern the truth of a premise, not the connection.",
+      "opciones": [
+        "That my pet could be a dog, which also has a tail.",
+        "That some cats have no tail, so the first premise fails.",
+        "That we don't know what pet I have, so nothing can be said."
+      ]
+    }
+  }
+}

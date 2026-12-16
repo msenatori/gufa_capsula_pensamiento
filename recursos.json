@@ -5,11 +5,11 @@
       "titulo": "Introduction to Philosophy (2022), capítulo 5: Logic and Reasoning",
       "autor": "Nathan Smith y otros, OpenStax",
       "url": "https://openstax.org/books/introduction-philosophy/pages/5-3-arguments",
-      "licencia": "CC-BY-4.0",
+      "licencia": "CC-BY-NC-SA-4.0",
       "idioma": "en",
       "tipo": "documento",
       "revisado": null,
-      "por_que": "Libro abierto y gratuito. §5.3 define argumento, premisas y conclusión; §5.4 compara deducción, inducción y abducción; §5.5 ordena las falacias informales."
+      "por_que": "Libro abierto y gratuito, con licencia no comercial: el curso solo lo enlaza y lo cita, no copia su texto. §5.3 define argumento, premisas y conclusión; §5.4 compara deducción, inducción y abducción; §5.5 ordena las falacias informales."
     },
     {
       "id": "forallx",
@@ -20,7 +20,7 @@
       "idioma": "en",
       "tipo": "documento",
       "revisado": null,
-      "por_que": "Manual abierto de lógica. La parte I, «Key notions of logic», explica qué es un argumento y cuándo es válido o sólido, con ejemplos para practicar."
+      "por_que": "Manual abierto de lógica. La parte I, «Key notions of logic», explica qué es un argumento y cuándo es válido o sólido; la parte II presenta el condicional y las formas que lo usan. Con ejercicios."
     },
     {
       "id": "falacias-es",
@@ -43,6 +43,61 @@
       "tipo": "articulo",
       "revisado": null,
       "por_que": "Lista ordenada de falacias formales e informales, cada una con su artículo y ejemplos."
+    },
+    {
+      "id": "induccion-en",
+      "titulo": "Inductive reasoning (Wikipedia en inglés)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Inductive_reasoning",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "Qué es la inducción y qué la hace más fuerte o más débil: el tamaño de la muestra, que sea representativa, la generalización apresurada y la muestra sesgada."
+    },
+    {
+      "id": "pendiente-es",
+      "titulo": "Pendiente resbaladiza (Wikipedia en español)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Pendiente_resbaladiza",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "Qué es la pendiente resbaladiza y cuándo se vuelve una falacia."
+    },
+    {
+      "id": "pendiente-en",
+      "titulo": "Slippery slope (Wikipedia en inglés)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Slippery_slope",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "Las versiones de la pendiente resbaladiza, cuándo es falaz y cuándo es un razonamiento aceptable."
+    },
+    {
+      "id": "autoridad-es",
+      "titulo": "Argumento ad verecundiam (Wikipedia en español)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://es.wikipedia.org/wiki/Argumento_ad_verecundiam",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "es",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "Qué es el argumento de autoridad y cuándo es una falacia."
+    },
+    {
+      "id": "autoridad-en",
+      "titulo": "Argument from authority (Wikipedia en inglés)",
+      "autor": "Colaboradores de Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Argument_from_authority",
+      "licencia": "CC-BY-SA-4.0",
+      "idioma": "en",
+      "tipo": "articulo",
+      "revisado": null,
+      "por_que": "Cuándo apelar a una autoridad es razonable y cuándo es una falacia, por ejemplo cuando habla fuera de su campo."
     }
   ]
 }

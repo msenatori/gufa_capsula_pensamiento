@@ -1,0 +1,52 @@
+{
+  "id": "argumentos/05",
+  "titulo": "Validez: cuando la conclusión se sigue",
+  "version": "0.2.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "forallx",
+      "para_que": "La parte I define validez y la prueba del contraejemplo, con ejercicios."
+    },
+    {
+      "ref": "filosofia",
+      "para_que": "§5.3 separa la verdad de las premisas de la lógica del argumento."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "metales",
+      "tipo": "opcion",
+      "enunciado": "«Todos los metales flotan en el agua; el hierro es un metal; por lo tanto, el hierro flota.» ¿Es válido?",
+      "opciones": [
+        "No, porque la primera premisa es falsa, y eso lo invalida.",
+        "No, porque la conclusión es falsa: el hierro se hunde.",
+        "Sí, porque si las premisas fueran ciertas, la conclusión también."
+      ],
+      "correcta": 2,
+      "explicacion": "La validez no mira si las premisas son ciertas, sino si la conclusión se sigue de ellas. Acá se sigue: es válido con una premisa falsa."
+    },
+    {
+      "id": "rosas",
+      "tipo": "abierta",
+      "enunciado": "«Todas las rosas son plantas; esto que tengo es una planta; por lo tanto, es una rosa.» Mostrá con un contraejemplo que no es válido.",
+      "respuesta_modelo": "Si lo que tengo fuera un cactus, las dos premisas serían verdaderas y la conclusión, falsa. Como ese caso es posible, no es válido.",
+      "explicacion": "Alcanza con un solo caso posible con premisas verdaderas y conclusión falsa."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "cola",
+      "tipo": "opcion",
+      "enunciado": "«Todos los gatos tienen cola; mi mascota tiene cola; por lo tanto, es un gato.» ¿Qué muestra que no es válido?",
+      "opciones": [
+        "Que mi mascota podría ser un perro, que también tiene cola.",
+        "Que hay gatos sin cola, así que la primera premisa falla.",
+        "Que no sabemos qué mascota tengo, y entonces no se puede decir."
+      ],
+      "correcta": 0,
+      "explicacion": "Un perro con cola hace verdaderas las premisas y falsa la conclusión: es un contraejemplo. Que haya gatos sin cola habla de la verdad de una premisa, no de la conexión."
+    }
+  ]
+}

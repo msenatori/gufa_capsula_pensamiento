@@ -1,5 +1,5 @@
 {
-  "original": "0579028729e1",
+  "original": "7f80ae36b447",
   "titulo": "What an argument is",
   "fuentes": {
     "filosofia": {
@@ -10,19 +10,30 @@
     }
   },
   "preguntas": {
-    "cual-es": {
-      "enunciado": "Which of these messages is an argument?",
+    "identificar": {
+      "enunciado": "«The bread went hard because it was left out of the bag all night.» What is it?",
+      "explicacion": "Nobody doubts the bread is hard: the sentence gives the cause. Saying «because» doesn't make it an argument.",
       "opciones": [
-        "«This summer is unbearably hot.»",
-        "«The toast burnt because I got distracted by my phone.»",
-        "«Take an umbrella: the forecast says rain this afternoon.»"
-      ],
-      "explicacion": "The third gives a reason (the forecast) for you to accept something else (taking an umbrella). The first is a bare claim. The second is an explanation: nobody doubts the toast burnt; it only says why it happened."
+        "An argument: it gives a reason for you to believe the bread is hard.",
+        "An explanation: the hard bread is known, and it says why it happened.",
+        "A bare claim: it says something without giving any reason."
+      ]
     },
-    "explicacion": {
-      "enunciado": "In your own words: what makes an argument different from an explanation?",
-      "respuesta_modelo": "An argument gives reasons to believe something that is still in doubt. An explanation starts from something already accepted and tells why it happened.",
-      "explicacion": "The useful question is: does the sentence want to convince me of something, or tell me the cause of something I already know? Both use «because», so the word alone isn't enough."
+    "armar": {
+      "enunciado": "Turn «the morning bus comes full» into an argument: add a conclusion someone wants you to accept.",
+      "explicacion": "An argument needs something in doubt (the conclusion) and something offered to support it (the premise).",
+      "respuesta_modelo": "For example: «Take the earlier bus, because the morning one comes full.» The conclusion is what it proposes; the full bus is the reason."
+    }
+  },
+  "repaso": {
+    "distinguir": {
+      "enunciado": "«Better not buy from that stall: last week they sold me rotten fruit.» What is it?",
+      "explicacion": "It proposes something (not buying there) and gives a reason (the rotten fruit). That's an argument, even without «because».",
+      "opciones": [
+        "An argument: it gives a reason for you to do something in doubt.",
+        "An explanation: it says why something already known happened.",
+        "A bare claim: it gives no reason for what it says."
+      ]
     }
   }
 }

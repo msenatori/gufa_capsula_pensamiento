@@ -1,0 +1,48 @@
+{
+  "id": "argumentos/04",
+  "titulo": "El principio de caridad",
+  "version": "0.2.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "filosofia",
+      "para_que": "§5.3, sobre reconstruir un argumento en su mejor versión antes de evaluarlo."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "elegir",
+      "tipo": "opcion",
+      "enunciado": "«Ana no va a venir al asado: es vegetariana.» ¿Qué premisa conviene suponer?",
+      "opciones": [
+        "Que ningún vegetariano va nunca a un asado, en ningún caso.",
+        "Que Ana prefiere no ir a comidas donde casi todo es carne.",
+        "Que Ana busca excusas para no encontrarse con sus amigos."
+      ],
+      "correcta": 1,
+      "explicacion": "Es la que Ana aceptaría y hace funcionar el argumento. «Ningún vegetariano va nunca» es fácil de refutar, y la excusa le atribuye un motivo que nadie dijo."
+    },
+    {
+      "id": "velocidad",
+      "tipo": "abierta",
+      "enunciado": "«Hay que bajar la velocidad máxima en la avenida, porque hay muchos choques.» Escribí una premisa implícita poco caritativa y otra caritativa.",
+      "respuesta_modelo": "Poco caritativa: «bajar la velocidad termina con todos los choques». Caritativa: «con menos velocidad, los choques serían menos o menos graves».",
+      "explicacion": "La primera es fácil de refutar. La segunda es la que alguien sensato sostendría, y es la que vale la pena discutir."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "restaurante",
+      "tipo": "opcion",
+      "enunciado": "«A ese restaurante no, que es caro.» ¿Cuál es la premisa implícita más caritativa?",
+      "opciones": [
+        "Que hoy queremos gastar poco, y ese restaurante no entra.",
+        "Que todo lo caro es malo y nunca vale lo que cuesta.",
+        "Que no hay que ir jamás a un restaurante caro."
+      ],
+      "correcta": 0,
+      "explicacion": "Es la que hace funcionar el argumento sin exagerar. Las otras dos son generalizaciones que quien habla seguramente no sostiene."
+    }
+  ]
+}

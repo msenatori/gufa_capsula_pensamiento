@@ -1,0 +1,39 @@
+{
+  "original": "d3226778b15d",
+  "titulo": "What makes induction strong",
+  "fuentes": {
+    "induccion-en": {
+      "para_que": "Explains the weight of sample size and of the sample being representative."
+    },
+    "filosofia": {
+      "para_que": "§5.5 treats biased samples and hasty generalisation as failures of induction."
+    }
+  },
+  "preguntas": {
+    "encuesta": {
+      "enunciado": "To find out whether the city likes a new park, a radio show asks listeners who call in. What's the main problem?",
+      "explicacion": "People who call a radio show aren't necessarily like everyone else: they tend to have strong opinions. More calls of the same kind don't fix that.",
+      "opciones": [
+        "That they're few: with more calls, the conclusion would be certain.",
+        "That the sample may be biased: the most interested people call.",
+        "That it's a deduction, and so asking isn't enough."
+      ]
+    },
+    "mejorar": {
+      "enunciado": "«I tried two T-shirts of this brand and they faded; surely they all fade.» What data would make this conclusion stronger?",
+      "explicacion": "They're the capsule's two questions: how many cases, and whether they resemble everything being talked about.",
+      "respuesta_modelo": "More cases (many more T-shirts, from different people) and cases like the whole (different models, colours and washes, not just two bought together)."
+    }
+  },
+  "repaso": {
+    "muestra": {
+      "enunciado": "A school wants to know how much its students read and asks only in the book club. What's wrong with the sample?",
+      "explicacion": "People in a book club aren't like the rest in what's being measured. The sample is biased, whether large or small.",
+      "opciones": [
+        "That it leaves out those not in the club, who may read less.",
+        "That it's too small to draw any conclusion at all.",
+        "Nothing: if they're students at the school, they represent all."
+      ]
+    }
+  }
+}

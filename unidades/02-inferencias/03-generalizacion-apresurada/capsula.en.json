@@ -1,0 +1,39 @@
+{
+  "original": "a3075f2e415e",
+  "titulo": "Hasty generalisation",
+  "fuentes": {
+    "filosofia": {
+      "para_que": "§5.5 describes hasty generalisation and the biased sample."
+    },
+    "induccion-en": {
+      "para_que": "Presents hasty generalisation as induction from a small or unrepresentative sample."
+    }
+  },
+  "preguntas": {
+    "taxi": {
+      "enunciado": "«The taxi driver who took me yesterday overcharged me. This city's taxi drivers are all crooks.» What fails?",
+      "explicacion": "It's an induction from one case: the experience can be real and still say nothing about most drivers.",
+      "opciones": [
+        "That the premise is false: the driver didn't overcharge.",
+        "That it's an invalid deduction: a general premise is missing.",
+        "That a single case isn't enough to speak about all drivers."
+      ]
+    },
+    "responder": {
+      "enunciado": "A friend says: «Kids today don't read anything; my nephews never touch a book.» What would you ask her so she rethinks the conclusion?",
+      "explicacion": "The questions target the cases: how many, whether they represent the whole and whether any doesn't fit.",
+      "respuesta_modelo": "How many kids she knows besides her nephews, whether her nephews are like the rest (age, school, area) and whether she knows any kid who does read."
+    }
+  },
+  "repaso": {
+    "contraejemplo": {
+      "enunciado": "Someone says: «Cats never come when you call them.» What's enough to knock down that claim?",
+      "explicacion": "A «never» falls with a single counterexample. A trend, by contrast, needs many cases to be revised.",
+      "opciones": [
+        "A large survey showing that most cats do come.",
+        "A single cat that comes when called by its name.",
+        "Nothing: it's an opinion, and opinions can't be refuted."
+      ]
+    }
+  }
+}

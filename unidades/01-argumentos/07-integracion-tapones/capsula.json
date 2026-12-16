@@ -1,0 +1,57 @@
+{
+  "id": "argumentos/07",
+  "titulo": "Integración: los tapones de la cancha",
+  "version": "0.2.0",
+  "estado": "borrador",
+  "minutos": 6,
+  "fuentes": [
+    {
+      "ref": "filosofia",
+      "para_que": "§5.3: reconocer un argumento, reconstruirlo y evaluarlo."
+    },
+    {
+      "ref": "forallx",
+      "para_que": "Validez, solidez y contraejemplos, en la parte I."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "explicacion",
+      "tipo": "opcion",
+      "enunciado": "¿Qué oración del mensaje de Lucía es una explicación y no parte del argumento?",
+      "opciones": [
+        "«La cancha se resembró porque estaba destruida»: cuenta por qué pasó algo.",
+        "«Los tapones de aluminio rompen el pasto»: cuenta un hecho sin concluir nada.",
+        "«Hay que prohibir los botines»: afirma algo sin dar razones."
+      ],
+      "correcta": 0,
+      "explicacion": "Que la cancha se resembró ya se sabe; la oración cuenta la causa. Las otras dos son la conclusión y una premisa."
+    },
+    {
+      "id": "valido",
+      "tipo": "opcion",
+      "enunciado": "Con sus dos premisas, ¿el argumento de Lucía es válido?",
+      "opciones": [
+        "No: falta saber si los tapones rompen mucho o poco el pasto.",
+        "No: que la cancha se haya resembrado no prueba nada.",
+        "Sí: si las dos premisas fueran ciertas, habría que prohibirlos."
+      ],
+      "correcta": 2,
+      "explicacion": "No hay contraejemplo: con las dos premisas verdaderas, la conclusión no puede ser falsa. Cuánto rompen es una pregunta sobre si las premisas son ciertas."
+    },
+    {
+      "id": "premisa",
+      "tipo": "abierta",
+      "enunciado": "¿Qué premisa es falsa tomada al pie de la letra, y por qué?",
+      "respuesta_modelo": "«No se debería permitir nada que rompa el pasto»: cualquier partido, con cualquier calzado, rompe algo de pasto, y nadie propone prohibir los partidos.",
+      "explicacion": "Es una objeción contra una premisa: el argumento es válido, pero no sólido."
+    },
+    {
+      "id": "caridad",
+      "tipo": "abierta",
+      "enunciado": "Reescribí esa premisa en su versión más caritativa. ¿Qué pregunta queda para discutir?",
+      "respuesta_modelo": "Algo como «no se debería permitir lo que rompe el pasto mucho más que un partido normal». Queda por averiguar si los tapones de aluminio lo rompen mucho más.",
+      "explicacion": "La versión caritativa salva el argumento y lleva la discusión a algo que se puede comprobar."
+    }
+  ]
+}

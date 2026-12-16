@@ -1,0 +1,48 @@
+{
+  "id": "inferencias/04",
+  "titulo": "Lo que se sigue de un «si… entonces»",
+  "version": "0.2.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "forallx",
+      "para_que": "La parte II presenta el condicional y las formas válidas que lo usan."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "alarma",
+      "tipo": "opcion",
+      "enunciado": "«Si alguien abre la puerta, suena la alarma. La alarma no sonó.» ¿Qué se sigue?",
+      "opciones": [
+        "Que nadie abrió la puerta: es negar el consecuente.",
+        "Que alguien abrió la puerta y la alarma falló.",
+        "Nada: hace falta saber si la alarma estaba prendida."
+      ],
+      "correcta": 0,
+      "explicacion": "Es modus tollens: si abrir la puerta hace sonar la alarma y no sonó, nadie abrió. Si dudás de que la alarma funcione, dudás del condicional, no de la forma."
+    },
+    {
+      "id": "completar",
+      "tipo": "abierta",
+      "enunciado": "«Si el pan tiene moho, hay que tirarlo.» Escribí un argumento válido con este condicional y decí qué forma usa.",
+      "respuesta_modelo": "Por ejemplo: «El pan tiene moho. Por lo tanto, hay que tirarlo» (afirmar el antecedente). O: «No hay que tirarlo. Por lo tanto, no tiene moho» (negar el consecuente).",
+      "explicacion": "Las dos formas válidas afirman la parte A o niegan la parte B."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "forma",
+      "tipo": "opcion",
+      "enunciado": "«Si llueve, el partido se suspende. Llueve. Así que el partido se suspende.» ¿Qué forma tiene?",
+      "opciones": [
+        "Niega el consecuente: lo que no pasó descarta la causa.",
+        "Afirma el consecuente: de lo que pasó se deduce la causa.",
+        "Afirma el antecedente: pasó A, así que tiene que pasar B."
+      ],
+      "correcta": 2,
+      "explicacion": "Se afirma la parte A (llueve) y se concluye la B (se suspende). Es modus ponens, y es válido."
+    }
+  ]
+}

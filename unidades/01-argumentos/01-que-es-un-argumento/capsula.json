@@ -1,32 +1,52 @@
 {
   "id": "argumentos/01",
   "titulo": "Qué es un argumento",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "estado": "borrador",
   "minutos": 3,
   "fuentes": [
-    { "ref": "filosofia", "para_que": "§5.3 define argumento, premisa y conclusión." },
-    { "ref": "forallx", "para_que": "La parte I empieza por la misma pregunta: qué cuenta como argumento." }
+    {
+      "ref": "filosofia",
+      "para_que": "§5.3 define argumento, premisa y conclusión."
+    },
+    {
+      "ref": "forallx",
+      "para_que": "La parte I empieza por la misma pregunta: qué cuenta como argumento."
+    }
   ],
   "preguntas": [
     {
-      "id": "cual-es",
+      "id": "identificar",
       "tipo": "opcion",
-      "enunciado": "¿Cuál de estos mensajes es un argumento?",
+      "enunciado": "«El pan se puso duro porque quedó toda la noche fuera de la bolsa.» ¿Qué es?",
       "opciones": [
-        "«Este verano hace un calor insoportable.»",
-        "«Se quemó la tostada porque me distraje con el teléfono.»",
-        "«Llevá paraguas: el pronóstico anuncia lluvia para la tarde.»"
+        "Un argumento: da una razón para que creas que el pan está duro.",
+        "Una explicación: el pan duro ya se sabe, y cuenta por qué pasó.",
+        "Una afirmación suelta: dice algo sin dar ninguna razón."
       ],
-      "correcta": 2,
-      "explicacion": "El tercero da una razón (el pronóstico) para que aceptes otra cosa (llevar paraguas). El primero es una afirmación suelta. El segundo es una explicación: nadie duda de que la tostada se quemó, solo cuenta por qué pasó."
+      "correcta": 1,
+      "explicacion": "Nadie duda de que el pan está duro: la frase cuenta la causa. Que diga «porque» no la vuelve un argumento."
     },
     {
-      "id": "explicacion",
+      "id": "armar",
       "tipo": "abierta",
-      "enunciado": "Con tus palabras: ¿qué diferencia a un argumento de una explicación?",
-      "respuesta_modelo": "Un argumento da razones para creer algo que todavía está en duda. Una explicación parte de algo que ya se acepta y cuenta por qué pasó.",
-      "explicacion": "La pregunta que sirve es: ¿la frase quiere convencerme de algo, o me cuenta la causa de algo que ya sé? Las dos usan «porque», así que la palabra sola no alcanza."
+      "enunciado": "Convertí «el micro de la mañana viene lleno» en un argumento: agregale una conclusión que alguien quiera que aceptes.",
+      "respuesta_modelo": "Por ejemplo: «Tomá el micro anterior, porque el de la mañana viene lleno». La conclusión es lo que te propone; lo del micro lleno es la razón.",
+      "explicacion": "Un argumento necesita algo en duda (la conclusión) y algo que se ofrece para apoyarlo (la premisa)."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "distinguir",
+      "tipo": "opcion",
+      "enunciado": "«Mejor no compres en ese puesto: la semana pasada me vendieron fruta podrida.» ¿Qué es?",
+      "opciones": [
+        "Un argumento: da una razón para que hagas algo que está en duda.",
+        "Una explicación: cuenta por qué pasó algo que ya se sabe.",
+        "Una afirmación suelta: no da ninguna razón para lo que dice."
+      ],
+      "correcta": 0,
+      "explicacion": "Te propone algo (no comprar ahí) y da una razón (la fruta podrida). Eso es un argumento, aunque no diga «porque»."
     }
   ]
 }

@@ -1,0 +1,52 @@
+{
+  "id": "falacias/01",
+  "titulo": "Qué es una falacia",
+  "version": "0.2.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "filosofia",
+      "para_que": "§5.5 define falacia y separa las formales de las informales."
+    },
+    {
+      "ref": "falacias-es",
+      "para_que": "Una lista con un artículo por falacia."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "familia",
+      "tipo": "opcion",
+      "enunciado": "«Este jugo es bueno para la salud: lo recomienda el actor de la novela.» ¿Qué tipo de error es?",
+      "opciones": [
+        "Formal: la forma del argumento es inválida, hable de lo que hable.",
+        "Informal: depende de quién habla y de qué sabe sobre el tema.",
+        "Ninguno: si el actor lo toma, es una razón tan buena como otra."
+      ],
+      "correcta": 1,
+      "explicacion": "No hay una forma inválida que dibujar: el problema es que actuar no te vuelve experto en salud. Por eso es informal."
+    },
+    {
+      "id": "conclusion",
+      "tipo": "abierta",
+      "enunciado": "Alguien defiende con un argumento falaz que conviene tomar agua durante el día. ¿Eso prueba que no conviene? Explicá en una frase.",
+      "respuesta_modelo": "No: un argumento falaz no sostiene su conclusión, pero la conclusión puede ser cierta por otras razones.",
+      "explicacion": "Detectar una falacia dice algo del argumento, no de si la conclusión es verdadera o falsa."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "parece",
+      "tipo": "opcion",
+      "enunciado": "¿Por qué las falacias convencen a tanta gente?",
+      "opciones": [
+        "Porque sus premisas son siempre falsas y eso no se nota.",
+        "Porque tienen una forma lógica válida, aunque el tema sea otro.",
+        "Porque se parecen a razonamientos buenos, y el error no salta."
+      ],
+      "correcta": 2,
+      "explicacion": "Una falacia parece apoyar su conclusión. Si el error fuera evidente, nadie caería."
+    }
+  ]
+}

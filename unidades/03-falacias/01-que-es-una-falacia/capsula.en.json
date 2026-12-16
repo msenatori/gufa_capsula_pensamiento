@@ -1,0 +1,39 @@
+{
+  "original": "4c7361d0c4a5",
+  "titulo": "What a fallacy is",
+  "fuentes": {
+    "filosofia": {
+      "para_que": "§5.5 defines fallacy and separates formal from informal ones."
+    },
+    "falacias-es": {
+      "para_que": "A list with one article per fallacy."
+    }
+  },
+  "preguntas": {
+    "familia": {
+      "enunciado": "«This juice is good for your health: the soap-opera actor recommends it.» What kind of mistake is it?",
+      "explicacion": "There's no invalid form to draw: the problem is that acting doesn't make you an expert on health. That's why it's informal.",
+      "opciones": [
+        "Formal: the argument's form is invalid, whatever it's about.",
+        "Informal: it depends on who speaks and what they know about it.",
+        "None: if the actor drinks it, that's as good a reason as any."
+      ]
+    },
+    "conclusion": {
+      "enunciado": "Someone uses a fallacious argument to claim it's good to drink water during the day. Does that prove it isn't? Explain in one sentence.",
+      "explicacion": "Spotting a fallacy says something about the argument, not about whether the conclusion is true or false.",
+      "respuesta_modelo": "No: a fallacious argument doesn't support its conclusion, but the conclusion can be true for other reasons."
+    }
+  },
+  "repaso": {
+    "parece": {
+      "enunciado": "Why do fallacies convince so many people?",
+      "explicacion": "A fallacy seems to support its conclusion. If the mistake were obvious, nobody would fall for it.",
+      "opciones": [
+        "Because their premises are always false and that goes unnoticed.",
+        "Because they have a valid logical form, even if the topic differs.",
+        "Because they look like good reasoning, and the mistake doesn't show."
+      ]
+    }
+  }
+}

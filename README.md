@@ -1,6 +1,6 @@
 # gufa_capsula_pensamiento · Pensamiento crítico en cápsulas
 
-Un curso de GUFA (Guía Universal de Formación Abierta) en cápsulas: una idea por día, que se lee en 2 o 3 minutos, con una o dos preguntas de memoria al final. En el sitio se lee como un mazo de tarjetas, deslizando hacia abajo, y las preguntas de cápsulas anteriores vuelven a aparecer al día, a los tres días y a la semana.
+Un curso de GUFA (Guía Universal de Formación Abierta) en cápsulas: una idea por día, que se lee en 2 o 3 minutos, con una o dos preguntas de memoria al final. En el sitio se lee como un mazo de tarjetas, deslizando hacia abajo, y de cada cápsula leída vuelve una pregunta de repaso al día, a los tres días, a la semana y a las tres semanas (si la errás, vuelve al día siguiente).
 
 Es un **piloto**: todo está en borrador hasta que lo revise una persona.
 
@@ -10,28 +10,29 @@ Es un **piloto**: todo está en borrador hasta que lo revise una persona.
 - `INICIO.md`: la presentación del curso, que el sitio muestra arriba del programa.
 - `recursos.json`: la bibliografía. Cada cápsula cita desde acá sus fuentes, por `id`.
 - `unidades/<NN>-<unidad>/<NN>-<nombre>/`: una carpeta por cápsula escrita, con
-  - `capsula.json`: título, versión, estado, minutos, fuentes y preguntas;
-  - `texto.md`: el texto, en Markdown.
+  - `capsula.json`: título, versión, estado, minutos, fuentes, preguntas y preguntas de repaso;
+  - `texto.md`: el texto, en Markdown, partido en secciones que el sitio muestra como tarjetas de una pantalla.
 - Cada archivo tiene su traducción al inglés al lado (`capsulas.en.json`, `texto.en.md`, …), con la huella del original del que sale.
 
 Cómo se escribe una cápsula, qué controla el validador y qué mira una persona: [COMO-ESCRIBIR-UNA-CAPSULA.md](COMO-ESCRIBIR-UNA-CAPSULA.md).
 
 ## El programa
 
-Ocho unidades. Cada una termina con una pieza de integración: un caso chico, inventado, que obliga a usar juntas las ideas de la unidad.
+Nueve unidades. Cada una termina con una pieza de integración: un caso chico, inventado, que obliga a usar juntas las ideas de la unidad.
 
 | # | Unidad | Cápsulas | Estado | Bibliografía |
 |---|---|---|---|---|
-| 1 | Argumentos | 7 + integración | escrita (es, en) | OpenStax, *Introduction to Philosophy*, cap. 5 (§5.3, §5.4); *forall x: Calgary*, parte I |
-| 2 | Falacias | 7 + integración | escrita (es, en) | OpenStax, *Introduction to Philosophy*, §5.5; Wikipedia, *Falacia* y *List of fallacies* |
-| 3 | Sesgos cognitivos | 7 + integración | planeada | Tversky y Kahneman, «Judgment under Uncertainty: Heuristics and Biases» (*Science*, 1974); Kahneman, *Thinking, Fast and Slow* (2011) |
-| 4 | Evidencia y fuentes | 7 + integración | planeada | Caulfield, *Web Literacy for Student Fact-Checkers* (2017, abierto) |
-| 5 | Probabilidad básica y tasas base | 7 + integración | planeada | Gigerenzer, *Calculated Risks* (2002); OpenStax, *Introductory Statistics* |
-| 6 | Correlación y causa | 6 + integración | planeada | Spiegelhalter, *The Art of Statistics* (2019); OpenStax, *Introductory Statistics* |
-| 7 | Cómo leer una noticia | 6 + integración | planeada | Caulfield, *Web Literacy for Student Fact-Checkers* |
-| 8 | Cómo leer un estudio | 6 + integración | planeada | Evans, Thornton, Chalmers y Glasziou, *Testing Treatments* (2.ª ed., 2011, libre en línea) |
+| 1 | Argumentos | 6 + integración | escrita (es, en) | OpenStax, *Introduction to Philosophy*, §5.3; *forall x: Calgary*, parte I |
+| 2 | Deducción e inducción | 5 + integración | escrita (es, en) | OpenStax, *Introduction to Philosophy*, §5.4 y §5.5; *forall x: Calgary*, partes II y III; Wikipedia, *Inductive reasoning* |
+| 3 | Falacias | 6 + integración | escrita (es, en) | OpenStax, *Introduction to Philosophy*, §5.5; Wikipedia, *Falacia*, *Pendiente resbaladiza*, *Argumento ad verecundiam* y sus versiones en inglés |
+| 4 | Sesgos cognitivos | 5 + integración | planeada | Solo efectos que se replicaron, como el anclaje, el marco y el costo hundido: Klein y otros, «Investigating Variation in Replicability: A "Many Labs" Replication Project» (*Social Psychology*, 2014) |
+| 5 | Evidencia y fuentes | 7 + integración | planeada | Caulfield, *Web Literacy for Student Fact-Checkers* (2017, abierto) |
+| 6 | Probabilidad básica y tasas base | 7 + integración | planeada | Gigerenzer, *Calculated Risks* (2002); OpenStax, *Introductory Statistics* |
+| 7 | Correlación y causa | 6 + integración | planeada | Spiegelhalter, *The Art of Statistics* (2019); OpenStax, *Introductory Statistics* |
+| 8 | Cómo leer una noticia | 6 + integración | planeada | Caulfield, *Web Literacy for Student Fact-Checkers* |
+| 9 | Cómo leer un estudio | 6 + integración | planeada | Evans, Thornton, Chalmers y Glasziou, *Testing Treatments* (2.ª ed., 2011, libre en línea) |
 
-Los títulos de cada cápsula están en `capsulas.json`. La bibliografía de las unidades 3 a 8 es la prevista: entra a `recursos.json`, con su enlace y licencia, cuando se escriba la unidad, y solo si alguien la consulta y confirma que dice lo que la cápsula le atribuye.
+Los títulos de cada cápsula están en `capsulas.json`. La bibliografía de las unidades 4 a 9 es la prevista: entra a `recursos.json`, con su enlace y licencia, cuando se escriba la unidad, y solo si alguien la consulta y confirma que dice lo que la cápsula le atribuye.
 
 El orden va de lo más general a lo más aplicado: primero qué es un buen argumento y cómo falla, después por qué nos cuesta razonar bien, después cómo pesar evidencia y números, y al final cómo leer noticias y estudios con todo eso junto.
 

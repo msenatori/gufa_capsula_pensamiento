@@ -1,0 +1,52 @@
+{
+  "id": "argumentos/06",
+  "titulo": "Solidez: dos maneras de objetar",
+  "version": "0.2.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "forallx",
+      "para_que": "La parte I define argumento sólido: válido y con todas las premisas verdaderas."
+    },
+    {
+      "ref": "filosofia",
+      "para_que": "§5.3, sobre evaluar un argumento en dos niveles: la verdad de las premisas y la lógica."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "farmacia",
+      "tipo": "opcion",
+      "enunciado": "«Todo lo que se vende en la farmacia es seguro; este jarabe se vende en la farmacia; así que es seguro.» ¿Dónde conviene objetar?",
+      "opciones": [
+        "En la conexión: aunque las premisas fueran ciertas, no se sigue.",
+        "En la primera premisa: no todo lo de la farmacia es seguro para todos.",
+        "En ningún lado: como es válido, también es sólido."
+      ],
+      "correcta": 1,
+      "explicacion": "La forma es válida, así que el problema no está en la conexión. Está en la primera premisa: un remedio puede ser peligroso para alguien o en exceso."
+    },
+    {
+      "id": "barrio",
+      "tipo": "abierta",
+      "enunciado": "«Este barrio tiene muchas plazas y está cerca del centro; por lo tanto, es el mejor para vivir.» ¿Objetarías una premisa o la conexión? Explicá en una frase.",
+      "respuesta_modelo": "La conexión: aunque tenga plazas y esté cerca del centro, para vivir importan otras cosas (lo que cuesta, el ruido, el transporte), así que no alcanza para decir «el mejor».",
+      "explicacion": "Las premisas pueden ser ciertas. Lo que falla es que no alcanzan para una conclusión tan fuerte."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "conclusion-falsa",
+      "tipo": "opcion",
+      "enunciado": "Un argumento válido llega a una conclusión falsa. ¿Qué podés asegurar?",
+      "opciones": [
+        "Que al menos una de sus premisas tiene que ser falsa.",
+        "Que no era válido, porque llegó a algo falso.",
+        "Nada: la validez no tiene que ver con la verdad."
+      ],
+      "correcta": 0,
+      "explicacion": "Si fuera válido y todas sus premisas fueran verdaderas, la conclusión tendría que ser verdadera. Como no lo es, alguna premisa falla."
+    }
+  ]
+}

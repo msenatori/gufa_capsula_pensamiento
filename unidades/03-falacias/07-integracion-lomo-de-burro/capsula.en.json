@@ -1,0 +1,42 @@
+{
+  "original": "604a5b0fdac2",
+  "titulo": "Integration: the speed bump",
+  "fuentes": {
+    "filosofia": {
+      "para_que": "§5.5: the unit's informal fallacies."
+    },
+    "falacias-es": {
+      "para_que": "To look up each mistake by name."
+    }
+  },
+  "preguntas": {
+    "llenar": {
+      "enunciado": "Martín replies: «So you want to fill the neighbourhood with speed bumps». What fails in his reply?",
+      "explicacion": "Claudia asked for one, on one block. Martín answers «filling the neighbourhood», which is easier to reject and isn't what she said.",
+      "opciones": [
+        "That it assumes one speed bump leads to many more.",
+        "That it argues against a bigger request than the one Claudia made.",
+        "That it rejects the idea because of Claudia, not her reasons."
+      ]
+    },
+    "claudia": {
+      "enunciado": "Claudia ends: «Either we get the speed bump or we wait for a child to be run over». What fails?",
+      "explicacion": "Being right at bottom doesn't save her from a bad argument: there are more options than «speed bump or tragedy».",
+      "opciones": [
+        "It leaves out other measures, like traffic lights or a crossing.",
+        "It answers something about Martín instead of his reasons.",
+        "It chains consequences without showing why one leads to another."
+      ]
+    },
+    "sergio": {
+      "enunciado": "Why doesn't Sergio's message support its conclusion?",
+      "explicacion": "What would carry weight is evidence, or what road-safety experts say.",
+      "respuesta_modelo": "Because his brother-in-law is an accountant, not a traffic specialist: his opinion on speed bumps carries no more weight than anyone's."
+    },
+    "reescribir": {
+      "enunciado": "Rewrite Martín's message about closing the street as a reasonable objection.",
+      "explicacion": "A reasonable objection points to a concrete consequence, with a reason to think it may happen, and proposes how to find out.",
+      "respuesta_modelo": "For example: «I'm worried the speed bump would slow the ambulance going to the hospital. Can we ask the council whether that happens?»"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "falacias/06",
+  "titulo": "La autoridad fuera de lugar",
+  "version": "0.2.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "autoridad-es",
+      "para_que": "Explica cuándo apelar a una autoridad es una falacia."
+    },
+    {
+      "ref": "autoridad-en",
+      "para_que": "Distingue la autoridad experta en su campo de la que habla fuera de él."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "chef",
+      "tipo": "opcion",
+      "enunciado": "Un chef famoso dice en una entrevista que los autos eléctricos contaminan más que los de nafta. ¿Cómo conviene tomarlo?",
+      "opciones": [
+        "Como un dato confiable, porque es una persona conocida y respetada.",
+        "Como falso, porque los chefs suelen opinar de cosas que no saben.",
+        "Como una opinión fuera de su campo, que hay que contrastar."
+      ],
+      "correcta": 2,
+      "explicacion": "Ser experto en cocina no da autoridad sobre contaminación. Eso no lo vuelve falso: hay que buscar qué dicen quienes estudian el tema."
+    },
+    {
+      "id": "tres",
+      "tipo": "abierta",
+      "enunciado": "Una nutricionista recomienda en redes un suplemento de una marca que le paga. ¿Qué pregunta de la cápsula falla, y cuál no?",
+      "respuesta_modelo": "Habla de su campo, así que esa pregunta no falla. Falla la del interés: cobra de la marca. Quedaría ver qué dicen sus colegas sobre ese suplemento.",
+      "explicacion": "Una autoridad puede pasar una prueba y fallar otra; por eso conviene hacer las tres preguntas."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "consenso",
+      "tipo": "opcion",
+      "enunciado": "Una sola investigadora sostiene algo que contradice a casi todos sus colegas. ¿Qué es razonable concluir?",
+      "opciones": [
+        "Que hace falta mirar sus razones antes de darle o quitarle crédito.",
+        "Que tiene razón, porque se anima a ir contra la corriente.",
+        "Que está equivocada, porque la mayoría nunca se equivoca."
+      ],
+      "correcta": 0,
+      "explicacion": "Estar sola no la hace genial ni loca. El acuerdo amplio pesa más, pero lo que decide son sus razones y su evidencia."
+    }
+  ]
+}

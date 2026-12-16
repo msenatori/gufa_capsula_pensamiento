@@ -1,0 +1,48 @@
+{
+  "id": "falacias/02",
+  "titulo": "El hombre de paja",
+  "version": "0.2.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "filosofia",
+      "para_que": "§5.5 describe el hombre de paja."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "bicis",
+      "tipo": "opcion",
+      "enunciado": "Una vecina propone poner bicicleteros en la plaza. Le responden: «¿Y dónde van a jugar los chicos, si querés llenar la plaza de bicis?». ¿Qué hace la respuesta?",
+      "opciones": [
+        "Exagera el pedido para discutir contra algo que nadie propuso.",
+        "Señala un problema real que la propuesta no había tenido en cuenta.",
+        "Ataca a la vecina en vez de discutir lo que propone."
+      ],
+      "correcta": 0,
+      "explicacion": "Ella pidió bicicleteros, no llenar la plaza. Si quedara poco espacio para jugar, habría que mostrarlo; la respuesta no lo muestra, lo inventa."
+    },
+    {
+      "id": "parafrasis",
+      "tipo": "abierta",
+      "enunciado": "Tu compañero dice: «Deberíamos dejar de comprar agua en botella para la oficina». Escribí una paráfrasis que él aceptaría y una versión de paja.",
+      "respuesta_modelo": "Paráfrasis: «Proponés reemplazar el agua en botella por otra opción, como un filtro». Paja: «Querés que nos muramos de sed».",
+      "explicacion": "La paráfrasis respeta lo que propuso; la versión de paja lo exagera hasta volverlo absurdo."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "prueba",
+      "tipo": "opcion",
+      "enunciado": "¿Qué te ayuda a saber si estás discutiendo contra un hombre de paja?",
+      "opciones": [
+        "Buscar el punto más débil de la posición y atacar ese primero.",
+        "Resumir la posición del otro y ver si la aceptaría como propia.",
+        "Fijarte si quien la defiende tiene algún interés personal."
+      ],
+      "correcta": 1,
+      "explicacion": "Es la prueba de la paráfrasis: si el otro no reconoce tu resumen, estás discutiendo con un muñeco."
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "id": "falacias/03",
+  "titulo": "Contra la persona",
+  "version": "0.2.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "filosofia",
+      "para_que": "§5.5 describe el ad hominem y el «vos también»."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "medico",
+      "tipo": "opcion",
+      "enunciado": "Un médico que fuma recomienda a su paciente dejar de fumar. El paciente piensa: «Si él fuma, no puede ser tan malo». ¿Qué falla?",
+      "opciones": [
+        "Nada: si el médico fuma, sabe algo que no le dijo al paciente.",
+        "Que el médico debería dar el ejemplo antes de recomendar algo.",
+        "Que la conducta del médico no cambia las razones para dejar."
+      ],
+      "correcta": 2,
+      "explicacion": "Es el «vos también»: el médico puede ser incoherente, pero las razones para dejar de fumar siguen siendo las mismas."
+    },
+    {
+      "id": "testigo",
+      "tipo": "abierta",
+      "enunciado": "En un choque, el único testigo es amigo de uno de los conductores. ¿Es un ad hominem tenerlo en cuenta? Explicá en una frase.",
+      "respuesta_modelo": "No: es un testimonio que no se puede comprobar, y que el testigo tenga motivos para favorecer a su amigo es razón para darle menos peso.",
+      "explicacion": "Con un testimonio, quién habla sí importa. Con un argumento, lo que importa son las razones."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "interes",
+      "tipo": "opcion",
+      "enunciado": "Una empresa de colectivos presenta un estudio que dice que hacen falta más carriles exclusivos. ¿Qué es razonable hacer?",
+      "opciones": [
+        "Revisar el estudio con más cuidado, porque la empresa tiene un interés.",
+        "Descartarlo: si lo presenta la empresa, seguro que está mal hecho.",
+        "Aceptarlo sin más: los datos son datos, venga de donde venga."
+      ],
+      "correcta": 0,
+      "explicacion": "Un interés en juego es razón para mirar con más cuidado, no para descartar. Si los datos son buenos, siguen siéndolo."
+    }
+  ]
+}

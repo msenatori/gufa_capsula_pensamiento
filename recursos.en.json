@@ -1,13 +1,13 @@
 {
-  "original": "695ef2bd8c8f",
+  "original": "0497a28dfa99",
   "recursos": {
     "filosofia": {
       "titulo": "Introduction to Philosophy (2022), chapter 5: Logic and Reasoning",
-      "por_que": "A free, open textbook. §5.3 defines argument, premises and conclusion; §5.4 compares deduction, induction and abduction; §5.5 sorts the informal fallacies."
+      "por_que": "A free, open textbook with a non-commercial licence: the course only links to it and cites it, it doesn't copy its text. §5.3 defines argument, premises and conclusion; §5.4 compares deduction, induction and abduction; §5.5 sorts the informal fallacies."
     },
     "forallx": {
       "titulo": "forall x: Calgary. An Introduction to Formal Logic",
-      "por_que": "An open logic textbook. Part I, «Key notions of logic», explains what an argument is and when it is valid or sound, with exercises."
+      "por_que": "An open logic textbook. Part I, «Key notions of logic», explains what an argument is and when it is valid or sound; part II introduces the conditional and the forms that use it. With exercises."
     },
     "falacias-es": {
       "titulo": "Falacia (Spanish Wikipedia)",
@@ -16,6 +16,26 @@
     "falacias-en": {
       "titulo": "List of fallacies (English Wikipedia)",
       "por_que": "An ordered list of formal and informal fallacies, each with its own article and examples."
+    },
+    "induccion-en": {
+      "titulo": "Inductive reasoning (English Wikipedia)",
+      "por_que": "What induction is and what makes it stronger or weaker: sample size, representativeness, hasty generalisation and biased samples."
+    },
+    "pendiente-es": {
+      "titulo": "Pendiente resbaladiza (Spanish Wikipedia)",
+      "por_que": "What the slippery slope is and when it becomes a fallacy."
+    },
+    "pendiente-en": {
+      "titulo": "Slippery slope (English Wikipedia)",
+      "por_que": "The versions of the slippery slope, when it's fallacious and when it's acceptable reasoning."
+    },
+    "autoridad-es": {
+      "titulo": "Argumento ad verecundiam (Spanish Wikipedia)",
+      "por_que": "What the argument from authority is and when it's a fallacy."
+    },
+    "autoridad-en": {
+      "titulo": "Argument from authority (English Wikipedia)",
+      "por_que": "When appealing to an authority is reasonable and when it's a fallacy, for example when it speaks outside its field."
     }
   }
 }

@@ -1,0 +1,36 @@
+{
+  "original": "e267959faedd",
+  "titulo": "What follows from an «if… then»",
+  "fuentes": {
+    "forallx": {
+      "para_que": "Part II introduces the conditional and the valid forms that use it."
+    }
+  },
+  "preguntas": {
+    "alarma": {
+      "enunciado": "«If someone opens the door, the alarm goes off. The alarm didn't go off.» What follows?",
+      "explicacion": "It's modus tollens: if opening the door sets off the alarm and it didn't go off, nobody opened it. If you doubt the alarm works, you doubt the conditional, not the form.",
+      "opciones": [
+        "That nobody opened the door: it's denying the consequent.",
+        "That someone opened the door and the alarm failed.",
+        "Nothing: we'd need to know whether the alarm was on."
+      ]
+    },
+    "completar": {
+      "enunciado": "«If the bread has mould, it should be thrown out.» Write a valid argument with this conditional and say which form it uses.",
+      "explicacion": "The two valid forms affirm part A or deny part B.",
+      "respuesta_modelo": "For example: «The bread has mould. Therefore, it should be thrown out» (affirming the antecedent). Or: «It shouldn't be thrown out. Therefore, it has no mould» (denying the consequent)."
+    }
+  },
+  "repaso": {
+    "forma": {
+      "enunciado": "«If it rains, the match is called off. It's raining. So the match is called off.» What form is it?",
+      "explicacion": "Part A is affirmed (it's raining) and part B concluded (it's called off). It's modus ponens, and it's valid.",
+      "opciones": [
+        "It denies the consequent: what didn't happen rules out the cause.",
+        "It affirms the consequent: from what happened it infers the cause.",
+        "It affirms the antecedent: A happened, so B has to happen."
+      ]
+    }
+  }
+}

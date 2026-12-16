@@ -1,5 +1,5 @@
 {
-  "original": "f38df0a7865c",
+  "original": "9bf33a5c271e",
   "titulo": "Critical thinking in capsules",
   "descripcion": "One idea a day, in 2 or 3 minutes of reading, to learn to weigh reasons and evidence: arguments, fallacies, biases, sources, probability, causes, and how to read a news story or a study.",
   "unidades": {
@@ -16,19 +16,39 @@
           "titulo": "What the argument leaves unsaid"
         },
         "4": {
-          "titulo": "Validity: when the conclusion follows"
+          "titulo": "The principle of charity"
         },
         "5": {
-          "titulo": "Soundness: two ways to object"
+          "titulo": "Validity: when the conclusion follows"
         },
         "6": {
-          "titulo": "Deduction and induction"
+          "titulo": "Soundness: two ways to object"
         },
         "7": {
-          "titulo": "Two traps of «if… then»"
+          "titulo": "Integration: the pitch and the studs"
+        }
+      }
+    },
+    "inferencias": {
+      "titulo": "Deduction and induction",
+      "capsulas": {
+        "1": {
+          "titulo": "Deduction and induction"
         },
-        "8": {
-          "titulo": "Integration: the building cameras"
+        "2": {
+          "titulo": "What makes induction strong"
+        },
+        "3": {
+          "titulo": "Hasty generalisation"
+        },
+        "4": {
+          "titulo": "What follows from an «if… then»"
+        },
+        "5": {
+          "titulo": "Two traps in «if… then»"
+        },
+        "6": {
+          "titulo": "Integration: the building's cameras"
         }
       }
     },
@@ -54,9 +74,6 @@
           "titulo": "Authority out of place"
         },
         "7": {
-          "titulo": "The hasty generalisation"
-        },
-        "8": {
           "titulo": "Integration: the speed bump"
         }
       }
@@ -65,27 +82,21 @@
       "titulo": "Cognitive biases",
       "capsulas": {
         "1": {
-          "titulo": "What a cognitive bias is"
+          "titulo": "What a bias is, and how we know it exists"
         },
         "2": {
-          "titulo": "Confirmation bias"
-        },
-        "3": {
           "titulo": "Anchoring on the first number"
         },
+        "3": {
+          "titulo": "The frame: gaining or losing the same thing"
+        },
         "4": {
-          "titulo": "What comes to mind: availability"
+          "titulo": "The sunk cost"
         },
         "5": {
-          "titulo": "The frame: the same thing said another way"
+          "titulo": "When an effect doesn't replicate"
         },
         "6": {
-          "titulo": "«It was obvious»: hindsight bias"
-        },
-        "7": {
-          "titulo": "The blind spot: biases belong to others"
-        },
-        "8": {
           "titulo": "Integration: a decision revisited"
         }
       }

@@ -1,11 +1,14 @@
 {
   "id": "argumentos/03",
   "titulo": "Lo que el argumento no dice",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "estado": "borrador",
   "minutos": 3,
   "fuentes": [
-    { "ref": "filosofia", "para_que": "§5.3, sobre cómo reconstruir un argumento antes de evaluarlo." }
+    {
+      "ref": "filosofia",
+      "para_que": "§5.3, sobre cómo reconstruir un argumento antes de evaluarlo."
+    }
   ],
   "preguntas": [
     {
@@ -13,19 +16,28 @@
       "tipo": "opcion",
       "enunciado": "«Es abogada, así que seguro sabe arreglar el contrato del alquiler.» ¿Qué premisa queda sin decir?",
       "opciones": [
-        "Todos los contratos de alquiler son iguales.",
-        "Quien es abogada sabe arreglar un contrato de alquiler.",
-        "Ella tiene un contrato de alquiler."
+        "Que los contratos de alquiler son todos iguales entre sí.",
+        "Que ella firmó alguna vez un contrato de alquiler.",
+        "Que una abogada sabe arreglar un contrato de alquiler."
       ],
-      "correcta": 1,
-      "explicacion": "Para pasar de «es abogada» a «sabe arreglar el contrato» hace falta suponer que las abogadas saben de contratos de alquiler. Dicho en voz alta se puede discutir: una abogada penalista quizás no."
+      "correcta": 2,
+      "explicacion": "Es la que une «es abogada» con «sabe arreglarlo». Dicha en voz alta se puede discutir: una abogada penalista quizás no sepa."
     },
     {
-      "id": "caridad",
+      "id": "aplicar",
       "tipo": "abierta",
-      "enunciado": "Si a un argumento le falta una premisa, ¿cuál conviene suponer, y por qué?",
-      "respuesta_modelo": "La más razonable que haga funcionar el argumento, la que quien habla aceptaría. Así evaluás el argumento en su mejor versión y no uno más débil inventado por vos.",
-      "explicacion": "Es el principio de caridad. Si el argumento falla aun con la premisa más razonable, la crítica es mucho más fuerte."
+      "enunciado": "«No compres ese celular: es de una marca china.» ¿Qué premisa implícita necesita para llegar a la conclusión?",
+      "respuesta_modelo": "Algo como «los celulares de marcas chinas no conviene comprarlos» (o «son malos»).",
+      "explicacion": "Dicha en voz alta, se puede discutir: hay marcas chinas de todo tipo. Sin decirla, pasa sin revisión."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "paraguas",
+      "tipo": "abierta",
+      "enunciado": "«Llevá el paraguas, que está nublado.» ¿Qué premisa queda sin decir?",
+      "respuesta_modelo": "Que si está nublado es probable que llueva (o que conviene llevar paraguas los días nublados).",
+      "explicacion": "Es la que une la razón con la conclusión. Dicha, se puede revisar: no todo día nublado llueve."
     }
   ]
 }

@@ -1,0 +1,39 @@
+{
+  "original": "61c3f7e7edcc",
+  "titulo": "The slippery slope",
+  "fuentes": {
+    "pendiente-es": {
+      "para_que": "Defines the slippery slope and explains when it's fallacious."
+    },
+    "pendiente-en": {
+      "para_que": "Distinguishes fallacious from reasonable versions, with examples."
+    }
+  },
+  "preguntas": {
+    "helado": {
+      "enunciado": "«If you let him have an ice cream before dinner, he'll want dessert at every meal and end up eating nothing healthy.» What should you ask first?",
+      "explicacion": "The first leap is the one that needs justifying. If there's no reason for that step, the rest of the chain doesn't hold.",
+      "opciones": [
+        "Why one ice cream today would lead to wanting dessert at every meal.",
+        "Whether the ice cream has a lot of sugar compared to other desserts.",
+        "Who said eating healthy is that important for a child."
+      ]
+    },
+    "razonable": {
+      "enunciado": "Write a multi-step warning that is reasonable, and say what sets it apart from a slippery slope.",
+      "explicacion": "The difference isn't the number of steps, but that each link has support.",
+      "respuesta_modelo": "For example: «If you don't fix the leak, water will keep soaking the wall and it'll get damp». Each step has a known reason: water that gets in soaks what it touches."
+    }
+  },
+  "repaso": {
+    "cadena": {
+      "enunciado": "A chain of four steps, each fairly likely. What can be said about all four happening?",
+      "explicacion": "For the whole chain to happen, every step has to happen, and that's less likely than any one of them alone.",
+      "opciones": [
+        "That it's as likely as the most likely step in the chain.",
+        "That it's less likely than any of the steps on its own.",
+        "That it's certain, because each step on its own is likely."
+      ]
+    }
+  }
+}

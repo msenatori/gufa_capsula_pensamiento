@@ -1,0 +1,52 @@
+{
+  "id": "inferencias/02",
+  "titulo": "Qué hace fuerte a una inducción",
+  "version": "0.2.0",
+  "estado": "borrador",
+  "minutos": 3,
+  "fuentes": [
+    {
+      "ref": "induccion-en",
+      "para_que": "Explica el peso del tamaño de la muestra y de que sea representativa."
+    },
+    {
+      "ref": "filosofia",
+      "para_que": "§5.5 trata la muestra sesgada y la generalización apresurada como fallas de la inducción."
+    }
+  ],
+  "preguntas": [
+    {
+      "id": "encuesta",
+      "tipo": "opcion",
+      "enunciado": "Para saber si a la ciudad le gusta un nuevo parque, una radio pregunta a los oyentes que llaman al programa. ¿Cuál es el problema principal?",
+      "opciones": [
+        "Que son pocos: con más llamados, la conclusión sería segura.",
+        "Que la muestra puede ser sesgada: llaman los más interesados.",
+        "Que es una deducción, y por eso no alcanza con preguntar."
+      ],
+      "correcta": 1,
+      "explicacion": "Quienes llaman a una radio no se parecen necesariamente al resto: suelen tener una opinión fuerte. Más llamados del mismo tipo no arreglan eso."
+    },
+    {
+      "id": "mejorar",
+      "tipo": "abierta",
+      "enunciado": "«Probé dos remeras de esta marca y se destiñeron; seguro todas se destiñen.» ¿Qué datos harían más fuerte esta conclusión?",
+      "respuesta_modelo": "Más casos (muchas más remeras, de distintas personas) y casos parecidos al conjunto (distintos modelos, colores y lavados, no solo dos compradas juntas).",
+      "explicacion": "Son las dos preguntas de la cápsula: cuántos casos y si se parecen a todo aquello de lo que se habla."
+    }
+  ],
+  "repaso": [
+    {
+      "id": "muestra",
+      "tipo": "opcion",
+      "enunciado": "Una escuela quiere saber cuánto leen sus alumnos y pregunta solo en el club de lectura. ¿Qué tiene de malo la muestra?",
+      "opciones": [
+        "Que deja afuera a quienes no van al club, que quizás leen menos.",
+        "Que es demasiado chica para sacar cualquier conclusión.",
+        "Nada: si son alumnos de la escuela, representan a todos."
+      ],
+      "correcta": 0,
+      "explicacion": "Quienes van a un club de lectura no se parecen al resto en lo que se quiere medir. La muestra está sesgada, sea grande o chica."
+    }
+  ]
+}

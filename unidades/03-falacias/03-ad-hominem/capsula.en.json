@@ -1,0 +1,36 @@
+{
+  "original": "b751c2750c5b",
+  "titulo": "Against the person",
+  "fuentes": {
+    "filosofia": {
+      "para_que": "§5.5 describes ad hominem and «you too»."
+    }
+  },
+  "preguntas": {
+    "medico": {
+      "enunciado": "A doctor who smokes advises a patient to quit. The patient thinks: «If he smokes, it can't be that bad». What fails?",
+      "explicacion": "It's «you too»: the doctor may be inconsistent, but the reasons to quit smoking stay the same.",
+      "opciones": [
+        "Nothing: if the doctor smokes, he knows something he didn't say.",
+        "That the doctor should set an example before advising anything.",
+        "That the doctor's conduct doesn't change the reasons to quit."
+      ]
+    },
+    "testigo": {
+      "enunciado": "In a crash, the only witness is a friend of one of the drivers. Is it ad hominem to take that into account? Explain in one sentence.",
+      "explicacion": "With testimony, who speaks does matter. With an argument, what matters is the reasons.",
+      "respuesta_modelo": "No: it's testimony that can't be checked, and the witness having reasons to favour his friend is a reason to give it less weight."
+    }
+  },
+  "repaso": {
+    "interes": {
+      "enunciado": "A bus company presents a study saying more bus lanes are needed. What's reasonable to do?",
+      "explicacion": "An interest at stake is a reason to look more carefully, not to discard. If the data is good, it stays good.",
+      "opciones": [
+        "Check the study more carefully, because the company has an interest.",
+        "Discard it: if the company presents it, it must be badly done.",
+        "Accept it outright: data is data, wherever it comes from."
+      ]
+    }
+  }
+}
