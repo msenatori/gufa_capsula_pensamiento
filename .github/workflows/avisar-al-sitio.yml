@@ -1,0 +1,58 @@
+name: Avisar al sitio
+
+# En cada push a main: lee todos los JSON del curso y, si están bien, le pide a Cloudflare que rearme pathsto.org con un
+# POST al Deploy Hook del Worker del sitio (pathsto/app, docs/cloudflare.md). La dirección del hook es el secreto de la
+# organización PATHSTO_DEPLOY_HOOK; si no está, avisa y termina en verde. El armado del sitio valida el curso entero con
+# el validador de la app: si algo no pasa, el build falla y pathsto.org sigue con lo de antes.
+# Solo push a main (y a mano): los pull requests no lo corren ni ven el secreto.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: avisar-al-sitio
+  cancel-in-progress: false
+
+jobs:
+  avisar:
+    name: JSON y rearmar pathsto.org
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Leer todos los JSON
+        run: |
+          git ls-files -z '*.json' | xargs -0 -r node -e '
+            let fallas = 0
+            for (const archivo of process.argv.slice(1)) {
+              try {
+                JSON.parse(require("fs").readFileSync(archivo, "utf8"))
+                console.log("bien  " + archivo)
+              } catch (e) {
+                fallas++
+                console.log("MAL   " + archivo + ": " + e.message)
+              }
+            }
+            process.exit(fallas ? 1 : 0)
+          ' --
+
+      - name: POST al Deploy Hook
+        env:
+          HOOK: ${{ secrets.PATHSTO_DEPLOY_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then
+            echo "::warning title=Sin PATHSTO_DEPLOY_HOOK::Falta el secreto de la organización PATHSTO_DEPLOY_HOOK (o este repo no tiene acceso): pathsto.org no se rearma solo. Ver docs/cloudflare.md en pathsto/app."
+            exit 0
+          fi
+          curl -fsS --retry 3 --retry-all-errors --max-time 30 -X POST "$HOOK" -o respuesta.json
+          # La respuesta dice el build (build_uuid) y si ya había uno en cola (already_exists); no trae la dirección del hook.
+          jq -c '.result // .' respuesta.json
+          echo "Rearmado de pathsto.org pedido: Workers & Pages → pathsto → Deployments en Cloudflare." >> "$GITHUB_STEP_SUMMARY"
